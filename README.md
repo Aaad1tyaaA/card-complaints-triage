@@ -4,7 +4,7 @@
 
 **Bottom line: build fraud-specialist routing and a dispute-evidence checklist first. Together they cover 50,426 tagged complaints, and they rank first and second whether or not copy-paste template campaigns are counted.**
 
-[Decision memo](docs/decision_memo.md) · [Power BI dashboard](dashboard/Complaint_Operations.pbix) · [Editable Power BI project](dashboard/powerbi/Complaint_Operations.pbip) · [Dashboard PDF](output/pdf/cfpb-complaints-dashboard.pdf) · [Business requirements](docs/Business_Requirements.pdf) · [Traceability and RICE workbook](excel/Requirements_Traceability.xlsx) · [Data profile](docs/data_profile.md)
+[Live app](https://aditya-card-complaints.streamlit.app) · [Decision memo](docs/decision_memo.md) · [Power BI dashboard](dashboard/Complaint_Operations.pbix) · [Editable Power BI project](dashboard/powerbi/Complaint_Operations.pbip) · [Dashboard PDF](output/pdf/cfpb-complaints-dashboard.pdf) · [Business requirements](docs/Business_Requirements.pdf) · [Traceability and RICE workbook](excel/Requirements_Traceability.xlsx) · [Data profile](docs/data_profile.md)
 
 Open the `.pbix` to view the saved dashboard. To open an editable copy and load its CSV data, run `Open dashboard.cmd` and select **Home → Refresh** in Power BI Desktop.
 
