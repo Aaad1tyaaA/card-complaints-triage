@@ -1,5 +1,7 @@
 # Card and wallet complaints: fix the right thing first
 
+[![tests](https://github.com/Aaad1tyaaA/card-complaints-triage/actions/workflows/tests.yml/badge.svg)](https://github.com/Aaad1tyaaA/card-complaints-triage/actions/workflows/tests.yml)
+
 **Bottom line: build fraud-specialist routing and a dispute-evidence checklist first. Together they cover 50,426 tagged complaints, and they rank first and second whether or not copy-paste template campaigns are counted.**
 
 [Decision memo](docs/decision_memo.md) · [Power BI dashboard](dashboard/Complaint_Operations.pbix) · [Editable Power BI project](dashboard/powerbi/Complaint_Operations.pbip) · [Dashboard PDF](output/pdf/cfpb-complaints-dashboard.pdf) · [Business requirements](docs/Business_Requirements.pdf) · [Traceability and RICE workbook](excel/Requirements_Traceability.xlsx) · [Data profile](docs/data_profile.md)
