@@ -1,0 +1,7 @@
+* text=auto
+*.pdf binary
+*.pbix binary
+*.xlsx binary
+*.docx binary
+*.png binary
+*.gz binary
