@@ -1,0 +1,11 @@
+/data/
+outputs/sql/
+outputs/logs/
+docs/labelling/
+*.duckdb
+*.duckdb.wal
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+dashboard/.local/

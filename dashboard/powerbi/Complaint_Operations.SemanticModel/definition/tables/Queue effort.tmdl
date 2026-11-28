@@ -1,0 +1,13 @@
+table 'Queue effort'
+
+	column 'Queue effort'
+		dataType: double
+		formatString: 0.00"×"
+		sourceColumn: [Value]
+		summarizeBy: none
+
+	partition 'Queue effort' = calculated
+		mode: import
+		source = SELECTCOLUMNS(GENERATESERIES(50, 300, 25), "Value", DIVIDE([Value], 100))
+
+	annotation PBI_IsWhatIfParameter = true

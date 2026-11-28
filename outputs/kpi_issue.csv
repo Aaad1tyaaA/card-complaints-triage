@@ -1,0 +1,30 @@
+segment,issue,complaints,timely_rate,relief_rate,monetary_relief_rate,explanation_only_rate,narrative_rate
+Credit card,Problem with a purchase shown on your statement,67325,0.9934,0.3393,0.2797,0.6597,0.501
+Wallet / transfer,Other transaction problem,55689,0.9983,0.0176,0.0116,0.9821,0.8271
+Credit card,Getting a credit card,35348,0.9946,0.3312,0.0193,0.6676,0.4149
+Credit card,Incorrect information on your report,33231,0.9977,0.4237,0.0099,0.5758,0.2289
+Credit card,"Other features, terms, or problems",28478,0.9937,0.2861,0.1483,0.7125,0.5226
+Credit card,Problem with a company's investigation into an existing problem,26380,0.9991,0.4774,0.0089,0.5225,0.3465
+Credit card,Fees or interest,25114,0.9943,0.3747,0.3307,0.6244,0.5587
+Wallet / transfer,Fraud or scam,21183,0.9872,0.0969,0.0667,0.9015,0.5553
+Credit card,Closing your account,17678,0.9937,0.2053,0.0811,0.7927,0.5358
+Credit card,Problem when making payments,15585,0.9936,0.2845,0.1987,0.7134,0.4932
+Wallet / transfer,Unauthorized transactions or other transaction problem,13232,0.9847,0.1482,0.1048,0.8513,0.5445
+Credit card,"Advertising and marketing, including promotional offers",10710,0.9932,0.2794,0.153,0.72,0.5899
+Credit card,Trouble using your card,9532,0.9919,0.1591,0.047,0.8391,0.5668
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,7452,0.9757,0.1679,0.0375,0.8295,0.586
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",5339,0.9815,0.1331,0.0177,0.8652,0.5044
+Credit card,Problem with a credit reporting company's investigation into an existing problem,4233,0.9993,0.5554,0.0069,0.4446,0.8854
+Credit card,Struggling to pay your bill,3570,0.9933,0.1808,0.0547,0.8178,0.4462
+Credit card,Improper use of your report,2664,0.9955,0.2715,0.0064,0.7273,0.4317
+Wallet / transfer,Money was not available when promised,2657,0.9774,0.1493,0.0866,0.845,0.5852
+Wallet / transfer,Confusing or missing disclosures,2134,0.9836,0.0653,0.0211,0.9333,0.5745
+Wallet / transfer,Other service problem,2014,0.9921,0.0513,0.0129,0.9477,0.721
+Wallet / transfer,Unexpected or other fees,875,0.9817,0.1363,0.1088,0.8603,0.6057
+Credit card,Credit monitoring or identity theft protection services,603,0.9983,0.2697,0.0553,0.7286,0.529
+Wallet / transfer,Confusing or misleading advertising or marketing,526,0.9696,0.1019,0.0654,0.8942,0.5932
+Wallet / transfer,Wrong amount charged or received,511,0.9785,0.1631,0.0982,0.833,0.6008
+Wallet / transfer,Problem adding money,469,0.968,0.1006,0.0385,0.8972,0.5693
+Credit card,Problem with fraud alerts or security freezes,260,0.9923,0.2868,0.0581,0.7093,0.5385
+Wallet / transfer,"Overdraft, savings, or rewards features",180,0.9778,0.2191,0.1517,0.7809,0.5278
+Credit card,Unable to get your credit report or credit score,136,0.9926,0.1136,0.0152,0.8788,0.4338

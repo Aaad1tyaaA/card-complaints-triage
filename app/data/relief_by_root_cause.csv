@@ -1,0 +1,61 @@
+variant,root_cause,complaints,resolved,relief,segment,relief_rate
+all,account_closed_frozen,7352,7352,1469,All,0.19980957562568008
+all,billing_fees_interest,16676,16676,5448,All,0.32669704965219476
+all,credit_reporting,26529,26528,8332,All,0.3140832328106152
+all,fraud_unauthorized,23009,23009,7061,All,0.3068799165543918
+all,merchant_dispute,27417,27417,8053,All,0.2937228726702411
+all,payment_posting,2386,2386,878,All,0.36797988264878456
+all,rewards_benefits,9651,9651,2752,All,0.2851517977411667
+all,scam_authorized,25745,25745,2302,All,0.08941542046999418
+all,service_access_other,68160,68160,10777,All,0.15811326291079814
+all,transfer_problem,855,855,88,All,0.10292397660818714
+all,account_closed_frozen,4461,4461,1049,Credit card,0.23514906971531047
+all,billing_fees_interest,15020,15020,5195,Credit card,0.3458721704394141
+all,credit_reporting,26339,26338,8301,Credit card,0.3151719948363581
+all,fraud_unauthorized,17767,17767,6249,Credit card,0.3517194799347104
+all,merchant_dispute,21084,21084,7218,Credit card,0.342344906089926
+all,payment_posting,2326,2326,869,Credit card,0.37360275150472916
+all,rewards_benefits,9303,9303,2703,Credit card,0.290551435020961
+all,scam_authorized,5079,5079,1596,Credit card,0.3142350856467809
+all,service_access_other,28404,28404,9539,Credit card,0.33583298127024364
+all,transfer_problem,163,163,56,Credit card,0.34355828220858897
+all,account_closed_frozen,2891,2891,420,Wallet / transfer,0.14527845036319612
+all,billing_fees_interest,1656,1656,253,Wallet / transfer,0.1527777777777778
+all,credit_reporting,190,190,31,Wallet / transfer,0.1631578947368421
+all,fraud_unauthorized,5242,5242,812,Wallet / transfer,0.15490270888973673
+all,merchant_dispute,6333,6333,835,Wallet / transfer,0.13184904468656244
+all,payment_posting,60,60,9,Wallet / transfer,0.15
+all,rewards_benefits,348,348,49,Wallet / transfer,0.14080459770114942
+all,scam_authorized,20666,20666,706,Wallet / transfer,0.03416239233523662
+all,service_access_other,39756,39756,1238,Wallet / transfer,0.031139953717677835
+all,transfer_problem,692,692,32,Wallet / transfer,0.046242774566473986
+exclude_flagged,account_closed_frozen,7320,7320,1469,All,0.20068306010928963
+exclude_flagged,billing_fees_interest,16667,16667,5448,All,0.3268734625307494
+exclude_flagged,credit_reporting,26520,26519,8330,All,0.3141144085372752
+exclude_flagged,fraud_unauthorized,22963,22963,7061,All,0.30749466533118497
+exclude_flagged,merchant_dispute,27373,27373,8053,All,0.2941950096810726
+exclude_flagged,payment_posting,2386,2386,878,All,0.36797988264878456
+exclude_flagged,rewards_benefits,9650,9650,2752,All,0.28518134715025906
+exclude_flagged,scam_authorized,14528,14528,2302,All,0.15845264317180616
+exclude_flagged,service_access_other,42348,42348,10773,All,0.25439217908756023
+exclude_flagged,transfer_problem,855,855,88,All,0.10292397660818714
+exclude_flagged,account_closed_frozen,4461,4461,1049,Credit card,0.23514906971531047
+exclude_flagged,billing_fees_interest,15020,15020,5195,Credit card,0.3458721704394141
+exclude_flagged,credit_reporting,26333,26332,8299,Credit card,0.3151678566003342
+exclude_flagged,fraud_unauthorized,17767,17767,6249,Credit card,0.3517194799347104
+exclude_flagged,merchant_dispute,21084,21084,7218,Credit card,0.342344906089926
+exclude_flagged,payment_posting,2326,2326,869,Credit card,0.37360275150472916
+exclude_flagged,rewards_benefits,9303,9303,2703,Credit card,0.290551435020961
+exclude_flagged,scam_authorized,5079,5079,1596,Credit card,0.3142350856467809
+exclude_flagged,service_access_other,28400,28400,9539,Credit card,0.33588028169014084
+exclude_flagged,transfer_problem,163,163,56,Credit card,0.34355828220858897
+exclude_flagged,account_closed_frozen,2859,2859,420,Wallet / transfer,0.14690451206715635
+exclude_flagged,billing_fees_interest,1647,1647,253,Wallet / transfer,0.15361262902246509
+exclude_flagged,credit_reporting,187,187,31,Wallet / transfer,0.1657754010695187
+exclude_flagged,fraud_unauthorized,5196,5196,812,Wallet / transfer,0.1562740569668976
+exclude_flagged,merchant_dispute,6289,6289,835,Wallet / transfer,0.13277150580378438
+exclude_flagged,payment_posting,60,60,9,Wallet / transfer,0.15
+exclude_flagged,rewards_benefits,347,347,49,Wallet / transfer,0.14121037463976946
+exclude_flagged,scam_authorized,9449,9449,706,Wallet / transfer,0.07471690125939252
+exclude_flagged,service_access_other,13948,13948,1234,Wallet / transfer,0.08847146544307427
+exclude_flagged,transfer_problem,692,692,32,Wallet / transfer,0.046242774566473986

@@ -1,0 +1,21 @@
+Root Cause,Scope,Volume,Resolved,Relief
+Account closed frozen,All templates,7352,7352,1469
+Billing fees interest,All templates,16676,16676,5448
+Credit reporting,All templates,26529,26528,8332
+Fraud unauthorized,All templates,23009,23009,7061
+Merchant dispute,All templates,27417,27417,8053
+Payment posting,All templates,2386,2386,878
+Rewards benefits,All templates,9651,9651,2752
+Scam authorized,All templates,25745,25745,2302
+Service access other,All templates,68160,68160,10777
+Transfer problem,All templates,855,855,88
+Account closed frozen,Exclude flagged,7320,7320,1469
+Billing fees interest,Exclude flagged,16667,16667,5448
+Credit reporting,Exclude flagged,26520,26519,8330
+Fraud unauthorized,Exclude flagged,22963,22963,7061
+Merchant dispute,Exclude flagged,27373,27373,8053
+Payment posting,Exclude flagged,2386,2386,878
+Rewards benefits,Exclude flagged,9650,9650,2752
+Scam authorized,Exclude flagged,14528,14528,2302
+Service access other,Exclude flagged,42348,42348,10773
+Transfer problem,Exclude flagged,855,855,88

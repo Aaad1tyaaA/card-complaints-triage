@@ -1,0 +1,1221 @@
+month,segment,issue,complaints,resolved,relief,explanation_only,timely,timely_known,narratives,template_flags
+2023-01-01,Credit card,"Advertising and marketing, including promotional offers",197,197,48,149,195,197,140,0
+2023-01-01,Credit card,Closing your account,267,267,68,199,265,267,166,0
+2023-01-01,Credit card,Credit monitoring or identity theft protection services,6,6,1,5,6,6,2,0
+2023-01-01,Credit card,Fees or interest,410,410,149,261,406,410,268,0
+2023-01-01,Credit card,Getting a credit card,685,685,274,411,675,685,354,0
+2023-01-01,Credit card,Improper use of your report,66,66,12,54,65,66,31,0
+2023-01-01,Credit card,Incorrect information on your report,126,126,32,94,126,126,46,0
+2023-01-01,Credit card,"Other features, terms, or problems",499,499,169,330,496,499,307,0
+2023-01-01,Credit card,Problem when making payments,302,302,114,188,300,302,156,0
+2023-01-01,Credit card,Problem with a credit reporting company's investigation into an existing problem,166,166,67,99,166,166,133,0
+2023-01-01,Credit card,Problem with a purchase shown on your statement,1094,1094,387,707,1079,1094,626,0
+2023-01-01,Credit card,Problem with fraud alerts or security freezes,2,2,0,2,2,2,2,0
+2023-01-01,Credit card,Struggling to pay your bill,45,45,8,37,44,45,23,0
+2023-01-01,Credit card,Trouble using your card,123,123,25,98,120,123,73,0
+2023-01-01,Credit card,Unable to get your credit report or credit score,1,1,0,1,1,1,0,0
+2023-01-01,Wallet / transfer,Confusing or misleading advertising or marketing,7,7,1,6,6,7,5,0
+2023-01-01,Wallet / transfer,Confusing or missing disclosures,18,18,1,17,18,18,16,0
+2023-01-01,Wallet / transfer,Fraud or scam,318,318,25,292,313,318,199,0
+2023-01-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",149,149,33,116,149,149,100,0
+2023-01-01,Wallet / transfer,Money was not available when promised,60,60,9,51,57,60,35,0
+2023-01-01,Wallet / transfer,Other service problem,14,14,1,13,14,14,9,0
+2023-01-01,Wallet / transfer,Other transaction problem,92,92,21,71,91,92,54,0
+2023-01-01,Wallet / transfer,Problem adding money,8,8,0,8,8,8,6,0
+2023-01-01,Wallet / transfer,Unauthorized transactions or other transaction problem,104,104,17,87,103,104,60,0
+2023-01-01,Wallet / transfer,Unexpected or other fees,15,15,2,13,15,15,8,0
+2023-01-01,Wallet / transfer,Wrong amount charged or received,5,5,2,3,4,5,4,0
+2023-02-01,Credit card,"Advertising and marketing, including promotional offers",152,152,42,110,151,152,100,0
+2023-02-01,Credit card,Closing your account,235,235,42,193,234,235,144,0
+2023-02-01,Credit card,Credit monitoring or identity theft protection services,5,5,1,4,5,5,3,0
+2023-02-01,Credit card,Fees or interest,400,400,175,225,396,400,246,0
+2023-02-01,Credit card,Getting a credit card,633,633,238,395,626,633,303,0
+2023-02-01,Credit card,Improper use of your report,44,44,11,33,42,44,16,0
+2023-02-01,Credit card,Incorrect information on your report,130,130,45,84,128,130,65,0
+2023-02-01,Credit card,"Other features, terms, or problems",427,427,134,293,426,427,261,0
+2023-02-01,Credit card,Problem when making payments,328,328,110,218,324,328,184,0
+2023-02-01,Credit card,Problem with a credit reporting company's investigation into an existing problem,185,185,77,108,185,185,155,0
+2023-02-01,Credit card,Problem with a purchase shown on your statement,932,932,325,607,928,932,549,0
+2023-02-01,Credit card,Problem with fraud alerts or security freezes,5,5,1,4,5,5,4,0
+2023-02-01,Credit card,Struggling to pay your bill,55,55,7,48,54,55,29,0
+2023-02-01,Credit card,Trouble using your card,120,120,19,101,119,120,72,0
+2023-02-01,Credit card,Unable to get your credit report or credit score,5,5,0,5,5,5,2,0
+2023-02-01,Wallet / transfer,Confusing or misleading advertising or marketing,2,2,0,2,2,2,2,0
+2023-02-01,Wallet / transfer,Confusing or missing disclosures,18,18,5,13,18,18,14,0
+2023-02-01,Wallet / transfer,Fraud or scam,295,295,28,265,289,295,178,0
+2023-02-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",113,113,21,92,112,113,68,0
+2023-02-01,Wallet / transfer,Money was not available when promised,32,32,3,29,32,32,20,0
+2023-02-01,Wallet / transfer,Other service problem,15,15,3,12,15,15,9,0
+2023-02-01,Wallet / transfer,Other transaction problem,77,77,12,65,76,77,43,0
+2023-02-01,Wallet / transfer,"Overdraft, savings, or rewards features",2,2,0,2,2,2,2,0
+2023-02-01,Wallet / transfer,Problem adding money,8,8,0,8,7,8,8,0
+2023-02-01,Wallet / transfer,Unauthorized transactions or other transaction problem,95,95,19,76,94,95,57,0
+2023-02-01,Wallet / transfer,Unexpected or other fees,18,18,4,14,17,18,15,0
+2023-02-01,Wallet / transfer,Wrong amount charged or received,8,8,2,6,8,8,4,0
+2023-03-01,Credit card,"Advertising and marketing, including promotional offers",178,178,48,130,176,178,120,0
+2023-03-01,Credit card,Closing your account,260,260,49,211,260,260,154,0
+2023-03-01,Credit card,Credit monitoring or identity theft protection services,6,6,2,4,6,6,4,0
+2023-03-01,Credit card,Fees or interest,404,404,186,218,403,404,259,0
+2023-03-01,Credit card,Getting a credit card,702,702,271,431,699,702,306,0
+2023-03-01,Credit card,Improper use of your report,70,70,11,59,69,70,25,0
+2023-03-01,Credit card,Incorrect information on your report,175,175,46,129,173,175,92,0
+2023-03-01,Credit card,"Other features, terms, or problems",501,501,159,342,495,501,293,0
+2023-03-01,Credit card,Problem when making payments,318,318,105,213,316,318,167,0
+2023-03-01,Credit card,Problem with a credit reporting company's investigation into an existing problem,225,225,82,143,225,225,188,0
+2023-03-01,Credit card,Problem with a purchase shown on your statement,1104,1104,434,670,1097,1104,623,0
+2023-03-01,Credit card,Problem with fraud alerts or security freezes,4,4,1,3,4,4,4,0
+2023-03-01,Credit card,Struggling to pay your bill,57,57,6,51,56,57,31,0
+2023-03-01,Credit card,Trouble using your card,162,162,31,131,162,162,96,0
+2023-03-01,Wallet / transfer,Confusing or misleading advertising or marketing,7,7,1,6,7,7,4,0
+2023-03-01,Wallet / transfer,Confusing or missing disclosures,12,12,3,9,12,12,10,0
+2023-03-01,Wallet / transfer,Fraud or scam,326,326,38,287,319,326,196,0
+2023-03-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",84,84,18,66,84,84,42,0
+2023-03-01,Wallet / transfer,Money was not available when promised,42,42,7,35,41,42,23,0
+2023-03-01,Wallet / transfer,Other service problem,11,11,1,10,10,11,6,0
+2023-03-01,Wallet / transfer,Other transaction problem,95,95,11,84,95,95,62,0
+2023-03-01,Wallet / transfer,"Overdraft, savings, or rewards features",2,2,1,1,2,2,2,0
+2023-03-01,Wallet / transfer,Problem adding money,4,4,1,3,4,4,3,0
+2023-03-01,Wallet / transfer,Unauthorized transactions or other transaction problem,136,136,26,110,136,136,81,0
+2023-03-01,Wallet / transfer,Unexpected or other fees,11,11,2,9,11,11,6,0
+2023-03-01,Wallet / transfer,Wrong amount charged or received,3,3,0,3,3,3,1,0
+2023-04-01,Credit card,"Advertising and marketing, including promotional offers",136,136,38,98,135,136,93,0
+2023-04-01,Credit card,Closing your account,231,231,51,180,231,231,129,0
+2023-04-01,Credit card,Credit monitoring or identity theft protection services,7,7,1,6,7,7,4,0
+2023-04-01,Credit card,Fees or interest,299,299,127,172,299,299,181,0
+2023-04-01,Credit card,Getting a credit card,535,535,175,360,527,535,262,0
+2023-04-01,Credit card,Improper use of your report,38,38,6,32,37,38,18,0
+2023-04-01,Credit card,Incorrect information on your report,116,116,25,91,115,116,52,0
+2023-04-01,Credit card,"Other features, terms, or problems",381,381,119,262,379,381,232,0
+2023-04-01,Credit card,Problem when making payments,285,285,89,196,285,285,156,0
+2023-04-01,Credit card,Problem with a credit reporting company's investigation into an existing problem,323,323,127,196,323,323,302,0
+2023-04-01,Credit card,Problem with a purchase shown on your statement,910,910,326,584,905,910,527,0
+2023-04-01,Credit card,Problem with fraud alerts or security freezes,5,5,1,4,5,5,1,0
+2023-04-01,Credit card,Struggling to pay your bill,63,63,12,51,63,63,34,0
+2023-04-01,Credit card,Trouble using your card,136,136,21,115,135,136,81,0
+2023-04-01,Credit card,Unable to get your credit report or credit score,2,2,1,1,2,2,2,0
+2023-04-01,Wallet / transfer,Confusing or misleading advertising or marketing,1,1,1,0,1,1,1,0
+2023-04-01,Wallet / transfer,Confusing or missing disclosures,12,12,3,9,11,12,6,0
+2023-04-01,Wallet / transfer,Fraud or scam,260,260,29,231,255,260,167,0
+2023-04-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",147,147,22,125,147,147,89,0
+2023-04-01,Wallet / transfer,Money was not available when promised,40,40,6,34,39,40,19,0
+2023-04-01,Wallet / transfer,Other service problem,9,9,3,6,9,9,5,0
+2023-04-01,Wallet / transfer,Other transaction problem,75,75,12,62,73,75,57,0
+2023-04-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,1,0,1,1,1,0
+2023-04-01,Wallet / transfer,Problem adding money,6,6,0,6,6,6,2,0
+2023-04-01,Wallet / transfer,Unauthorized transactions or other transaction problem,124,124,17,107,123,124,75,0
+2023-04-01,Wallet / transfer,Unexpected or other fees,7,7,1,6,7,7,4,0
+2023-04-01,Wallet / transfer,Wrong amount charged or received,5,5,0,5,5,5,4,0
+2023-05-01,Credit card,"Advertising and marketing, including promotional offers",170,170,49,121,170,170,104,0
+2023-05-01,Credit card,Closing your account,229,229,46,183,227,229,148,0
+2023-05-01,Credit card,Credit monitoring or identity theft protection services,7,7,4,3,7,7,4,0
+2023-05-01,Credit card,Fees or interest,355,355,142,213,355,355,210,0
+2023-05-01,Credit card,Getting a credit card,554,554,198,356,551,554,266,0
+2023-05-01,Credit card,Improper use of your report,34,34,10,24,34,34,5,0
+2023-05-01,Credit card,Incorrect information on your report,137,137,45,92,137,137,54,0
+2023-05-01,Credit card,"Other features, terms, or problems",430,430,128,302,429,430,241,0
+2023-05-01,Credit card,Problem when making payments,283,283,80,203,283,283,154,0
+2023-05-01,Credit card,Problem with a credit reporting company's investigation into an existing problem,440,440,247,193,439,440,412,0
+2023-05-01,Credit card,Problem with a purchase shown on your statement,1011,1011,352,659,1008,1011,571,0
+2023-05-01,Credit card,Problem with fraud alerts or security freezes,1,1,0,1,1,1,0,0
+2023-05-01,Credit card,Struggling to pay your bill,45,45,10,35,45,45,26,0
+2023-05-01,Credit card,Trouble using your card,158,158,27,131,158,158,105,0
+2023-05-01,Credit card,Unable to get your credit report or credit score,1,1,0,1,1,1,0,0
+2023-05-01,Wallet / transfer,Confusing or misleading advertising or marketing,1,1,0,1,1,1,1,0
+2023-05-01,Wallet / transfer,Confusing or missing disclosures,8,8,1,7,8,8,6,0
+2023-05-01,Wallet / transfer,Fraud or scam,271,271,30,240,269,271,155,0
+2023-05-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",170,170,15,154,169,170,107,0
+2023-05-01,Wallet / transfer,Money was not available when promised,29,29,5,24,29,29,20,0
+2023-05-01,Wallet / transfer,Other service problem,8,8,1,7,8,8,5,0
+2023-05-01,Wallet / transfer,Other transaction problem,86,86,10,76,86,86,56,0
+2023-05-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,0,1,1,1,1,0
+2023-05-01,Wallet / transfer,Problem adding money,5,5,2,3,4,5,3,0
+2023-05-01,Wallet / transfer,Unauthorized transactions or other transaction problem,116,116,13,103,115,116,79,0
+2023-05-01,Wallet / transfer,Unexpected or other fees,7,7,1,6,7,7,5,0
+2023-05-01,Wallet / transfer,Wrong amount charged or received,4,4,1,3,4,4,3,0
+2023-06-01,Credit card,"Advertising and marketing, including promotional offers",177,177,40,137,176,177,115,0
+2023-06-01,Credit card,Closing your account,267,267,61,206,267,267,144,0
+2023-06-01,Credit card,Credit monitoring or identity theft protection services,3,3,1,2,3,3,2,0
+2023-06-01,Credit card,Fees or interest,377,377,145,232,376,377,231,0
+2023-06-01,Credit card,Getting a credit card,557,557,200,357,557,557,244,0
+2023-06-01,Credit card,Improper use of your report,59,59,14,45,59,59,28,0
+2023-06-01,Credit card,Incorrect information on your report,154,154,39,115,154,154,67,0
+2023-06-01,Credit card,"Other features, terms, or problems",393,393,110,282,392,393,225,0
+2023-06-01,Credit card,Problem when making payments,294,294,94,200,294,294,179,0
+2023-06-01,Credit card,Problem with a credit reporting company's investigation into an existing problem,734,734,454,280,733,734,699,0
+2023-06-01,Credit card,Problem with a purchase shown on your statement,1040,1040,344,696,1039,1040,624,0
+2023-06-01,Credit card,Problem with fraud alerts or security freezes,3,3,3,0,3,3,1,0
+2023-06-01,Credit card,Struggling to pay your bill,56,56,11,45,56,56,25,0
+2023-06-01,Credit card,Trouble using your card,178,178,32,146,178,178,112,0
+2023-06-01,Credit card,Unable to get your credit report or credit score,4,4,0,4,4,4,2,0
+2023-06-01,Wallet / transfer,Confusing or misleading advertising or marketing,3,3,2,1,3,3,3,0
+2023-06-01,Wallet / transfer,Confusing or missing disclosures,11,11,2,9,11,11,8,0
+2023-06-01,Wallet / transfer,Fraud or scam,316,316,34,281,314,316,187,0
+2023-06-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",123,123,15,108,122,123,63,0
+2023-06-01,Wallet / transfer,Money was not available when promised,42,42,12,30,42,42,26,0
+2023-06-01,Wallet / transfer,Other service problem,14,14,1,13,14,14,12,0
+2023-06-01,Wallet / transfer,Other transaction problem,84,84,19,65,84,84,57,0
+2023-06-01,Wallet / transfer,"Overdraft, savings, or rewards features",2,2,1,1,2,2,2,0
+2023-06-01,Wallet / transfer,Problem adding money,8,8,0,8,8,8,4,0
+2023-06-01,Wallet / transfer,Unauthorized transactions or other transaction problem,110,110,14,96,109,110,61,0
+2023-06-01,Wallet / transfer,Unexpected or other fees,13,13,2,11,13,13,6,0
+2023-06-01,Wallet / transfer,Wrong amount charged or received,7,7,0,7,7,7,5,0
+2023-07-01,Credit card,"Advertising and marketing, including promotional offers",218,218,54,163,217,218,154,0
+2023-07-01,Credit card,Closing your account,282,282,54,228,280,282,185,0
+2023-07-01,Credit card,Credit monitoring or identity theft protection services,10,10,5,5,10,10,5,0
+2023-07-01,Credit card,Fees or interest,437,437,182,255,436,437,274,0
+2023-07-01,Credit card,Getting a credit card,622,622,221,401,621,622,301,0
+2023-07-01,Credit card,Improper use of your report,43,43,10,33,43,43,18,0
+2023-07-01,Credit card,Incorrect information on your report,110,110,27,83,110,110,49,0
+2023-07-01,Credit card,"Other features, terms, or problems",515,515,166,349,513,515,323,0
+2023-07-01,Credit card,Problem when making payments,353,353,102,251,353,353,183,0
+2023-07-01,Credit card,Problem with a credit reporting company's investigation into an existing problem,1030,1030,636,394,1029,1030,917,0
+2023-07-01,Credit card,Problem with a purchase shown on your statement,1056,1056,378,677,1052,1056,592,0
+2023-07-01,Credit card,Problem with fraud alerts or security freezes,2,2,1,1,2,2,0,0
+2023-07-01,Credit card,Struggling to pay your bill,47,47,7,40,47,47,25,0
+2023-07-01,Credit card,Trouble using your card,163,163,24,139,163,163,98,0
+2023-07-01,Credit card,Unable to get your credit report or credit score,4,4,1,3,4,4,2,0
+2023-07-01,Wallet / transfer,Confusing or misleading advertising or marketing,5,5,1,4,5,5,3,0
+2023-07-01,Wallet / transfer,Confusing or missing disclosures,16,16,3,13,16,16,15,0
+2023-07-01,Wallet / transfer,Fraud or scam,253,253,26,227,250,253,159,0
+2023-07-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",99,99,19,79,97,99,61,0
+2023-07-01,Wallet / transfer,Money was not available when promised,27,27,3,24,27,27,18,0
+2023-07-01,Wallet / transfer,Other service problem,15,15,4,11,15,15,11,0
+2023-07-01,Wallet / transfer,Other transaction problem,81,81,11,70,80,81,48,0
+2023-07-01,Wallet / transfer,"Overdraft, savings, or rewards features",3,3,0,3,3,3,2,0
+2023-07-01,Wallet / transfer,Problem adding money,8,8,0,8,7,8,4,0
+2023-07-01,Wallet / transfer,Unauthorized transactions or other transaction problem,132,132,19,113,132,132,79,0
+2023-07-01,Wallet / transfer,Unexpected or other fees,20,20,2,18,20,20,16,0
+2023-07-01,Wallet / transfer,Wrong amount charged or received,5,5,1,4,5,5,4,0
+2023-08-01,Credit card,"Advertising and marketing, including promotional offers",193,193,51,142,193,193,129,0
+2023-08-01,Credit card,Closing your account,273,273,56,217,273,273,161,0
+2023-08-01,Credit card,Credit monitoring or identity theft protection services,9,9,3,6,9,9,8,0
+2023-08-01,Credit card,Fees or interest,404,404,150,254,403,404,260,0
+2023-08-01,Credit card,Getting a credit card,601,601,212,389,601,601,283,0
+2023-08-01,Credit card,Improper use of your report,50,50,11,39,50,50,21,0
+2023-08-01,Credit card,Incorrect information on your report,150,150,46,104,150,150,56,0
+2023-08-01,Credit card,"Other features, terms, or problems",541,541,159,382,540,541,326,0
+2023-08-01,Credit card,Problem when making payments,357,357,94,263,357,357,176,0
+2023-08-01,Credit card,Problem with a company's investigation into an existing problem,332,332,185,147,332,332,267,0
+2023-08-01,Credit card,Problem with a credit reporting company's investigation into an existing problem,1130,1130,661,469,1130,1130,942,0
+2023-08-01,Credit card,Problem with a purchase shown on your statement,1129,1129,412,715,1127,1129,628,0
+2023-08-01,Credit card,Problem with fraud alerts or security freezes,2,2,0,2,2,2,2,0
+2023-08-01,Credit card,Struggling to pay your bill,72,72,15,57,72,72,25,0
+2023-08-01,Credit card,Trouble using your card,191,191,31,160,189,191,123,0
+2023-08-01,Credit card,Unable to get your credit report or credit score,1,1,0,1,1,1,0,0
+2023-08-01,Wallet / transfer,Confusing or misleading advertising or marketing,4,4,1,3,4,4,3,0
+2023-08-01,Wallet / transfer,Confusing or missing disclosures,9,9,0,9,9,9,6,0
+2023-08-01,Wallet / transfer,Fraud or scam,291,291,26,265,291,291,191,0
+2023-08-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",104,104,16,88,104,104,63,0
+2023-08-01,Wallet / transfer,Money was not available when promised,31,31,6,25,31,31,23,0
+2023-08-01,Wallet / transfer,Other service problem,3,3,0,3,3,3,1,0
+2023-08-01,Wallet / transfer,Other transaction problem,88,88,17,71,87,88,57,0
+2023-08-01,Wallet / transfer,"Overdraft, savings, or rewards features",2,2,0,2,2,2,1,0
+2023-08-01,Wallet / transfer,Problem adding money,5,5,0,5,5,5,4,0
+2023-08-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,16,16,5,11,16,16,8,0
+2023-08-01,Wallet / transfer,Unauthorized transactions or other transaction problem,123,123,18,105,122,123,73,0
+2023-08-01,Wallet / transfer,Unexpected or other fees,15,15,1,14,15,15,10,0
+2023-08-01,Wallet / transfer,Wrong amount charged or received,6,6,2,4,6,6,5,0
+2023-09-01,Credit card,"Advertising and marketing, including promotional offers",183,183,45,138,183,183,126,0
+2023-09-01,Credit card,Closing your account,266,266,57,209,266,266,168,0
+2023-09-01,Credit card,Credit monitoring or identity theft protection services,18,18,5,13,18,18,14,0
+2023-09-01,Credit card,Fees or interest,363,363,164,199,363,363,233,0
+2023-09-01,Credit card,Getting a credit card,595,595,232,363,593,595,273,0
+2023-09-01,Credit card,Improper use of your report,71,71,21,50,71,71,37,0
+2023-09-01,Credit card,Incorrect information on your report,155,155,38,117,155,155,66,0
+2023-09-01,Credit card,"Other features, terms, or problems",469,469,141,328,469,469,280,0
+2023-09-01,Credit card,Problem when making payments,293,293,89,204,293,293,149,0
+2023-09-01,Credit card,Problem with a company's investigation into an existing problem,1272,1272,704,568,1271,1272,1095,0
+2023-09-01,Credit card,Problem with a purchase shown on your statement,1016,1016,363,653,1015,1016,605,0
+2023-09-01,Credit card,Problem with fraud alerts or security freezes,4,4,2,2,4,4,3,0
+2023-09-01,Credit card,Struggling to pay your bill,55,55,11,44,55,55,30,0
+2023-09-01,Credit card,Trouble using your card,156,156,25,131,155,156,96,0
+2023-09-01,Credit card,Unable to get your credit report or credit score,2,2,0,2,2,2,0,0
+2023-09-01,Wallet / transfer,Confusing or misleading advertising or marketing,5,5,1,4,5,5,1,0
+2023-09-01,Wallet / transfer,Confusing or missing disclosures,14,14,1,13,12,14,11,0
+2023-09-01,Wallet / transfer,Fraud or scam,274,274,38,236,272,274,172,0
+2023-09-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",59,59,9,49,58,59,27,0
+2023-09-01,Wallet / transfer,Money was not available when promised,21,21,9,12,19,21,13,0
+2023-09-01,Wallet / transfer,Other service problem,3,3,0,3,3,3,2,0
+2023-09-01,Wallet / transfer,Other transaction problem,112,112,15,97,112,112,70,0
+2023-09-01,Wallet / transfer,"Overdraft, savings, or rewards features",4,4,0,4,4,4,3,0
+2023-09-01,Wallet / transfer,Problem adding money,2,2,1,1,2,2,2,0
+2023-09-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,104,104,25,79,104,104,79,0
+2023-09-01,Wallet / transfer,Unauthorized transactions or other transaction problem,134,134,14,120,134,134,77,0
+2023-09-01,Wallet / transfer,Unexpected or other fees,9,9,2,7,9,9,6,0
+2023-09-01,Wallet / transfer,Wrong amount charged or received,3,3,1,1,2,3,3,0
+2023-10-01,Credit card,"Advertising and marketing, including promotional offers",156,156,39,117,156,156,108,0
+2023-10-01,Credit card,Closing your account,311,311,75,235,310,311,200,0
+2023-10-01,Credit card,Credit monitoring or identity theft protection services,11,11,3,8,11,11,4,0
+2023-10-01,Credit card,Fees or interest,428,428,187,241,427,428,278,0
+2023-10-01,Credit card,Getting a credit card,875,875,334,541,873,875,374,0
+2023-10-01,Credit card,Improper use of your report,94,94,28,66,94,94,49,0
+2023-10-01,Credit card,Incorrect information on your report,168,168,57,111,167,168,71,0
+2023-10-01,Credit card,"Other features, terms, or problems",893,893,328,565,893,893,317,0
+2023-10-01,Credit card,Problem when making payments,293,293,84,208,289,293,147,0
+2023-10-01,Credit card,Problem with a company's investigation into an existing problem,1167,1167,662,505,1167,1167,1042,0
+2023-10-01,Credit card,Problem with a purchase shown on your statement,1200,1200,455,745,1200,1200,699,0
+2023-10-01,Credit card,Problem with fraud alerts or security freezes,3,3,1,2,3,3,2,0
+2023-10-01,Credit card,Struggling to pay your bill,61,61,6,55,61,61,36,0
+2023-10-01,Credit card,Trouble using your card,149,149,30,119,149,149,95,0
+2023-10-01,Credit card,Unable to get your credit report or credit score,1,1,0,1,1,1,1,0
+2023-10-01,Wallet / transfer,Confusing or misleading advertising or marketing,2,2,1,1,1,2,2,0
+2023-10-01,Wallet / transfer,Confusing or missing disclosures,19,19,1,18,19,19,14,0
+2023-10-01,Wallet / transfer,Fraud or scam,303,303,36,267,300,303,183,0
+2023-10-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",75,75,2,73,74,75,56,0
+2023-10-01,Wallet / transfer,Money was not available when promised,36,36,4,32,36,36,22,0
+2023-10-01,Wallet / transfer,Other service problem,18,18,1,17,18,18,14,0
+2023-10-01,Wallet / transfer,Other transaction problem,91,91,5,86,90,91,63,0
+2023-10-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,0,1,1,1,1,0
+2023-10-01,Wallet / transfer,Problem adding money,5,5,0,5,5,5,3,0
+2023-10-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,119,119,16,103,114,119,83,0
+2023-10-01,Wallet / transfer,Unauthorized transactions or other transaction problem,130,130,20,110,129,130,74,0
+2023-10-01,Wallet / transfer,Unexpected or other fees,14,14,4,10,14,14,10,0
+2023-10-01,Wallet / transfer,Wrong amount charged or received,9,9,2,7,9,9,8,0
+2023-11-01,Credit card,"Advertising and marketing, including promotional offers",188,188,53,135,188,188,119,0
+2023-11-01,Credit card,Closing your account,255,255,55,200,255,255,144,0
+2023-11-01,Credit card,Credit monitoring or identity theft protection services,9,9,3,6,9,9,4,0
+2023-11-01,Credit card,Fees or interest,375,375,155,220,374,375,246,0
+2023-11-01,Credit card,Getting a credit card,781,781,281,500,779,781,358,0
+2023-11-01,Credit card,Improper use of your report,75,75,21,54,75,75,35,0
+2023-11-01,Credit card,Incorrect information on your report,423,423,175,248,423,423,313,0
+2023-11-01,Credit card,"Other features, terms, or problems",722,722,255,467,721,722,283,0
+2023-11-01,Credit card,Problem when making payments,311,311,108,203,311,311,155,0
+2023-11-01,Credit card,Problem with a company's investigation into an existing problem,729,729,402,327,729,729,405,0
+2023-11-01,Credit card,Problem with a purchase shown on your statement,1075,1075,448,627,1072,1075,617,0
+2023-11-01,Credit card,Problem with fraud alerts or security freezes,5,5,0,5,5,5,2,0
+2023-11-01,Credit card,Struggling to pay your bill,42,42,11,31,42,42,24,0
+2023-11-01,Credit card,Trouble using your card,161,161,28,133,161,161,107,0
+2023-11-01,Credit card,Unable to get your credit report or credit score,2,2,0,2,2,2,1,0
+2023-11-01,Wallet / transfer,Confusing or misleading advertising or marketing,2,2,0,2,2,2,1,0
+2023-11-01,Wallet / transfer,Confusing or missing disclosures,14,14,2,12,13,14,7,0
+2023-11-01,Wallet / transfer,Fraud or scam,260,260,34,226,258,260,177,0
+2023-11-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",77,77,10,67,76,77,48,0
+2023-11-01,Wallet / transfer,Money was not available when promised,44,44,7,37,44,44,30,0
+2023-11-01,Wallet / transfer,Other service problem,11,11,2,9,11,11,9,0
+2023-11-01,Wallet / transfer,Other transaction problem,108,108,12,96,108,108,70,0
+2023-11-01,Wallet / transfer,"Overdraft, savings, or rewards features",3,3,1,2,3,3,2,0
+2023-11-01,Wallet / transfer,Problem adding money,3,3,1,2,3,3,3,0
+2023-11-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,106,106,18,88,105,106,67,0
+2023-11-01,Wallet / transfer,Unauthorized transactions or other transaction problem,103,103,19,84,101,103,67,0
+2023-11-01,Wallet / transfer,Unexpected or other fees,13,13,1,12,13,13,7,0
+2023-11-01,Wallet / transfer,Wrong amount charged or received,4,4,0,4,4,4,1,0
+2023-12-01,Credit card,"Advertising and marketing, including promotional offers",178,178,39,139,177,178,123,0
+2023-12-01,Credit card,Closing your account,307,307,48,259,307,307,200,0
+2023-12-01,Credit card,Credit monitoring or identity theft protection services,13,13,6,7,13,13,6,0
+2023-12-01,Credit card,Fees or interest,366,366,153,212,365,366,227,0
+2023-12-01,Credit card,Getting a credit card,768,768,218,550,768,768,335,0
+2023-12-01,Credit card,Improper use of your report,76,76,24,52,76,76,39,0
+2023-12-01,Credit card,Incorrect information on your report,299,299,115,184,298,299,219,0
+2023-12-01,Credit card,"Other features, terms, or problems",528,528,168,359,527,528,311,0
+2023-12-01,Credit card,Problem when making payments,299,299,97,202,299,299,165,0
+2023-12-01,Credit card,Problem with a company's investigation into an existing problem,581,581,310,271,581,581,298,0
+2023-12-01,Credit card,Problem with a purchase shown on your statement,1116,1116,469,647,1114,1116,643,0
+2023-12-01,Credit card,Problem with fraud alerts or security freezes,2,2,1,1,2,2,0,0
+2023-12-01,Credit card,Struggling to pay your bill,63,63,11,52,62,63,34,0
+2023-12-01,Credit card,Trouble using your card,177,177,37,140,176,177,105,0
+2023-12-01,Credit card,Unable to get your credit report or credit score,3,3,0,3,3,3,1,0
+2023-12-01,Wallet / transfer,Confusing or misleading advertising or marketing,1,1,0,1,1,1,0,0
+2023-12-01,Wallet / transfer,Confusing or missing disclosures,14,14,0,14,14,14,9,0
+2023-12-01,Wallet / transfer,Fraud or scam,318,318,39,279,314,318,209,0
+2023-12-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",67,67,3,64,66,67,31,0
+2023-12-01,Wallet / transfer,Money was not available when promised,46,46,5,41,45,46,31,0
+2023-12-01,Wallet / transfer,Other service problem,15,15,1,14,15,15,7,0
+2023-12-01,Wallet / transfer,Other transaction problem,90,90,11,79,89,90,61,0
+2023-12-01,Wallet / transfer,"Overdraft, savings, or rewards features",2,2,1,1,2,2,1,0
+2023-12-01,Wallet / transfer,Problem adding money,9,9,0,9,9,9,8,0
+2023-12-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,95,95,12,82,92,95,69,0
+2023-12-01,Wallet / transfer,Unauthorized transactions or other transaction problem,125,125,15,110,124,125,74,0
+2023-12-01,Wallet / transfer,Unexpected or other fees,13,13,1,12,13,13,5,0
+2023-12-01,Wallet / transfer,Wrong amount charged or received,6,6,1,4,5,6,3,0
+2024-01-01,Credit card,"Advertising and marketing, including promotional offers",197,197,52,145,197,197,139,0
+2024-01-01,Credit card,Closing your account,303,303,56,247,303,303,181,0
+2024-01-01,Credit card,Credit monitoring or identity theft protection services,10,10,1,9,10,10,8,0
+2024-01-01,Credit card,Fees or interest,454,454,193,261,454,454,260,0
+2024-01-01,Credit card,Getting a credit card,834,834,246,588,834,834,358,0
+2024-01-01,Credit card,Improper use of your report,63,63,14,49,63,63,27,0
+2024-01-01,Credit card,Incorrect information on your report,502,502,223,279,502,502,377,0
+2024-01-01,Credit card,"Other features, terms, or problems",544,544,168,376,544,544,331,0
+2024-01-01,Credit card,Problem when making payments,349,349,106,243,348,349,171,0
+2024-01-01,Credit card,Problem with a company's investigation into an existing problem,558,558,301,257,558,558,256,0
+2024-01-01,Credit card,Problem with a purchase shown on your statement,1190,1190,472,717,1188,1190,666,0
+2024-01-01,Credit card,Problem with fraud alerts or security freezes,4,4,1,3,4,4,2,0
+2024-01-01,Credit card,Struggling to pay your bill,53,53,13,40,53,53,26,0
+2024-01-01,Credit card,Trouble using your card,185,185,27,158,185,185,114,0
+2024-01-01,Credit card,Unable to get your credit report or credit score,1,1,0,1,1,1,1,0
+2024-01-01,Wallet / transfer,Confusing or misleading advertising or marketing,4,4,0,4,4,4,4,0
+2024-01-01,Wallet / transfer,Confusing or missing disclosures,16,16,3,13,14,16,9,0
+2024-01-01,Wallet / transfer,Fraud or scam,311,311,40,271,309,311,197,0
+2024-01-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",80,80,3,77,78,80,46,0
+2024-01-01,Wallet / transfer,Money was not available when promised,50,50,9,41,47,50,27,0
+2024-01-01,Wallet / transfer,Other service problem,9,9,2,7,9,9,6,0
+2024-01-01,Wallet / transfer,Other transaction problem,119,119,26,93,117,119,82,0
+2024-01-01,Wallet / transfer,"Overdraft, savings, or rewards features",2,2,0,2,2,2,0,0
+2024-01-01,Wallet / transfer,Problem adding money,5,5,0,5,5,5,3,0
+2024-01-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,93,93,16,77,88,93,61,0
+2024-01-01,Wallet / transfer,Unauthorized transactions or other transaction problem,117,117,24,93,114,117,71,0
+2024-01-01,Wallet / transfer,Unexpected or other fees,12,12,1,11,12,12,9,0
+2024-01-01,Wallet / transfer,Wrong amount charged or received,8,8,1,7,8,8,8,0
+2024-02-01,Credit card,"Advertising and marketing, including promotional offers",180,180,53,127,179,180,117,0
+2024-02-01,Credit card,Closing your account,352,352,84,268,351,352,212,0
+2024-02-01,Credit card,Credit monitoring or identity theft protection services,18,18,9,9,18,18,9,0
+2024-02-01,Credit card,Fees or interest,445,445,181,264,445,445,281,0
+2024-02-01,Credit card,Getting a credit card,706,706,216,490,705,706,291,0
+2024-02-01,Credit card,Improper use of your report,83,83,25,58,83,83,33,0
+2024-02-01,Credit card,Incorrect information on your report,429,429,192,237,429,429,304,0
+2024-02-01,Credit card,"Other features, terms, or problems",533,533,181,352,533,533,315,0
+2024-02-01,Credit card,Problem when making payments,379,379,113,266,379,379,191,0
+2024-02-01,Credit card,Problem with a company's investigation into an existing problem,596,596,308,288,596,596,292,0
+2024-02-01,Credit card,Problem with a purchase shown on your statement,1214,1214,465,748,1212,1214,705,0
+2024-02-01,Credit card,Problem with fraud alerts or security freezes,3,3,2,1,3,3,2,0
+2024-02-01,Credit card,Struggling to pay your bill,54,54,16,38,54,54,20,0
+2024-02-01,Credit card,Trouble using your card,187,187,30,157,187,187,117,0
+2024-02-01,Credit card,Unable to get your credit report or credit score,3,3,2,1,3,3,2,0
+2024-02-01,Wallet / transfer,Confusing or misleading advertising or marketing,5,5,1,4,4,5,4,0
+2024-02-01,Wallet / transfer,Confusing or missing disclosures,11,11,1,10,10,11,9,0
+2024-02-01,Wallet / transfer,Fraud or scam,341,341,34,306,336,341,214,0
+2024-02-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",69,69,12,57,69,69,43,0
+2024-02-01,Wallet / transfer,Money was not available when promised,42,42,5,37,40,42,20,0
+2024-02-01,Wallet / transfer,Other service problem,12,12,0,12,12,12,7,0
+2024-02-01,Wallet / transfer,Other transaction problem,119,119,17,102,119,119,76,0
+2024-02-01,Wallet / transfer,"Overdraft, savings, or rewards features",3,3,0,3,3,3,3,0
+2024-02-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,114,114,30,83,109,114,79,0
+2024-02-01,Wallet / transfer,Unauthorized transactions or other transaction problem,123,123,21,102,123,123,72,0
+2024-02-01,Wallet / transfer,Unexpected or other fees,11,11,2,9,11,11,10,0
+2024-02-01,Wallet / transfer,Wrong amount charged or received,4,4,1,3,4,4,3,0
+2024-03-01,Credit card,"Advertising and marketing, including promotional offers",242,242,73,169,241,242,181,0
+2024-03-01,Credit card,Closing your account,328,328,79,249,327,328,181,0
+2024-03-01,Credit card,Credit monitoring or identity theft protection services,18,18,2,16,18,18,10,0
+2024-03-01,Credit card,Fees or interest,495,495,202,293,494,495,299,0
+2024-03-01,Credit card,Getting a credit card,798,798,234,564,797,798,345,0
+2024-03-01,Credit card,Improper use of your report,91,91,18,73,91,91,31,0
+2024-03-01,Credit card,Incorrect information on your report,608,608,268,339,607,608,482,0
+2024-03-01,Credit card,"Other features, terms, or problems",560,560,170,390,560,560,331,0
+2024-03-01,Credit card,Problem when making payments,386,386,116,270,385,386,192,0
+2024-03-01,Credit card,Problem with a company's investigation into an existing problem,787,787,443,344,787,787,554,0
+2024-03-01,Credit card,Problem with a purchase shown on your statement,1282,1282,527,754,1274,1282,701,0
+2024-03-01,Credit card,Problem with fraud alerts or security freezes,5,5,1,4,5,5,4,0
+2024-03-01,Credit card,Struggling to pay your bill,59,59,20,39,59,59,31,0
+2024-03-01,Credit card,Trouble using your card,229,229,39,190,227,229,141,0
+2024-03-01,Credit card,Unable to get your credit report or credit score,1,1,0,1,1,1,1,0
+2024-03-01,Wallet / transfer,Confusing or misleading advertising or marketing,7,7,1,6,7,7,4,0
+2024-03-01,Wallet / transfer,Confusing or missing disclosures,13,13,3,10,13,13,9,0
+2024-03-01,Wallet / transfer,Fraud or scam,281,281,33,248,277,281,174,0
+2024-03-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",49,49,3,46,48,49,31,0
+2024-03-01,Wallet / transfer,Money was not available when promised,77,77,29,48,76,77,52,0
+2024-03-01,Wallet / transfer,Other service problem,14,14,3,11,14,14,9,0
+2024-03-01,Wallet / transfer,Other transaction problem,117,117,14,103,115,117,70,0
+2024-03-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,0,1,1,1,1,0
+2024-03-01,Wallet / transfer,Problem adding money,4,4,0,4,3,4,1,0
+2024-03-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,125,125,18,107,116,125,86,0
+2024-03-01,Wallet / transfer,Unauthorized transactions or other transaction problem,164,164,24,140,163,164,89,0
+2024-03-01,Wallet / transfer,Unexpected or other fees,17,17,2,15,16,17,10,0
+2024-03-01,Wallet / transfer,Wrong amount charged or received,8,8,4,4,8,8,7,0
+2024-04-01,Credit card,"Advertising and marketing, including promotional offers",492,492,264,228,491,492,289,0
+2024-04-01,Credit card,Closing your account,337,337,77,260,336,337,209,0
+2024-04-01,Credit card,Credit monitoring or identity theft protection services,23,23,7,16,23,23,15,0
+2024-04-01,Credit card,Fees or interest,540,540,237,303,540,540,305,0
+2024-04-01,Credit card,Getting a credit card,752,752,248,503,750,752,323,0
+2024-04-01,Credit card,Improper use of your report,81,81,20,61,81,81,31,0
+2024-04-01,Credit card,Incorrect information on your report,627,627,316,311,627,627,405,0
+2024-04-01,Credit card,"Other features, terms, or problems",591,591,182,409,587,591,369,0
+2024-04-01,Credit card,Problem when making payments,340,340,108,232,339,340,173,0
+2024-04-01,Credit card,Problem with a company's investigation into an existing problem,1430,1430,815,615,1430,1430,843,0
+2024-04-01,Credit card,Problem with a purchase shown on your statement,1234,1234,512,722,1230,1234,694,0
+2024-04-01,Credit card,Problem with fraud alerts or security freezes,10,10,4,6,10,10,6,0
+2024-04-01,Credit card,Struggling to pay your bill,53,53,7,46,53,53,31,0
+2024-04-01,Credit card,Trouble using your card,165,165,18,147,163,165,100,0
+2024-04-01,Credit card,Unable to get your credit report or credit score,1,1,1,0,1,1,0,0
+2024-04-01,Wallet / transfer,Confusing or misleading advertising or marketing,2,2,0,2,2,2,1,0
+2024-04-01,Wallet / transfer,Confusing or missing disclosures,15,15,1,14,13,15,10,0
+2024-04-01,Wallet / transfer,Fraud or scam,289,289,33,255,286,289,169,0
+2024-04-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",60,60,6,54,59,60,35,0
+2024-04-01,Wallet / transfer,Money was not available when promised,49,49,7,42,48,49,31,0
+2024-04-01,Wallet / transfer,Other service problem,20,20,2,18,20,20,14,0
+2024-04-01,Wallet / transfer,Other transaction problem,132,132,23,109,130,132,81,0
+2024-04-01,Wallet / transfer,Problem adding money,6,6,1,5,6,6,3,0
+2024-04-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,96,96,16,80,94,96,68,0
+2024-04-01,Wallet / transfer,Unauthorized transactions or other transaction problem,111,111,19,92,110,111,62,0
+2024-04-01,Wallet / transfer,Unexpected or other fees,12,12,1,11,12,12,7,0
+2024-04-01,Wallet / transfer,Wrong amount charged or received,3,3,0,3,3,3,1,0
+2024-05-01,Credit card,"Advertising and marketing, including promotional offers",253,253,80,173,251,253,135,0
+2024-05-01,Credit card,Closing your account,367,367,89,278,367,367,204,0
+2024-05-01,Credit card,Credit monitoring or identity theft protection services,12,12,3,9,12,12,9,0
+2024-05-01,Credit card,Fees or interest,514,514,198,316,514,514,319,0
+2024-05-01,Credit card,Getting a credit card,726,726,279,447,724,726,288,0
+2024-05-01,Credit card,Improper use of your report,61,61,28,33,61,61,32,0
+2024-05-01,Credit card,Incorrect information on your report,907,907,469,437,906,907,317,0
+2024-05-01,Credit card,"Other features, terms, or problems",606,606,153,452,604,606,350,0
+2024-05-01,Credit card,Problem when making payments,304,304,90,214,302,304,161,0
+2024-05-01,Credit card,Problem with a company's investigation into an existing problem,1517,1517,815,702,1517,1517,925,0
+2024-05-01,Credit card,Problem with a purchase shown on your statement,1232,1232,505,727,1229,1232,692,0
+2024-05-01,Credit card,Problem with fraud alerts or security freezes,8,8,0,8,8,8,7,0
+2024-05-01,Credit card,Struggling to pay your bill,76,76,17,59,76,76,29,0
+2024-05-01,Credit card,Trouble using your card,173,173,35,138,171,173,111,0
+2024-05-01,Credit card,Unable to get your credit report or credit score,4,4,0,4,4,4,1,0
+2024-05-01,Wallet / transfer,Confusing or misleading advertising or marketing,1,1,0,1,1,1,1,0
+2024-05-01,Wallet / transfer,Confusing or missing disclosures,10,10,2,8,10,10,7,0
+2024-05-01,Wallet / transfer,Fraud or scam,295,295,37,258,295,295,162,0
+2024-05-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",65,65,12,53,65,65,31,0
+2024-05-01,Wallet / transfer,Money was not available when promised,47,47,10,37,46,47,29,0
+2024-05-01,Wallet / transfer,Other service problem,14,14,1,13,14,14,10,0
+2024-05-01,Wallet / transfer,Other transaction problem,105,105,18,87,105,105,60,0
+2024-05-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,0,1,1,1,1,0
+2024-05-01,Wallet / transfer,Problem adding money,11,11,3,8,11,11,3,0
+2024-05-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,103,103,18,85,103,103,70,0
+2024-05-01,Wallet / transfer,Unauthorized transactions or other transaction problem,128,128,23,104,127,128,80,0
+2024-05-01,Wallet / transfer,Unexpected or other fees,10,10,1,9,10,10,9,0
+2024-05-01,Wallet / transfer,Wrong amount charged or received,5,5,2,3,4,5,2,0
+2024-06-01,Credit card,"Advertising and marketing, including promotional offers",171,171,39,132,171,171,116,0
+2024-06-01,Credit card,Closing your account,344,344,74,270,344,344,191,0
+2024-06-01,Credit card,Credit monitoring or identity theft protection services,13,13,3,10,13,13,7,0
+2024-06-01,Credit card,Fees or interest,529,529,226,303,528,529,316,0
+2024-06-01,Credit card,Getting a credit card,778,778,327,451,777,778,355,0
+2024-06-01,Credit card,Improper use of your report,57,57,16,41,57,57,27,0
+2024-06-01,Credit card,Incorrect information on your report,1103,1103,578,525,1102,1103,115,0
+2024-06-01,Credit card,"Other features, terms, or problems",507,507,158,349,507,507,317,0
+2024-06-01,Credit card,Problem when making payments,295,295,98,197,294,295,160,0
+2024-06-01,Credit card,Problem with a company's investigation into an existing problem,413,413,203,210,413,413,138,0
+2024-06-01,Credit card,Problem with a purchase shown on your statement,1091,1091,436,655,1091,1091,600,0
+2024-06-01,Credit card,Problem with fraud alerts or security freezes,6,6,2,4,6,6,3,0
+2024-06-01,Credit card,Struggling to pay your bill,54,54,10,44,54,54,35,0
+2024-06-01,Credit card,Trouble using your card,171,171,31,140,169,171,102,0
+2024-06-01,Credit card,Unable to get your credit report or credit score,3,3,0,3,3,3,2,0
+2024-06-01,Wallet / transfer,Confusing or misleading advertising or marketing,4,4,2,2,4,4,2,0
+2024-06-01,Wallet / transfer,Confusing or missing disclosures,7,7,1,6,7,7,6,0
+2024-06-01,Wallet / transfer,Fraud or scam,326,326,27,299,321,326,174,0
+2024-06-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",40,40,6,34,39,40,23,0
+2024-06-01,Wallet / transfer,Money was not available when promised,46,46,4,42,44,46,28,0
+2024-06-01,Wallet / transfer,Other service problem,10,10,2,8,9,10,6,0
+2024-06-01,Wallet / transfer,Other transaction problem,104,104,17,87,104,104,60,0
+2024-06-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,0,1,1,1,1,0
+2024-06-01,Wallet / transfer,Problem adding money,6,6,0,6,6,6,3,0
+2024-06-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,98,98,20,77,97,98,81,0
+2024-06-01,Wallet / transfer,Unauthorized transactions or other transaction problem,129,129,18,111,128,129,75,0
+2024-06-01,Wallet / transfer,Unexpected or other fees,13,13,0,13,13,13,11,0
+2024-06-01,Wallet / transfer,Wrong amount charged or received,7,7,1,6,7,7,2,0
+2024-07-01,Credit card,"Advertising and marketing, including promotional offers",208,208,63,145,208,208,141,0
+2024-07-01,Credit card,Closing your account,369,369,84,284,368,369,214,0
+2024-07-01,Credit card,Credit monitoring or identity theft protection services,14,14,3,11,14,14,5,0
+2024-07-01,Credit card,Fees or interest,538,538,214,323,536,538,334,0
+2024-07-01,Credit card,Getting a credit card,773,773,292,481,773,773,327,0
+2024-07-01,Credit card,Improper use of your report,67,67,30,37,67,67,21,0
+2024-07-01,Credit card,Incorrect information on your report,1536,1536,839,697,1536,1536,110,0
+2024-07-01,Credit card,"Other features, terms, or problems",517,517,145,372,517,517,303,0
+2024-07-01,Credit card,Problem when making payments,349,349,100,249,349,349,179,0
+2024-07-01,Credit card,Problem with a company's investigation into an existing problem,323,323,162,161,322,323,47,0
+2024-07-01,Credit card,Problem with a purchase shown on your statement,1236,1236,508,728,1231,1236,699,0
+2024-07-01,Credit card,Problem with fraud alerts or security freezes,4,4,4,0,4,4,2,0
+2024-07-01,Credit card,Struggling to pay your bill,70,70,13,57,70,70,41,0
+2024-07-01,Credit card,Trouble using your card,186,186,44,142,186,186,118,0
+2024-07-01,Credit card,Unable to get your credit report or credit score,2,2,1,1,2,2,1,0
+2024-07-01,Wallet / transfer,Confusing or misleading advertising or marketing,3,3,1,2,3,3,3,0
+2024-07-01,Wallet / transfer,Confusing or missing disclosures,11,11,1,10,11,11,7,0
+2024-07-01,Wallet / transfer,Fraud or scam,338,338,40,298,334,338,180,0
+2024-07-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",56,56,9,47,56,56,25,0
+2024-07-01,Wallet / transfer,Money was not available when promised,46,46,8,38,46,46,35,0
+2024-07-01,Wallet / transfer,Other service problem,11,11,1,10,11,11,7,0
+2024-07-01,Wallet / transfer,Other transaction problem,114,114,16,98,113,114,67,0
+2024-07-01,Wallet / transfer,"Overdraft, savings, or rewards features",4,4,1,3,4,4,1,0
+2024-07-01,Wallet / transfer,Problem adding money,5,5,0,5,5,5,1,0
+2024-07-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,108,108,17,91,107,108,77,0
+2024-07-01,Wallet / transfer,Unauthorized transactions or other transaction problem,143,143,32,111,143,143,87,0
+2024-07-01,Wallet / transfer,Unexpected or other fees,10,10,1,9,10,10,7,0
+2024-07-01,Wallet / transfer,Wrong amount charged or received,7,7,2,5,7,7,7,0
+2024-08-01,Credit card,"Advertising and marketing, including promotional offers",208,208,61,147,206,208,143,0
+2024-08-01,Credit card,Closing your account,353,353,82,271,351,353,227,0
+2024-08-01,Credit card,Credit monitoring or identity theft protection services,16,16,6,10,16,16,11,0
+2024-08-01,Credit card,Fees or interest,624,624,266,357,623,624,366,0
+2024-08-01,Credit card,Getting a credit card,971,971,344,626,967,971,406,0
+2024-08-01,Credit card,Improper use of your report,69,69,25,43,68,69,35,0
+2024-08-01,Credit card,Incorrect information on your report,1962,1962,1044,918,1962,1962,158,0
+2024-08-01,Credit card,"Other features, terms, or problems",563,563,161,401,561,563,326,0
+2024-08-01,Credit card,Problem when making payments,356,356,119,236,355,356,185,0
+2024-08-01,Credit card,Problem with a company's investigation into an existing problem,699,699,330,369,699,699,45,0
+2024-08-01,Credit card,Problem with a purchase shown on your statement,1209,1209,479,730,1205,1209,686,0
+2024-08-01,Credit card,Problem with fraud alerts or security freezes,3,3,2,1,3,3,3,0
+2024-08-01,Credit card,Struggling to pay your bill,99,99,24,75,99,99,49,0
+2024-08-01,Credit card,Trouble using your card,219,219,46,173,216,219,142,0
+2024-08-01,Credit card,Unable to get your credit report or credit score,4,4,0,4,4,4,2,0
+2024-08-01,Wallet / transfer,Confusing or misleading advertising or marketing,3,3,0,2,2,3,2,0
+2024-08-01,Wallet / transfer,Confusing or missing disclosures,21,21,4,16,20,21,13,0
+2024-08-01,Wallet / transfer,Fraud or scam,415,415,28,387,412,415,212,0
+2024-08-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",69,69,4,65,69,69,30,0
+2024-08-01,Wallet / transfer,Money was not available when promised,40,40,4,36,40,40,24,0
+2024-08-01,Wallet / transfer,Other service problem,10,10,2,8,10,10,6,0
+2024-08-01,Wallet / transfer,Other transaction problem,136,136,20,116,134,136,95,0
+2024-08-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,0,1,1,1,0,0
+2024-08-01,Wallet / transfer,Problem adding money,14,14,1,13,14,14,7,0
+2024-08-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,135,135,28,107,134,135,89,0
+2024-08-01,Wallet / transfer,Unauthorized transactions or other transaction problem,163,163,26,136,161,163,82,0
+2024-08-01,Wallet / transfer,Unexpected or other fees,11,11,1,10,11,11,5,0
+2024-08-01,Wallet / transfer,Wrong amount charged or received,7,7,2,5,6,7,5,0
+2024-09-01,Credit card,"Advertising and marketing, including promotional offers",186,186,55,131,186,186,125,0
+2024-09-01,Credit card,Closing your account,353,353,88,265,352,353,210,0
+2024-09-01,Credit card,Credit monitoring or identity theft protection services,12,12,4,8,12,12,5,0
+2024-09-01,Credit card,Fees or interest,535,535,225,310,535,535,329,0
+2024-09-01,Credit card,Getting a credit card,905,905,352,553,903,905,439,0
+2024-09-01,Credit card,Improper use of your report,58,58,7,51,58,58,26,0
+2024-09-01,Credit card,Incorrect information on your report,2000,2000,978,1022,1999,2000,208,0
+2024-09-01,Credit card,"Other features, terms, or problems",583,583,170,413,582,583,320,0
+2024-09-01,Credit card,Problem when making payments,342,342,121,221,340,342,177,0
+2024-09-01,Credit card,Problem with a company's investigation into an existing problem,811,811,390,421,810,811,73,0
+2024-09-01,Credit card,Problem with a purchase shown on your statement,1125,1125,449,676,1113,1125,616,0
+2024-09-01,Credit card,Problem with fraud alerts or security freezes,7,7,5,2,7,7,5,0
+2024-09-01,Credit card,Struggling to pay your bill,67,67,20,47,67,67,27,0
+2024-09-01,Credit card,Trouble using your card,200,200,45,155,199,200,120,0
+2024-09-01,Credit card,Unable to get your credit report or credit score,1,1,0,1,1,1,1,0
+2024-09-01,Wallet / transfer,Confusing or misleading advertising or marketing,5,5,0,5,5,5,2,0
+2024-09-01,Wallet / transfer,Confusing or missing disclosures,14,14,2,12,14,14,8,0
+2024-09-01,Wallet / transfer,Fraud or scam,297,297,30,267,296,297,160,0
+2024-09-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",79,79,6,73,78,79,39,0
+2024-09-01,Wallet / transfer,Money was not available when promised,60,60,8,52,60,60,45,0
+2024-09-01,Wallet / transfer,Other service problem,20,20,1,19,20,20,13,0
+2024-09-01,Wallet / transfer,Other transaction problem,107,107,14,93,106,107,65,0
+2024-09-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,0,1,1,1,0,0
+2024-09-01,Wallet / transfer,Problem adding money,3,3,0,3,3,3,3,0
+2024-09-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,117,117,15,102,116,117,83,0
+2024-09-01,Wallet / transfer,Unauthorized transactions or other transaction problem,120,120,26,94,118,120,76,0
+2024-09-01,Wallet / transfer,Unexpected or other fees,11,11,5,6,11,11,6,0
+2024-09-01,Wallet / transfer,Wrong amount charged or received,7,7,1,6,7,7,4,0
+2024-10-01,Credit card,"Advertising and marketing, including promotional offers",209,209,62,147,208,209,141,0
+2024-10-01,Credit card,Closing your account,382,382,81,301,382,382,212,0
+2024-10-01,Credit card,Credit monitoring or identity theft protection services,12,12,2,10,12,12,7,0
+2024-10-01,Credit card,Fees or interest,573,573,232,341,572,573,337,0
+2024-10-01,Credit card,Getting a credit card,865,865,292,571,863,865,384,0
+2024-10-01,Credit card,Improper use of your report,83,83,31,52,83,83,35,0
+2024-10-01,Credit card,Incorrect information on your report,1513,1513,732,781,1511,1513,141,0
+2024-10-01,Credit card,"Other features, terms, or problems",595,595,195,399,594,595,347,0
+2024-10-01,Credit card,Problem when making payments,366,366,120,246,365,366,201,0
+2024-10-01,Credit card,Problem with a company's investigation into an existing problem,993,993,502,491,993,993,91,0
+2024-10-01,Credit card,Problem with a purchase shown on your statement,1303,1303,478,824,1301,1303,703,0
+2024-10-01,Credit card,Problem with fraud alerts or security freezes,3,3,1,2,3,3,2,0
+2024-10-01,Credit card,Struggling to pay your bill,75,75,15,60,75,75,44,0
+2024-10-01,Credit card,Trouble using your card,201,201,31,170,200,201,122,0
+2024-10-01,Credit card,Unable to get your credit report or credit score,3,3,2,1,3,3,1,0
+2024-10-01,Wallet / transfer,Confusing or misleading advertising or marketing,3,3,0,3,3,3,0,0
+2024-10-01,Wallet / transfer,Confusing or missing disclosures,22,22,4,18,22,22,18,0
+2024-10-01,Wallet / transfer,Fraud or scam,331,331,31,300,331,331,184,0
+2024-10-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",60,60,8,51,58,60,27,0
+2024-10-01,Wallet / transfer,Money was not available when promised,40,40,8,32,40,40,31,0
+2024-10-01,Wallet / transfer,Other service problem,16,16,0,16,16,16,14,0
+2024-10-01,Wallet / transfer,Other transaction problem,135,135,17,118,135,135,92,0
+2024-10-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,0,1,1,1,1,0
+2024-10-01,Wallet / transfer,Problem adding money,11,11,0,11,11,11,8,0
+2024-10-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,108,108,17,91,106,108,72,0
+2024-10-01,Wallet / transfer,Unauthorized transactions or other transaction problem,155,155,21,134,155,155,96,0
+2024-10-01,Wallet / transfer,Unexpected or other fees,6,6,0,6,6,6,5,0
+2024-10-01,Wallet / transfer,Wrong amount charged or received,6,6,0,6,6,6,4,0
+2024-11-01,Credit card,"Advertising and marketing, including promotional offers",205,205,57,148,204,205,131,0
+2024-11-01,Credit card,Closing your account,363,363,77,286,363,363,218,0
+2024-11-01,Credit card,Credit monitoring or identity theft protection services,15,15,7,8,15,15,6,0
+2024-11-01,Credit card,Fees or interest,527,527,186,341,527,527,337,0
+2024-11-01,Credit card,Getting a credit card,766,766,261,505,765,766,330,0
+2024-11-01,Credit card,Improper use of your report,54,54,19,35,54,54,19,0
+2024-11-01,Credit card,Incorrect information on your report,1049,1049,475,574,1047,1049,108,0
+2024-11-01,Credit card,"Other features, terms, or problems",543,543,164,378,540,543,323,0
+2024-11-01,Credit card,Problem when making payments,298,298,82,216,298,298,168,0
+2024-11-01,Credit card,Problem with a company's investigation into an existing problem,803,803,418,385,803,803,142,0
+2024-11-01,Credit card,Problem with a purchase shown on your statement,1185,1185,465,720,1185,1185,683,0
+2024-11-01,Credit card,Problem with fraud alerts or security freezes,8,8,5,3,8,8,6,0
+2024-11-01,Credit card,Struggling to pay your bill,87,87,22,64,86,87,43,0
+2024-11-01,Credit card,Trouble using your card,190,190,33,157,189,190,116,0
+2024-11-01,Credit card,Unable to get your credit report or credit score,2,2,0,2,2,2,0,0
+2024-11-01,Wallet / transfer,Confusing or misleading advertising or marketing,5,5,1,4,5,5,4,0
+2024-11-01,Wallet / transfer,Confusing or missing disclosures,9,9,1,8,9,9,8,0
+2024-11-01,Wallet / transfer,Fraud or scam,295,295,27,266,293,295,173,0
+2024-11-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",63,63,10,52,62,63,43,0
+2024-11-01,Wallet / transfer,Money was not available when promised,44,44,7,36,43,44,31,0
+2024-11-01,Wallet / transfer,Other service problem,22,22,2,20,22,22,15,0
+2024-11-01,Wallet / transfer,Other transaction problem,113,113,16,96,111,113,67,0
+2024-11-01,Wallet / transfer,"Overdraft, savings, or rewards features",3,3,1,2,3,3,2,0
+2024-11-01,Wallet / transfer,Problem adding money,5,5,0,5,5,5,2,0
+2024-11-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,123,123,19,103,121,123,91,0
+2024-11-01,Wallet / transfer,Unauthorized transactions or other transaction problem,135,135,20,115,134,135,81,0
+2024-11-01,Wallet / transfer,Unexpected or other fees,7,7,3,4,7,7,5,0
+2024-11-01,Wallet / transfer,Wrong amount charged or received,7,7,3,4,7,7,3,0
+2024-12-01,Credit card,"Advertising and marketing, including promotional offers",215,215,65,150,215,215,151,0
+2024-12-01,Credit card,Closing your account,422,422,76,346,422,422,238,0
+2024-12-01,Credit card,Credit monitoring or identity theft protection services,16,16,3,12,15,16,7,0
+2024-12-01,Credit card,Fees or interest,569,569,235,333,568,569,360,0
+2024-12-01,Credit card,Getting a credit card,809,809,297,511,808,809,370,0
+2024-12-01,Credit card,Improper use of your report,52,52,21,31,52,52,24,0
+2024-12-01,Credit card,Incorrect information on your report,1025,1025,498,527,1025,1025,96,0
+2024-12-01,Credit card,"Other features, terms, or problems",627,627,175,452,627,627,357,0
+2024-12-01,Credit card,Problem when making payments,383,383,120,261,381,383,216,0
+2024-12-01,Credit card,Problem with a company's investigation into an existing problem,981,981,444,537,981,981,112,0
+2024-12-01,Credit card,Problem with a purchase shown on your statement,1294,1294,501,793,1293,1294,790,0
+2024-12-01,Credit card,Problem with fraud alerts or security freezes,2,2,0,2,2,2,1,0
+2024-12-01,Credit card,Struggling to pay your bill,85,85,16,69,85,85,37,0
+2024-12-01,Credit card,Trouble using your card,209,209,29,180,206,209,134,0
+2024-12-01,Credit card,Unable to get your credit report or credit score,8,8,0,8,8,8,4,0
+2024-12-01,Wallet / transfer,Confusing or misleading advertising or marketing,7,7,0,7,7,7,6,0
+2024-12-01,Wallet / transfer,Confusing or missing disclosures,13,13,2,11,13,13,10,0
+2024-12-01,Wallet / transfer,Fraud or scam,423,423,56,367,423,423,278,0
+2024-12-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",68,68,5,63,66,68,38,0
+2024-12-01,Wallet / transfer,Money was not available when promised,51,51,6,44,50,51,35,0
+2024-12-01,Wallet / transfer,Other service problem,22,22,1,21,22,22,13,0
+2024-12-01,Wallet / transfer,Other transaction problem,134,134,18,116,131,134,87,0
+2024-12-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,0,1,1,1,1,0
+2024-12-01,Wallet / transfer,Problem adding money,10,10,1,9,10,10,7,0
+2024-12-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,146,146,18,126,144,146,105,0
+2024-12-01,Wallet / transfer,Unauthorized transactions or other transaction problem,172,172,27,145,171,172,109,0
+2024-12-01,Wallet / transfer,Unexpected or other fees,18,18,1,17,18,18,12,0
+2024-12-01,Wallet / transfer,Wrong amount charged or received,11,11,2,9,11,11,8,0
+2025-01-01,Credit card,"Advertising and marketing, including promotional offers",302,302,86,216,301,302,200,0
+2025-01-01,Credit card,Closing your account,542,542,111,431,541,542,330,0
+2025-01-01,Credit card,Credit monitoring or identity theft protection services,28,28,2,26,28,28,19,0
+2025-01-01,Credit card,Fees or interest,926,926,296,629,924,926,573,1
+2025-01-01,Credit card,Getting a credit card,1061,1061,375,686,1056,1061,472,0
+2025-01-01,Credit card,Improper use of your report,104,104,17,87,104,104,60,0
+2025-01-01,Credit card,Incorrect information on your report,1242,1242,613,629,1242,1242,120,0
+2025-01-01,Credit card,"Other features, terms, or problems",798,798,231,567,795,798,470,1
+2025-01-01,Credit card,Problem when making payments,604,604,160,439,599,604,352,0
+2025-01-01,Credit card,Problem with a company's investigation into an existing problem,1589,1589,790,799,1589,1589,251,0
+2025-01-01,Credit card,Problem with a purchase shown on your statement,1479,1479,583,895,1475,1479,903,1
+2025-01-01,Credit card,Problem with fraud alerts or security freezes,9,9,2,7,9,9,4,0
+2025-01-01,Credit card,Struggling to pay your bill,102,102,16,86,102,102,53,0
+2025-01-01,Credit card,Trouble using your card,282,282,38,243,277,282,181,0
+2025-01-01,Credit card,Unable to get your credit report or credit score,5,5,0,5,5,5,4,0
+2025-01-01,Wallet / transfer,Confusing or misleading advertising or marketing,117,117,1,116,116,117,68,3
+2025-01-01,Wallet / transfer,Confusing or missing disclosures,918,918,9,909,916,918,499,41
+2025-01-01,Wallet / transfer,Fraud or scam,1894,1894,52,1841,1865,1894,1212,98
+2025-01-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",162,162,8,154,159,162,97,0
+2025-01-01,Wallet / transfer,Money was not available when promised,170,170,7,163,170,170,112,9
+2025-01-01,Wallet / transfer,Other service problem,1025,1025,1,1024,1022,1025,866,706
+2025-01-01,Wallet / transfer,Other transaction problem,42086,42086,50,42036,42083,42086,36630,31535
+2025-01-01,Wallet / transfer,"Overdraft, savings, or rewards features",15,15,3,12,15,15,12,1
+2025-01-01,Wallet / transfer,Problem adding money,34,34,2,32,32,34,24,1
+2025-01-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,274,274,30,244,267,274,178,5
+2025-01-01,Wallet / transfer,Unauthorized transactions or other transaction problem,1313,1313,27,1285,1307,1313,826,43
+2025-01-01,Wallet / transfer,Unexpected or other fees,108,108,3,105,107,108,66,12
+2025-01-01,Wallet / transfer,Wrong amount charged or received,122,122,4,118,122,122,85,23
+2025-02-01,Credit card,"Advertising and marketing, including promotional offers",192,192,55,137,192,192,125,0
+2025-02-01,Credit card,Closing your account,420,420,84,336,418,420,246,0
+2025-02-01,Credit card,Credit monitoring or identity theft protection services,7,7,1,6,7,7,5,0
+2025-02-01,Credit card,Fees or interest,645,645,240,404,643,645,411,0
+2025-02-01,Credit card,Getting a credit card,835,835,289,545,833,835,348,0
+2025-02-01,Credit card,Improper use of your report,57,57,13,44,57,57,27,1
+2025-02-01,Credit card,Incorrect information on your report,367,367,115,252,366,367,132,3
+2025-02-01,Credit card,"Other features, terms, or problems",635,635,164,470,632,635,385,1
+2025-02-01,Credit card,Problem when making payments,345,345,85,259,344,345,148,1
+2025-02-01,Credit card,Problem with a company's investigation into an existing problem,1135,1135,644,491,1135,1135,253,0
+2025-02-01,Credit card,Problem with a purchase shown on your statement,1296,1296,487,809,1294,1296,725,0
+2025-02-01,Credit card,Problem with fraud alerts or security freezes,4,4,0,4,4,4,1,0
+2025-02-01,Credit card,Struggling to pay your bill,99,99,16,83,97,99,46,0
+2025-02-01,Credit card,Trouble using your card,173,173,27,146,173,173,112,0
+2025-02-01,Credit card,Unable to get your credit report or credit score,3,3,0,3,3,3,2,0
+2025-02-01,Wallet / transfer,Confusing or misleading advertising or marketing,23,23,0,23,21,23,14,0
+2025-02-01,Wallet / transfer,Confusing or missing disclosures,91,91,1,90,91,91,50,5
+2025-02-01,Wallet / transfer,Fraud or scam,660,660,48,612,651,660,397,13
+2025-02-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",122,122,11,111,121,122,56,1
+2025-02-01,Wallet / transfer,Money was not available when promised,65,65,7,58,61,65,46,0
+2025-02-01,Wallet / transfer,Other service problem,111,111,1,110,111,111,86,53
+2025-02-01,Wallet / transfer,Other transaction problem,3508,3508,23,3481,3503,3508,2995,2441
+2025-02-01,Wallet / transfer,"Overdraft, savings, or rewards features",2,2,0,2,2,2,2,0
+2025-02-01,Wallet / transfer,Problem adding money,20,20,1,19,20,20,13,0
+2025-02-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,193,193,30,162,187,193,132,1
+2025-02-01,Wallet / transfer,Unauthorized transactions or other transaction problem,466,466,30,436,461,466,294,12
+2025-02-01,Wallet / transfer,Unexpected or other fees,36,36,5,31,36,36,25,2
+2025-02-01,Wallet / transfer,Wrong amount charged or received,17,17,1,16,16,17,10,1
+2025-03-01,Credit card,"Advertising and marketing, including promotional offers",231,231,51,180,230,231,155,0
+2025-03-01,Credit card,Closing your account,424,424,71,353,423,424,261,0
+2025-03-01,Credit card,Credit monitoring or identity theft protection services,16,16,3,13,16,16,9,0
+2025-03-01,Credit card,Fees or interest,595,595,220,375,593,595,394,0
+2025-03-01,Credit card,Getting a credit card,903,903,302,601,903,903,386,0
+2025-03-01,Credit card,Improper use of your report,52,52,12,40,52,52,25,0
+2025-03-01,Credit card,Incorrect information on your report,523,523,243,280,522,523,119,0
+2025-03-01,Credit card,"Other features, terms, or problems",613,613,168,445,613,613,361,0
+2025-03-01,Credit card,Problem when making payments,389,389,109,280,389,389,180,0
+2025-03-01,Credit card,Problem with a company's investigation into an existing problem,883,883,554,329,883,883,136,0
+2025-03-01,Credit card,Problem with a purchase shown on your statement,1349,1349,494,855,1345,1349,789,0
+2025-03-01,Credit card,Problem with fraud alerts or security freezes,8,8,0,8,8,8,2,0
+2025-03-01,Credit card,Struggling to pay your bill,85,85,9,76,85,85,33,0
+2025-03-01,Credit card,Trouble using your card,179,179,23,155,177,179,119,0
+2025-03-01,Credit card,Unable to get your credit report or credit score,5,5,0,5,5,5,2,0
+2025-03-01,Wallet / transfer,Confusing or misleading advertising or marketing,15,15,1,14,15,15,9,0
+2025-03-01,Wallet / transfer,Confusing or missing disclosures,71,71,4,66,68,71,40,1
+2025-03-01,Wallet / transfer,Fraud or scam,543,543,35,506,534,543,324,1
+2025-03-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",117,117,14,103,115,117,60,1
+2025-03-01,Wallet / transfer,Money was not available when promised,56,56,10,46,54,56,39,0
+2025-03-01,Wallet / transfer,Other service problem,29,29,0,29,28,29,18,7
+2025-03-01,Wallet / transfer,Other transaction problem,992,992,20,972,991,992,801,590
+2025-03-01,Wallet / transfer,"Overdraft, savings, or rewards features",3,3,0,3,2,3,3,0
+2025-03-01,Wallet / transfer,Problem adding money,19,19,1,18,19,19,11,0
+2025-03-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,170,170,31,139,169,170,117,0
+2025-03-01,Wallet / transfer,Unauthorized transactions or other transaction problem,359,359,30,329,355,359,230,3
+2025-03-01,Wallet / transfer,Unexpected or other fees,18,18,2,16,18,18,15,1
+2025-03-01,Wallet / transfer,Wrong amount charged or received,10,10,0,10,9,10,8,0
+2025-04-01,Credit card,"Advertising and marketing, including promotional offers",204,204,64,140,204,204,133,0
+2025-04-01,Credit card,Closing your account,490,490,83,407,490,490,291,0
+2025-04-01,Credit card,Credit monitoring or identity theft protection services,15,15,1,14,15,15,9,0
+2025-04-01,Credit card,Fees or interest,494,494,194,300,492,494,307,0
+2025-04-01,Credit card,Getting a credit card,900,900,354,545,897,900,411,0
+2025-04-01,Credit card,Improper use of your report,61,61,18,42,59,61,28,0
+2025-04-01,Credit card,Incorrect information on your report,1170,1170,593,577,1165,1170,136,0
+2025-04-01,Credit card,"Other features, terms, or problems",669,669,164,505,669,669,383,0
+2025-04-01,Credit card,Problem when making payments,371,371,104,267,371,371,207,0
+2025-04-01,Credit card,Problem with a company's investigation into an existing problem,833,833,481,352,832,833,87,0
+2025-04-01,Credit card,Problem with a purchase shown on your statement,1394,1394,489,904,1391,1394,816,0
+2025-04-01,Credit card,Problem with fraud alerts or security freezes,5,5,1,4,5,5,4,0
+2025-04-01,Credit card,Struggling to pay your bill,68,68,8,60,67,68,35,0
+2025-04-01,Credit card,Trouble using your card,221,221,30,191,221,221,139,0
+2025-04-01,Credit card,Unable to get your credit report or credit score,2,2,0,2,2,2,0,0
+2025-04-01,Wallet / transfer,Confusing or misleading advertising or marketing,13,13,1,12,13,13,10,0
+2025-04-01,Wallet / transfer,Confusing or missing disclosures,38,38,3,35,38,38,29,0
+2025-04-01,Wallet / transfer,Fraud or scam,518,518,62,453,513,518,324,1
+2025-04-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",129,129,5,124,127,129,85,1
+2025-04-01,Wallet / transfer,Money was not available when promised,57,57,9,47,56,57,39,2
+2025-04-01,Wallet / transfer,Other service problem,21,21,2,19,21,21,16,4
+2025-04-01,Wallet / transfer,Other transaction problem,521,521,27,493,516,521,402,252
+2025-04-01,Wallet / transfer,"Overdraft, savings, or rewards features",6,6,2,4,5,6,5,0
+2025-04-01,Wallet / transfer,Problem adding money,9,9,0,9,9,9,8,0
+2025-04-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,193,193,17,176,185,193,139,0
+2025-04-01,Wallet / transfer,Unauthorized transactions or other transaction problem,339,339,28,311,336,339,230,6
+2025-04-01,Wallet / transfer,Unexpected or other fees,19,19,2,17,19,19,11,0
+2025-04-01,Wallet / transfer,Wrong amount charged or received,10,10,1,9,10,10,7,0
+2025-05-01,Credit card,"Advertising and marketing, including promotional offers",264,264,80,184,264,264,172,0
+2025-05-01,Credit card,Closing your account,542,542,103,439,542,542,322,0
+2025-05-01,Credit card,Credit monitoring or identity theft protection services,15,15,4,11,15,15,6,0
+2025-05-01,Credit card,Fees or interest,629,629,239,389,628,629,435,0
+2025-05-01,Credit card,Getting a credit card,863,863,296,567,863,863,379,0
+2025-05-01,Credit card,Improper use of your report,82,82,14,67,81,82,55,0
+2025-05-01,Credit card,Incorrect information on your report,1382,1382,643,738,1381,1382,127,0
+2025-05-01,Credit card,"Other features, terms, or problems",669,669,187,482,667,669,412,0
+2025-05-01,Credit card,Problem when making payments,380,380,127,253,380,380,209,0
+2025-05-01,Credit card,Problem with a company's investigation into an existing problem,793,793,403,390,792,793,65,0
+2025-05-01,Credit card,Problem with a purchase shown on your statement,1545,1545,519,1024,1537,1545,929,0
+2025-05-01,Credit card,Problem with fraud alerts or security freezes,1,1,0,1,1,1,0,0
+2025-05-01,Credit card,Struggling to pay your bill,94,94,14,80,93,94,53,0
+2025-05-01,Credit card,Trouble using your card,251,251,44,207,249,251,175,0
+2025-05-01,Credit card,Unable to get your credit report or credit score,5,5,1,4,5,5,3,0
+2025-05-01,Wallet / transfer,Confusing or misleading advertising or marketing,16,16,0,16,16,16,14,0
+2025-05-01,Wallet / transfer,Confusing or missing disclosures,39,39,2,37,39,39,25,1
+2025-05-01,Wallet / transfer,Fraud or scam,512,512,43,469,509,512,317,0
+2025-05-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",103,103,11,92,101,103,59,0
+2025-05-01,Wallet / transfer,Money was not available when promised,51,51,6,45,51,51,32,0
+2025-05-01,Wallet / transfer,Other service problem,17,17,1,16,17,17,15,3
+2025-05-01,Wallet / transfer,Other transaction problem,611,611,21,588,608,611,486,331
+2025-05-01,Wallet / transfer,"Overdraft, savings, or rewards features",2,2,0,2,2,2,2,0
+2025-05-01,Wallet / transfer,Problem adding money,7,7,0,7,7,7,5,0
+2025-05-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,214,214,23,190,207,214,141,0
+2025-05-01,Wallet / transfer,Unauthorized transactions or other transaction problem,342,342,32,310,341,342,240,4
+2025-05-01,Wallet / transfer,Unexpected or other fees,18,18,2,16,18,18,12,0
+2025-05-01,Wallet / transfer,Wrong amount charged or received,15,15,2,13,15,15,12,0
+2025-06-01,Credit card,"Advertising and marketing, including promotional offers",256,256,69,187,255,256,168,0
+2025-06-01,Credit card,Closing your account,543,543,105,438,536,543,333,0
+2025-06-01,Credit card,Credit monitoring or identity theft protection services,17,17,4,13,17,17,9,0
+2025-06-01,Credit card,Fees or interest,632,632,236,396,631,632,435,0
+2025-06-01,Credit card,Getting a credit card,830,830,265,564,826,830,387,0
+2025-06-01,Credit card,Improper use of your report,46,46,15,31,46,46,17,0
+2025-06-01,Credit card,Incorrect information on your report,1331,1331,532,799,1328,1331,202,0
+2025-06-01,Credit card,"Other features, terms, or problems",635,635,171,464,629,635,393,0
+2025-06-01,Credit card,Problem when making payments,370,370,106,264,370,370,211,0
+2025-06-01,Credit card,Problem with a company's investigation into an existing problem,734,734,351,382,733,734,84,0
+2025-06-01,Credit card,Problem with a purchase shown on your statement,1586,1586,568,1016,1571,1586,953,0
+2025-06-01,Credit card,Problem with fraud alerts or security freezes,11,11,2,9,11,11,4,0
+2025-06-01,Credit card,Struggling to pay your bill,100,100,19,81,100,100,48,0
+2025-06-01,Credit card,Trouble using your card,267,267,34,233,266,267,172,0
+2025-06-01,Credit card,Unable to get your credit report or credit score,6,6,3,3,6,6,3,0
+2025-06-01,Wallet / transfer,Confusing or misleading advertising or marketing,12,12,2,10,9,12,7,0
+2025-06-01,Wallet / transfer,Confusing or missing disclosures,44,44,4,40,38,44,28,0
+2025-06-01,Wallet / transfer,Fraud or scam,505,505,44,461,457,505,335,1
+2025-06-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",124,124,7,117,98,124,78,0
+2025-06-01,Wallet / transfer,Money was not available when promised,78,78,8,69,76,78,56,0
+2025-06-01,Wallet / transfer,Other service problem,32,32,2,30,27,32,22,6
+2025-06-01,Wallet / transfer,Other transaction problem,382,382,17,365,371,382,294,157
+2025-06-01,Wallet / transfer,"Overdraft, savings, or rewards features",1,1,0,1,0,1,1,0
+2025-06-01,Wallet / transfer,Problem adding money,21,21,3,18,16,21,13,0
+2025-06-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,237,237,27,209,209,237,161,0
+2025-06-01,Wallet / transfer,Unauthorized transactions or other transaction problem,319,319,43,276,272,319,219,0
+2025-06-01,Wallet / transfer,Unexpected or other fees,19,19,6,13,18,19,16,0
+2025-06-01,Wallet / transfer,Wrong amount charged or received,7,7,1,6,6,7,3,0
+2025-07-01,Credit card,"Advertising and marketing, including promotional offers",267,267,73,194,267,267,186,0
+2025-07-01,Credit card,Closing your account,567,567,111,455,563,567,332,0
+2025-07-01,Credit card,Credit monitoring or identity theft protection services,13,13,5,8,13,13,8,0
+2025-07-01,Credit card,Fees or interest,664,664,256,408,663,664,422,0
+2025-07-01,Credit card,Getting a credit card,964,964,300,663,961,964,446,0
+2025-07-01,Credit card,Improper use of your report,44,44,14,30,44,44,25,0
+2025-07-01,Credit card,Incorrect information on your report,1498,1498,628,869,1497,1498,214,0
+2025-07-01,Credit card,"Other features, terms, or problems",758,758,193,564,755,758,467,0
+2025-07-01,Credit card,Problem when making payments,353,353,99,254,353,353,223,0
+2025-07-01,Credit card,Problem with a company's investigation into an existing problem,776,776,343,433,776,776,101,0
+2025-07-01,Credit card,Problem with a purchase shown on your statement,1802,1802,654,1148,1793,1802,1077,0
+2025-07-01,Credit card,Problem with fraud alerts or security freezes,13,13,5,8,13,13,9,0
+2025-07-01,Credit card,Struggling to pay your bill,110,110,22,88,110,110,56,0
+2025-07-01,Credit card,Trouble using your card,274,274,34,240,274,274,190,0
+2025-07-01,Credit card,Unable to get your credit report or credit score,2,2,0,2,2,2,1,0
+2025-07-01,Wallet / transfer,Confusing or misleading advertising or marketing,14,14,2,12,13,14,13,0
+2025-07-01,Wallet / transfer,Confusing or missing disclosures,46,46,3,43,42,46,31,0
+2025-07-01,Wallet / transfer,Fraud or scam,630,630,57,573,600,630,416,0
+2025-07-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",162,162,12,149,144,162,98,0
+2025-07-01,Wallet / transfer,Money was not available when promised,73,73,14,59,71,73,47,0
+2025-07-01,Wallet / transfer,Other service problem,29,29,1,28,29,29,19,3
+2025-07-01,Wallet / transfer,Other transaction problem,329,329,26,303,320,329,243,91
+2025-07-01,Wallet / transfer,"Overdraft, savings, or rewards features",5,5,1,4,5,5,4,0
+2025-07-01,Wallet / transfer,Problem adding money,11,11,0,11,8,11,7,0
+2025-07-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,292,292,37,250,262,292,211,1
+2025-07-01,Wallet / transfer,Unauthorized transactions or other transaction problem,402,402,54,348,352,402,259,0
+2025-07-01,Wallet / transfer,Unexpected or other fees,20,20,1,18,18,20,16,0
+2025-07-01,Wallet / transfer,Wrong amount charged or received,7,7,1,6,6,7,7,0
+2025-08-01,Credit card,"Advertising and marketing, including promotional offers",247,247,71,175,246,247,167,0
+2025-08-01,Credit card,Closing your account,485,485,111,374,485,485,287,0
+2025-08-01,Credit card,Credit monitoring or identity theft protection services,14,14,1,13,14,14,9,0
+2025-08-01,Credit card,Fees or interest,620,620,211,408,619,620,381,0
+2025-08-01,Credit card,Getting a credit card,915,915,275,638,911,915,420,0
+2025-08-01,Credit card,Improper use of your report,60,60,15,45,60,60,28,0
+2025-08-01,Credit card,Incorrect information on your report,1396,1396,428,968,1394,1396,282,0
+2025-08-01,Credit card,"Other features, terms, or problems",702,702,184,517,697,702,447,0
+2025-08-01,Credit card,Problem when making payments,342,342,94,247,341,342,202,0
+2025-08-01,Credit card,Problem with a company's investigation into an existing problem,1092,1092,336,755,1091,1092,341,0
+2025-08-01,Credit card,Problem with a purchase shown on your statement,1652,1652,527,1124,1645,1652,981,0
+2025-08-01,Credit card,Problem with fraud alerts or security freezes,9,9,2,7,9,9,5,0
+2025-08-01,Credit card,Struggling to pay your bill,118,118,20,98,117,118,66,0
+2025-08-01,Credit card,Trouble using your card,261,261,30,230,259,261,182,0
+2025-08-01,Credit card,Unable to get your credit report or credit score,6,6,1,5,6,6,3,0
+2025-08-01,Wallet / transfer,Confusing or misleading advertising or marketing,13,13,0,13,12,13,9,0
+2025-08-01,Wallet / transfer,Confusing or missing disclosures,65,65,15,50,63,65,33,0
+2025-08-01,Wallet / transfer,Fraud or scam,606,606,55,549,600,606,397,0
+2025-08-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",169,169,22,146,163,169,94,0
+2025-08-01,Wallet / transfer,Money was not available when promised,77,77,6,71,76,77,55,0
+2025-08-01,Wallet / transfer,Other service problem,31,31,2,29,31,31,20,0
+2025-08-01,Wallet / transfer,Other transaction problem,285,285,32,253,284,285,208,65
+2025-08-01,Wallet / transfer,"Overdraft, savings, or rewards features",2,2,0,2,2,2,1,0
+2025-08-01,Wallet / transfer,Problem adding money,20,20,1,19,20,20,12,0
+2025-08-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,309,309,39,269,300,309,236,0
+2025-08-01,Wallet / transfer,Unauthorized transactions or other transaction problem,389,389,48,341,385,389,268,0
+2025-08-01,Wallet / transfer,Unexpected or other fees,24,24,7,17,23,24,16,0
+2025-08-01,Wallet / transfer,Wrong amount charged or received,34,34,19,15,34,34,8,0
+2025-09-01,Credit card,"Advertising and marketing, including promotional offers",272,272,75,197,272,272,181,0
+2025-09-01,Credit card,Closing your account,531,531,108,423,531,531,290,0
+2025-09-01,Credit card,Credit monitoring or identity theft protection services,21,21,4,17,21,21,15,0
+2025-09-01,Credit card,Fees or interest,535,535,191,344,534,535,321,0
+2025-09-01,Credit card,Getting a credit card,1050,1050,354,694,1047,1050,499,0
+2025-09-01,Credit card,Improper use of your report,70,70,23,47,70,70,29,0
+2025-09-01,Credit card,Incorrect information on your report,1443,1442,583,858,1442,1443,568,0
+2025-09-01,Credit card,"Other features, terms, or problems",705,705,191,513,703,705,401,0
+2025-09-01,Credit card,Problem when making payments,356,356,81,275,356,356,182,0
+2025-09-01,Credit card,Problem with a company's investigation into an existing problem,1419,1419,563,856,1419,1419,396,0
+2025-09-01,Credit card,Problem with a purchase shown on your statement,1743,1743,545,1196,1733,1743,985,0
+2025-09-01,Credit card,Problem with fraud alerts or security freezes,7,7,2,5,7,7,3,0
+2025-09-01,Credit card,Struggling to pay your bill,119,119,24,95,118,119,58,0
+2025-09-01,Credit card,Trouble using your card,233,233,49,184,232,233,137,0
+2025-09-01,Wallet / transfer,Confusing or misleading advertising or marketing,10,10,3,7,10,10,7,0
+2025-09-01,Wallet / transfer,Confusing or missing disclosures,38,38,2,36,38,38,24,0
+2025-09-01,Wallet / transfer,Fraud or scam,544,544,49,493,537,544,337,0
+2025-09-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",136,136,22,114,134,136,77,0
+2025-09-01,Wallet / transfer,Money was not available when promised,66,66,9,57,63,66,39,0
+2025-09-01,Wallet / transfer,Other service problem,27,27,2,25,27,27,16,0
+2025-09-01,Wallet / transfer,Other transaction problem,250,250,17,232,246,250,158,30
+2025-09-01,Wallet / transfer,"Overdraft, savings, or rewards features",4,4,0,4,4,4,2,0
+2025-09-01,Wallet / transfer,Problem adding money,14,14,0,14,14,14,7,0
+2025-09-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,273,273,41,232,266,273,194,0
+2025-09-01,Wallet / transfer,Unauthorized transactions or other transaction problem,387,387,61,326,378,387,260,0
+2025-09-01,Wallet / transfer,Unexpected or other fees,17,17,5,12,17,17,13,0
+2025-09-01,Wallet / transfer,Wrong amount charged or received,8,8,1,7,8,8,6,0
+2025-10-01,Credit card,"Advertising and marketing, including promotional offers",288,288,67,220,285,288,179,0
+2025-10-01,Credit card,Closing your account,552,552,135,413,548,552,281,0
+2025-10-01,Credit card,Credit monitoring or identity theft protection services,18,18,2,16,18,18,9,0
+2025-10-01,Credit card,Fees or interest,580,580,211,369,580,580,309,0
+2025-10-01,Credit card,Getting a credit card,663,663,155,507,662,663,315,0
+2025-10-01,Credit card,Improper use of your report,54,54,10,44,54,54,29,0
+2025-10-01,Credit card,Incorrect information on your report,1870,1870,858,1011,1869,1870,477,0
+2025-10-01,Credit card,"Other features, terms, or problems",716,716,186,530,715,716,391,0
+2025-10-01,Credit card,Problem when making payments,343,343,87,255,342,343,178,0
+2025-10-01,Credit card,Problem with a company's investigation into an existing problem,245,245,68,177,244,245,126,0
+2025-10-01,Credit card,Problem with a purchase shown on your statement,1689,1689,543,1144,1681,1689,884,0
+2025-10-01,Credit card,Problem with fraud alerts or security freezes,8,8,2,6,8,8,5,0
+2025-10-01,Credit card,Struggling to pay your bill,94,94,14,80,94,94,44,0
+2025-10-01,Credit card,Trouble using your card,289,289,53,236,288,289,151,0
+2025-10-01,Credit card,Unable to get your credit report or credit score,4,4,0,4,4,4,3,0
+2025-10-01,Wallet / transfer,Confusing or misleading advertising or marketing,18,18,1,17,18,18,8,0
+2025-10-01,Wallet / transfer,Confusing or missing disclosures,32,32,1,31,32,32,17,0
+2025-10-01,Wallet / transfer,Fraud or scam,603,603,46,557,599,603,364,5
+2025-10-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",161,161,14,147,159,161,84,0
+2025-10-01,Wallet / transfer,Money was not available when promised,94,94,10,84,93,94,60,0
+2025-10-01,Wallet / transfer,Other service problem,59,59,4,55,59,59,39,8
+2025-10-01,Wallet / transfer,Other transaction problem,1662,1662,35,1624,1658,1662,1123,441
+2025-10-01,Wallet / transfer,"Overdraft, savings, or rewards features",6,6,1,5,6,6,3,0
+2025-10-01,Wallet / transfer,Problem adding money,19,19,3,16,19,19,8,0
+2025-10-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,284,284,53,231,282,284,171,0
+2025-10-01,Wallet / transfer,Unauthorized transactions or other transaction problem,456,456,69,386,454,456,279,3
+2025-10-01,Wallet / transfer,Unexpected or other fees,36,36,5,31,35,36,21,0
+2025-10-01,Wallet / transfer,Wrong amount charged or received,13,13,2,11,13,13,6,1
+2025-11-01,Credit card,"Advertising and marketing, including promotional offers",243,243,63,180,242,243,159,0
+2025-11-01,Credit card,Closing your account,562,562,153,409,560,562,324,0
+2025-11-01,Credit card,Credit monitoring or identity theft protection services,7,7,1,6,7,7,3,0
+2025-11-01,Credit card,Fees or interest,694,694,253,441,692,694,450,0
+2025-11-01,Credit card,Getting a credit card,858,858,273,584,854,858,383,0
+2025-11-01,Credit card,Improper use of your report,55,55,18,37,55,55,32,0
+2025-11-01,Credit card,Incorrect information on your report,920,920,337,583,918,920,319,0
+2025-11-01,Credit card,"Other features, terms, or problems",702,702,173,529,699,702,452,1
+2025-11-01,Credit card,Problem when making payments,345,345,69,274,341,345,181,0
+2025-11-01,Credit card,Problem with a company's investigation into an existing problem,244,244,82,162,244,244,100,0
+2025-11-01,Credit card,Problem with a purchase shown on your statement,1823,1823,513,1307,1802,1823,1024,0
+2025-11-01,Credit card,Problem with fraud alerts or security freezes,9,9,2,7,9,9,2,0
+2025-11-01,Credit card,Struggling to pay your bill,128,128,21,107,128,128,60,0
+2025-11-01,Credit card,Trouble using your card,263,263,45,218,261,263,162,0
+2025-11-01,Credit card,Unable to get your credit report or credit score,8,8,0,8,8,8,3,0
+2025-11-01,Wallet / transfer,Confusing or misleading advertising or marketing,11,11,2,9,10,11,7,0
+2025-11-01,Wallet / transfer,Confusing or missing disclosures,46,46,3,43,45,46,36,0
+2025-11-01,Wallet / transfer,Fraud or scam,580,580,56,524,576,580,365,0
+2025-11-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",164,164,13,150,161,164,98,0
+2025-11-01,Wallet / transfer,Money was not available when promised,81,81,13,67,77,81,52,0
+2025-11-01,Wallet / transfer,Other service problem,31,31,3,28,31,31,21,1
+2025-11-01,Wallet / transfer,Other transaction problem,217,217,27,189,216,217,147,15
+2025-11-01,Wallet / transfer,"Overdraft, savings, or rewards features",2,2,0,2,2,2,1,0
+2025-11-01,Wallet / transfer,Problem adding money,11,11,1,10,11,11,9,0
+2025-11-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,276,276,33,242,263,276,190,0
+2025-11-01,Wallet / transfer,Unauthorized transactions or other transaction problem,405,405,56,349,400,405,255,0
+2025-11-01,Wallet / transfer,Unexpected or other fees,33,33,5,28,31,33,21,0
+2025-11-01,Wallet / transfer,Wrong amount charged or received,8,8,0,8,8,8,7,0
+2025-12-01,Credit card,"Advertising and marketing, including promotional offers",339,339,68,271,333,339,163,0
+2025-12-01,Credit card,Closing your account,566,566,116,450,561,566,246,0
+2025-12-01,Credit card,Credit monitoring or identity theft protection services,16,16,7,9,16,16,5,0
+2025-12-01,Credit card,Fees or interest,822,822,276,546,810,822,387,0
+2025-12-01,Credit card,Getting a credit card,963,963,318,644,951,963,358,0
+2025-12-01,Credit card,Improper use of your report,59,59,20,39,58,59,19,0
+2025-12-01,Credit card,Incorrect information on your report,593,593,154,438,586,593,156,0
+2025-12-01,Credit card,"Other features, terms, or problems",814,814,197,616,803,814,362,0
+2025-12-01,Credit card,Problem when making payments,398,398,94,304,397,398,154,0
+2025-12-01,Credit card,Problem with a company's investigation into an existing problem,383,383,142,241,381,383,94,0
+2025-12-01,Credit card,Problem with a purchase shown on your statement,2452,2452,672,1778,2422,2452,1036,0
+2025-12-01,Credit card,Problem with fraud alerts or security freezes,8,8,2,6,8,8,5,0
+2025-12-01,Credit card,Struggling to pay your bill,116,116,18,97,114,116,41,0
+2025-12-01,Credit card,Trouble using your card,327,327,40,287,323,327,155,0
+2025-12-01,Credit card,Unable to get your credit report or credit score,3,3,0,3,3,3,1,0
+2025-12-01,Wallet / transfer,Confusing or misleading advertising or marketing,28,28,3,25,28,28,17,0
+2025-12-01,Wallet / transfer,Confusing or missing disclosures,46,46,4,41,45,46,27,0
+2025-12-01,Wallet / transfer,Fraud or scam,687,687,78,606,681,687,326,0
+2025-12-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",224,224,29,195,220,224,92,0
+2025-12-01,Wallet / transfer,Money was not available when promised,78,78,15,62,77,78,40,0
+2025-12-01,Wallet / transfer,Other service problem,32,32,4,28,32,32,12,0
+2025-12-01,Wallet / transfer,Other transaction problem,256,256,36,218,252,256,121,6
+2025-12-01,Wallet / transfer,"Overdraft, savings, or rewards features",16,16,3,13,16,16,7,0
+2025-12-01,Wallet / transfer,Problem adding money,10,10,0,10,10,10,6,0
+2025-12-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,323,323,46,277,321,323,171,0
+2025-12-01,Wallet / transfer,Unauthorized transactions or other transaction problem,581,581,94,487,577,581,273,0
+2025-12-01,Wallet / transfer,Unexpected or other fees,35,35,4,31,35,35,22,0
+2025-12-01,Wallet / transfer,Wrong amount charged or received,8,8,1,7,8,8,2,0
+2026-01-01,Credit card,"Advertising and marketing, including promotional offers",399,399,107,292,389,399,209,0
+2026-01-01,Credit card,Closing your account,592,592,94,498,583,592,262,0
+2026-01-01,Credit card,Credit monitoring or identity theft protection services,25,25,7,18,25,25,9,0
+2026-01-01,Credit card,Fees or interest,939,939,294,645,933,939,468,0
+2026-01-01,Credit card,Getting a credit card,1113,1113,315,795,1096,1113,392,0
+2026-01-01,Credit card,Improper use of your report,74,74,12,62,74,74,27,0
+2026-01-01,Credit card,Incorrect information on your report,1154,1154,453,699,1149,1154,141,0
+2026-01-01,Credit card,"Other features, terms, or problems",940,940,255,685,921,940,463,0
+2026-01-01,Credit card,Problem when making payments,471,471,139,331,468,471,200,0
+2026-01-01,Credit card,Problem with a company's investigation into an existing problem,383,383,107,276,381,383,87,0
+2026-01-01,Credit card,Problem with a purchase shown on your statement,2939,2939,826,2113,2906,2939,1310,0
+2026-01-01,Credit card,Problem with fraud alerts or security freezes,11,11,2,9,11,11,7,0
+2026-01-01,Credit card,Struggling to pay your bill,127,127,22,105,124,127,41,0
+2026-01-01,Credit card,Trouble using your card,345,345,41,302,343,345,170,0
+2026-01-01,Credit card,Unable to get your credit report or credit score,4,4,0,4,4,4,2,0
+2026-01-01,Wallet / transfer,Confusing or misleading advertising or marketing,26,26,6,20,25,26,16,0
+2026-01-01,Wallet / transfer,Confusing or missing disclosures,55,55,5,50,54,55,27,0
+2026-01-01,Wallet / transfer,Fraud or scam,707,707,80,626,702,707,341,0
+2026-01-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",213,213,43,170,213,213,102,0
+2026-01-01,Wallet / transfer,Money was not available when promised,108,108,12,95,106,108,54,0
+2026-01-01,Wallet / transfer,Other service problem,39,39,4,35,39,39,15,0
+2026-01-01,Wallet / transfer,Other transaction problem,289,289,36,253,284,289,153,12
+2026-01-01,Wallet / transfer,"Overdraft, savings, or rewards features",15,15,7,8,15,15,5,0
+2026-01-01,Wallet / transfer,Problem adding money,21,21,2,19,21,21,11,0
+2026-01-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,450,450,90,360,447,450,246,0
+2026-01-01,Wallet / transfer,Unauthorized transactions or other transaction problem,597,597,116,481,588,597,295,1
+2026-01-01,Wallet / transfer,Unexpected or other fees,32,32,5,27,31,32,15,0
+2026-01-01,Wallet / transfer,Wrong amount charged or received,20,20,3,17,19,20,6,0
+2026-02-01,Credit card,"Advertising and marketing, including promotional offers",300,300,83,216,287,300,86,0
+2026-02-01,Credit card,Closing your account,508,508,108,399,500,508,154,0
+2026-02-01,Credit card,Credit monitoring or identity theft protection services,13,13,4,9,13,13,3,0
+2026-02-01,Credit card,Fees or interest,828,828,277,551,820,828,263,0
+2026-02-01,Credit card,Getting a credit card,918,918,280,638,903,918,183,0
+2026-02-01,Credit card,Improper use of your report,60,60,17,43,60,60,13,0
+2026-02-01,Credit card,Incorrect information on your report,511,511,115,395,509,511,107,0
+2026-02-01,Credit card,"Other features, terms, or problems",878,878,239,636,845,878,248,0
+2026-02-01,Credit card,Problem when making payments,343,343,95,248,327,343,104,0
+2026-02-01,Credit card,Problem with a company's investigation into an existing problem,275,274,58,216,275,275,45,0
+2026-02-01,Credit card,Problem with a purchase shown on your statement,2426,2426,700,1726,2397,2426,673,0
+2026-02-01,Credit card,Problem with fraud alerts or security freezes,9,9,2,7,9,9,3,0
+2026-02-01,Credit card,Struggling to pay your bill,98,98,23,75,98,98,23,0
+2026-02-01,Credit card,Trouble using your card,229,229,25,203,220,229,77,0
+2026-02-01,Credit card,Unable to get your credit report or credit score,5,5,1,3,4,5,1,0
+2026-02-01,Wallet / transfer,Confusing or misleading advertising or marketing,14,14,2,11,12,14,8,0
+2026-02-01,Wallet / transfer,Confusing or missing disclosures,45,45,3,42,42,45,20,0
+2026-02-01,Wallet / transfer,Fraud or scam,592,592,64,526,589,592,200,1
+2026-02-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",137,137,21,116,136,137,44,0
+2026-02-01,Wallet / transfer,Money was not available when promised,73,73,11,60,67,73,24,0
+2026-02-01,Wallet / transfer,Other service problem,33,33,6,26,32,33,11,0
+2026-02-01,Wallet / transfer,Other transaction problem,236,236,19,216,234,236,88,35
+2026-02-01,Wallet / transfer,"Overdraft, savings, or rewards features",7,7,2,5,7,7,2,0
+2026-02-01,Wallet / transfer,Problem adding money,21,21,2,18,20,21,9,0
+2026-02-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,320,320,64,256,317,320,98,0
+2026-02-01,Wallet / transfer,Unauthorized transactions or other transaction problem,502,502,114,388,500,502,188,0
+2026-02-01,Wallet / transfer,Unexpected or other fees,24,24,4,20,24,24,8,0
+2026-02-01,Wallet / transfer,Wrong amount charged or received,11,11,2,9,11,11,7,0
+2026-03-01,Credit card,"Advertising and marketing, including promotional offers",357,356,100,255,354,357,167,0
+2026-03-01,Credit card,Closing your account,500,500,96,403,494,500,225,0
+2026-03-01,Credit card,Credit monitoring or identity theft protection services,27,27,7,20,27,27,11,0
+2026-03-01,Credit card,Fees or interest,914,913,308,605,892,914,432,0
+2026-03-01,Credit card,Getting a credit card,884,884,227,656,871,884,289,0
+2026-03-01,Credit card,Improper use of your report,63,63,15,48,63,63,17,0
+2026-03-01,Credit card,Incorrect information on your report,533,533,103,428,526,533,152,0
+2026-03-01,Credit card,"Other features, terms, or problems",976,976,249,726,963,976,437,0
+2026-03-01,Credit card,Problem when making payments,467,467,109,358,463,467,189,0
+2026-03-01,Credit card,Problem with a company's investigation into an existing problem,295,295,54,241,293,295,75,0
+2026-03-01,Credit card,Problem with a purchase shown on your statement,2837,2837,837,1996,2801,2837,1168,0
+2026-03-01,Credit card,Problem with fraud alerts or security freezes,9,9,3,6,9,9,5,0
+2026-03-01,Credit card,Struggling to pay your bill,138,138,11,127,136,138,49,0
+2026-03-01,Credit card,Trouble using your card,320,320,44,276,317,320,144,0
+2026-03-01,Credit card,Unable to get your credit report or credit score,5,5,0,5,5,5,2,0
+2026-03-01,Wallet / transfer,Confusing or misleading advertising or marketing,19,19,4,15,19,19,11,0
+2026-03-01,Wallet / transfer,Confusing or missing disclosures,36,36,4,32,36,36,14,0
+2026-03-01,Wallet / transfer,Fraud or scam,846,846,100,744,834,846,389,0
+2026-03-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",179,179,21,157,177,179,77,0
+2026-03-01,Wallet / transfer,Money was not available when promised,96,96,9,85,93,96,37,0
+2026-03-01,Wallet / transfer,Other service problem,26,26,4,22,26,26,12,0
+2026-03-01,Wallet / transfer,Other transaction problem,339,337,34,302,337,339,170,35
+2026-03-01,Wallet / transfer,"Overdraft, savings, or rewards features",9,9,2,7,9,9,3,0
+2026-03-01,Wallet / transfer,Problem adding money,13,13,5,8,13,13,9,0
+2026-03-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,319,319,52,267,319,319,164,0
+2026-03-01,Wallet / transfer,Unauthorized transactions or other transaction problem,605,605,107,498,600,605,300,0
+2026-03-01,Wallet / transfer,Unexpected or other fees,31,31,5,26,30,31,14,0
+2026-03-01,Wallet / transfer,Wrong amount charged or received,16,16,2,14,16,16,10,0
+2026-04-01,Credit card,"Advertising and marketing, including promotional offers",379,379,102,277,374,379,215,0
+2026-04-01,Credit card,Closing your account,490,489,81,408,482,490,252,0
+2026-04-01,Credit card,Credit monitoring or identity theft protection services,18,18,6,12,18,18,13,0
+2026-04-01,Credit card,Fees or interest,779,776,245,529,760,779,362,0
+2026-04-01,Credit card,Getting a credit card,904,904,236,667,894,904,361,0
+2026-04-01,Credit card,Improper use of your report,47,47,19,28,47,47,13,0
+2026-04-01,Credit card,Incorrect information on your report,508,508,88,420,504,508,155,0
+2026-04-01,Credit card,"Other features, terms, or problems",932,932,240,691,924,932,434,0
+2026-04-01,Credit card,Problem when making payments,438,438,92,344,428,438,187,0
+2026-04-01,Credit card,Problem with a company's investigation into an existing problem,419,419,72,346,415,419,94,0
+2026-04-01,Credit card,Problem with a purchase shown on your statement,2885,2880,775,2101,2837,2885,1309,0
+2026-04-01,Credit card,Problem with fraud alerts or security freezes,9,9,2,7,9,9,7,0
+2026-04-01,Credit card,Struggling to pay your bill,114,114,8,105,112,114,40,0
+2026-04-01,Credit card,Trouble using your card,303,303,45,258,300,303,163,0
+2026-04-01,Credit card,Unable to get your credit report or credit score,4,4,1,3,4,4,0,0
+2026-04-01,Wallet / transfer,Confusing or misleading advertising or marketing,23,23,6,17,23,23,12,0
+2026-04-01,Wallet / transfer,Confusing or missing disclosures,40,40,3,37,39,40,27,1
+2026-04-01,Wallet / transfer,Fraud or scam,858,858,96,761,853,858,455,0
+2026-04-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",204,203,37,166,202,204,85,0
+2026-04-01,Wallet / transfer,Money was not available when promised,100,100,14,82,96,100,62,0
+2026-04-01,Wallet / transfer,Other service problem,30,30,4,25,28,30,15,0
+2026-04-01,Wallet / transfer,Other transaction problem,282,282,40,242,280,282,157,15
+2026-04-01,Wallet / transfer,"Overdraft, savings, or rewards features",8,8,2,6,8,8,5,0
+2026-04-01,Wallet / transfer,Problem adding money,15,15,1,14,15,15,9,0
+2026-04-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,330,330,58,270,326,330,173,0
+2026-04-01,Wallet / transfer,Unauthorized transactions or other transaction problem,644,644,106,537,636,644,347,0
+2026-04-01,Wallet / transfer,Unexpected or other fees,28,28,1,26,27,28,16,0
+2026-04-01,Wallet / transfer,Wrong amount charged or received,14,14,2,12,13,14,7,0
+2026-05-01,Credit card,"Advertising and marketing, including promotional offers",346,345,69,276,345,346,156,0
+2026-05-01,Credit card,Closing your account,550,544,97,435,531,550,234,0
+2026-05-01,Credit card,Credit monitoring or identity theft protection services,14,14,2,12,14,14,7,0
+2026-05-01,Credit card,Fees or interest,791,787,268,515,772,791,355,0
+2026-05-01,Credit card,Getting a credit card,950,946,243,697,933,950,318,0
+2026-05-01,Credit card,Improper use of your report,31,31,7,24,29,31,9,0
+2026-05-01,Credit card,Incorrect information on your report,424,424,83,340,416,424,100,0
+2026-05-01,Credit card,"Other features, terms, or problems",946,940,254,673,928,946,399,0
+2026-05-01,Credit card,Problem when making payments,402,402,94,302,389,402,158,0
+2026-05-01,Credit card,Problem with a company's investigation into an existing problem,354,354,53,301,350,354,67,0
+2026-05-01,Credit card,Problem with a purchase shown on your statement,2679,2670,745,1917,2643,2679,1047,0
+2026-05-01,Credit card,Problem with fraud alerts or security freezes,11,11,4,7,10,11,4,0
+2026-05-01,Credit card,Struggling to pay your bill,103,103,24,79,101,103,37,0
+2026-05-01,Credit card,Trouble using your card,317,314,49,260,310,317,144,0
+2026-05-01,Credit card,Unable to get your credit report or credit score,1,1,0,1,1,1,0,0
+2026-05-01,Wallet / transfer,Confusing or misleading advertising or marketing,16,16,0,16,16,16,7,0
+2026-05-01,Wallet / transfer,Confusing or missing disclosures,51,51,9,42,50,51,26,0
+2026-05-01,Wallet / transfer,Fraud or scam,732,732,83,648,727,732,326,0
+2026-05-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",206,206,31,175,204,206,90,0
+2026-05-01,Wallet / transfer,Money was not available when promised,89,89,15,74,88,89,40,0
+2026-05-01,Wallet / transfer,Other service problem,33,33,2,31,33,33,13,0
+2026-05-01,Wallet / transfer,Other transaction problem,248,248,44,203,244,248,106,1
+2026-05-01,Wallet / transfer,"Overdraft, savings, or rewards features",9,9,3,6,9,9,4,0
+2026-05-01,Wallet / transfer,Problem adding money,13,13,3,10,13,13,4,0
+2026-05-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,315,315,68,246,310,315,144,0
+2026-05-01,Wallet / transfer,Unauthorized transactions or other transaction problem,590,589,124,465,587,590,256,0
+2026-05-01,Wallet / transfer,Unexpected or other fees,23,23,7,15,21,23,9,0
+2026-05-01,Wallet / transfer,Wrong amount charged or received,16,16,6,10,16,16,7,0
+2026-06-01,Credit card,"Advertising and marketing, including promotional offers",341,340,90,249,335,341,147,0
+2026-06-01,Credit card,Closing your account,559,549,98,440,543,559,222,0
+2026-06-01,Credit card,Credit monitoring or identity theft protection services,15,15,7,8,15,15,7,0
+2026-06-01,Credit card,Fees or interest,781,774,240,530,766,781,345,0
+2026-06-01,Credit card,Getting a credit card,801,790,226,548,782,801,256,0
+2026-06-01,Credit card,Improper use of your report,37,37,10,27,37,37,21,0
+2026-06-01,Credit card,Incorrect information on your report,352,351,67,283,345,352,82,0
+2026-06-01,Credit card,"Other features, terms, or problems",917,909,239,663,907,917,359,0
+2026-06-01,Credit card,Problem when making payments,426,420,89,321,411,426,166,0
+2026-06-01,Credit card,Problem with a company's investigation into an existing problem,223,222,37,184,222,223,69,0
+2026-06-01,Credit card,Problem with a purchase shown on your statement,2604,2583,752,1816,2569,2604,995,0
+2026-06-01,Credit card,Problem with fraud alerts or security freezes,9,8,2,5,8,9,4,0
+2026-06-01,Credit card,Struggling to pay your bill,87,85,19,66,87,87,35,0
+2026-06-01,Credit card,Trouble using your card,299,295,41,251,295,299,131,0
+2026-06-01,Credit card,Unable to get your credit report or credit score,2,2,0,2,2,2,1,0
+2026-06-01,Wallet / transfer,Confusing or misleading advertising or marketing,23,22,3,19,23,23,12,0
+2026-06-01,Wallet / transfer,Confusing or missing disclosures,37,37,6,31,37,37,24,0
+2026-06-01,Wallet / transfer,Fraud or scam,690,688,97,590,682,690,300,0
+2026-06-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",250,250,42,208,250,250,101,0
+2026-06-01,Wallet / transfer,Money was not available when promised,71,70,15,55,69,71,33,0
+2026-06-01,Wallet / transfer,Other service problem,38,38,9,29,36,38,16,0
+2026-06-01,Wallet / transfer,Other transaction problem,262,259,46,212,260,262,119,6
+2026-06-01,Wallet / transfer,"Overdraft, savings, or rewards features",10,10,2,8,10,10,1,0
+2026-06-01,Wallet / transfer,Problem adding money,21,21,7,14,21,21,9,0
+2026-06-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,326,326,68,258,324,326,138,0
+2026-06-01,Wallet / transfer,Unauthorized transactions or other transaction problem,524,523,109,414,517,524,223,0
+2026-06-01,Wallet / transfer,Unexpected or other fees,21,21,3,18,20,21,12,0
+2026-06-01,Wallet / transfer,Wrong amount charged or received,7,7,0,7,7,7,5,0
+2026-07-01,Credit card,"Advertising and marketing, including promotional offers",418,386,98,288,416,418,110,0
+2026-07-01,Credit card,Closing your account,555,505,89,413,551,555,139,0
+2026-07-01,Credit card,Credit monitoring or identity theft protection services,15,11,6,5,15,15,4,0
+2026-07-01,Credit card,Fees or interest,893,828,279,548,889,893,226,0
+2026-07-01,Credit card,Getting a credit card,943,842,216,626,940,943,188,0
+2026-07-01,Credit card,Improper use of your report,53,53,16,37,53,53,13,0
+2026-07-01,Credit card,Incorrect information on your report,413,383,80,301,411,413,47,0
+2026-07-01,Credit card,"Other features, terms, or problems",951,877,257,617,946,951,232,0
+2026-07-01,Credit card,Problem when making payments,404,364,82,282,403,404,111,0
+2026-07-01,Credit card,Problem with a company's investigation into an existing problem,242,231,39,192,241,242,45,0
+2026-07-01,Credit card,Problem with a purchase shown on your statement,2662,2371,665,1694,2645,2662,585,0
+2026-07-01,Credit card,Problem with fraud alerts or security freezes,9,8,1,7,9,9,2,0
+2026-07-01,Credit card,Struggling to pay your bill,111,99,17,81,110,111,20,0
+2026-07-01,Credit card,Trouble using your card,352,332,60,270,350,352,99,0
+2026-07-01,Credit card,Unable to get your credit report or credit score,6,3,0,3,6,6,1,0
+2026-07-01,Wallet / transfer,Confusing or misleading advertising or marketing,18,15,0,15,18,18,4,0
+2026-07-01,Wallet / transfer,Confusing or missing disclosures,57,54,8,46,57,57,13,0
+2026-07-01,Wallet / transfer,Fraud or scam,780,709,77,631,778,780,187,0
+2026-07-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",262,253,58,195,261,262,50,0
+2026-07-01,Wallet / transfer,Money was not available when promised,101,95,15,80,100,101,20,0
+2026-07-01,Wallet / transfer,Other service problem,28,27,9,18,28,28,10,0
+2026-07-01,Wallet / transfer,Other transaction problem,288,266,34,231,286,288,62,4
+2026-07-01,Wallet / transfer,"Overdraft, savings, or rewards features",13,11,4,7,12,13,3,0
+2026-07-01,Wallet / transfer,Problem adding money,13,12,2,10,13,13,2,0
+2026-07-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,400,393,102,291,397,400,95,0
+2026-07-01,Wallet / transfer,Unauthorized transactions or other transaction problem,649,613,145,466,643,649,126,0
+2026-07-01,Wallet / transfer,Unexpected or other fees,28,27,4,23,28,28,8,0
+2026-07-01,Wallet / transfer,Wrong amount charged or received,18,16,3,13,18,18,5,0
+2026-08-01,Credit card,"Advertising and marketing, including promotional offers",173,136,31,104,172,173,0,0
+2026-08-01,Credit card,Closing your account,244,185,41,144,244,244,0,0
+2026-08-01,Credit card,Credit monitoring or identity theft protection services,6,4,2,2,6,6,0,0
+2026-08-01,Credit card,Fees or interest,392,276,94,181,391,392,0,0
+2026-08-01,Credit card,Getting a credit card,439,303,83,220,437,439,0,0
+2026-08-01,Credit card,Improper use of your report,16,11,4,7,16,16,0,0
+2026-08-01,Credit card,Incorrect information on your report,197,150,27,122,196,197,0,0
+2026-08-01,Credit card,"Other features, terms, or problems",454,342,90,251,452,454,0,0
+2026-08-01,Credit card,Problem when making payments,175,126,33,93,175,175,0,0
+2026-08-01,Credit card,Problem with a company's investigation into an existing problem,71,58,10,48,71,71,0,0
+2026-08-01,Credit card,Problem with a purchase shown on your statement,1205,854,228,626,1205,1205,0,0
+2026-08-01,Credit card,Struggling to pay your bill,66,55,8,46,65,66,0,0
+2026-08-01,Credit card,Trouble using your card,158,127,17,109,157,158,0,0
+2026-08-01,Credit card,Unable to get your credit report or credit score,1,0,0,0,1,1,0,0
+2026-08-01,Wallet / transfer,Confusing or misleading advertising or marketing,8,6,1,5,8,8,0,0
+2026-08-01,Wallet / transfer,Confusing or missing disclosures,12,11,3,8,12,12,0,0
+2026-08-01,Wallet / transfer,Fraud or scam,269,218,20,197,268,269,0,0
+2026-08-01,Wallet / transfer,"Managing, opening, or closing your mobile wallet account",90,86,21,65,90,90,0,0
+2026-08-01,Wallet / transfer,Money was not available when promised,31,26,9,17,31,31,0,0
+2026-08-01,Wallet / transfer,Other service problem,27,23,7,16,27,27,0,0
+2026-08-01,Wallet / transfer,Other transaction problem,132,104,21,83,131,132,0,0
+2026-08-01,Wallet / transfer,"Overdraft, savings, or rewards features",3,3,0,3,3,3,0,0
+2026-08-01,Wallet / transfer,Problem adding money,6,5,2,3,6,6,0,0
+2026-08-01,Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,148,135,31,104,147,148,0,0
+2026-08-01,Wallet / transfer,Unauthorized transactions or other transaction problem,271,228,64,164,271,271,0,0
+2026-08-01,Wallet / transfer,Unexpected or other fees,12,11,2,9,12,12,0,0
+2026-08-01,Wallet / transfer,Wrong amount charged or received,5,5,1,4,5,5,0,0

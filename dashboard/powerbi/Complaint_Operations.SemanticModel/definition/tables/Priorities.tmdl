@@ -1,0 +1,100 @@
+table Priorities
+
+	measure 'RICE All' = CALCULATE(MAX('Priorities'[Score]), 'Priorities'[Scope] = "All templates")
+		formatString: 0.00
+
+	measure 'RICE Excluding Flags' = CALCULATE(MAX('Priorities'[Score]), 'Priorities'[Scope] = "Exclude flagged")
+		formatString: 0.00
+
+	measure 'All Complaints Reached' = CALCULATE(MAX('Priorities'[Reach Count]), 'Priorities'[Scope] = "All templates")
+		formatString: #,0
+
+	measure 'Observed Relief Gap' = CALCULATE(MAX('Priorities'[Gap]), 'Priorities'[Scope] = "All templates")
+		formatString: 0.0%
+
+	measure 'Scoring Confidence' = MAX('Priorities'[Confidence Factor])
+		formatString: 0.0%
+
+	measure 'Estimated Effort Months' = MAX('Priorities'[Effort Months])
+		formatString: 0.00
+
+	measure 'Modeled RICE' = VAR __scope = SELECTEDVALUE('Priorities'[Scope], "All templates") VAR __fix = SELECTEDVALUE('Priorities'[Fix]) VAR __reach = CALCULATE(MAX('Priorities'[Reach Count]), 'Priorities'[Scope] = __scope) VAR __impact = CALCULATE(MAX('Priorities'[Impact Share]), 'Priorities'[Scope] = __scope) VAR __confidence = CALCULATE(MAX('Priorities'[Confidence Factor]), 'Priorities'[Scope] = __scope) VAR __baseEffort = CALCULATE(MAX('Priorities'[Effort Months]), 'Priorities'[Scope] = __scope) VAR __scam = __fix = "Create a scam intake and recovery queue" VAR __effort = __baseEffort * IF(__scam, SELECTEDVALUE('Queue effort'[Queue effort], 1), 1) RETURN IF(NOT ISBLANK(__fix), DIVIDE(__reach * __impact * __confidence, __effort))
+		formatString: 0.00
+
+	measure 'Modeled Rank' = IF(HASONEVALUE('Priorities'[Fix]), RANKX(ALLSELECTED('Priorities'[Fix]), ROUND([Modeled RICE], 8), , DESC, Dense))
+		formatString: #,0
+
+	column Fix
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Fix
+
+		annotation SummarizationSetBy = User
+
+	column Scope
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Scope
+
+		annotation SummarizationSetBy = User
+
+	column 'Rank Number'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Rank Number
+
+		annotation SummarizationSetBy = User
+
+	column 'Reach Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Reach Count
+
+		annotation SummarizationSetBy = User
+
+	column Gap
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Gap
+
+		annotation SummarizationSetBy = User
+
+	column 'Impact Share'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Impact Share
+
+		annotation SummarizationSetBy = User
+
+	column Score
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Score
+
+		annotation SummarizationSetBy = User
+
+	column 'Confidence Factor'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Confidence Factor
+
+		annotation SummarizationSetBy = User
+
+	column 'Effort Months'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Effort Months
+
+		annotation SummarizationSetBy = User
+
+	partition Priorities = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Priorities.csv"), [Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Fix", type text}, {"Scope", type text}, {"Rank Number", Int64.Type}, {"Reach Count", Int64.Type}, {"Gap", type number}, {"Impact Share", type number}, {"Score", type number}, {"Confidence Factor", type number}, {"Effort Months", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

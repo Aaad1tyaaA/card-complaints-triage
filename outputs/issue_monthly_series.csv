@@ -1,0 +1,1277 @@
+segment,issue,month,complaints,baseline,robust_z
+Credit card,"Advertising and marketing, including promotional offers",2023-01-01,197,,
+Credit card,"Advertising and marketing, including promotional offers",2023-02-01,152,,
+Credit card,"Advertising and marketing, including promotional offers",2023-03-01,178,,
+Credit card,"Advertising and marketing, including promotional offers",2023-04-01,136,,
+Credit card,"Advertising and marketing, including promotional offers",2023-05-01,170,,
+Credit card,"Advertising and marketing, including promotional offers",2023-06-01,177,,
+Credit card,"Advertising and marketing, including promotional offers",2023-07-01,218,173.5,2.308833753592961
+Credit card,"Advertising and marketing, including promotional offers",2023-08-01,193,173.5,1.011736139214893
+Credit card,"Advertising and marketing, including promotional offers",2023-09-01,183,177.5,0.32258253714098034
+Credit card,"Advertising and marketing, including promotional offers",2023-10-01,156,180.0,-1.4076328893424597
+Credit card,"Advertising and marketing, including promotional offers",2023-11-01,188,180.0,0.4692109631141532
+Credit card,"Advertising and marketing, including promotional offers",2023-12-01,178,185.5,-0.632335087009308
+Credit card,"Advertising and marketing, including promotional offers",2024-01-01,197,185.5,1.0342191645307794
+Credit card,"Advertising and marketing, including promotional offers",2024-02-01,180,185.5,-0.4946265569495032
+Credit card,"Advertising and marketing, including promotional offers",2024-03-01,242,181.5,8.161338189666802
+Credit card,"Advertising and marketing, including promotional offers",2024-04-01,492,184.0,21.867700412504348
+Credit card,"Advertising and marketing, including promotional offers",2024-05-01,253,192.5,3.022717848024741
+Credit card,"Advertising and marketing, including promotional offers",2024-06-01,171,219.5,-0.896241146153832
+Credit card,"Advertising and marketing, including promotional offers",2024-07-01,208,219.5,-0.21251078723235192
+Credit card,"Advertising and marketing, including promotional offers",2024-08-01,208,225.0,-0.31414638112608545
+Credit card,"Advertising and marketing, including promotional offers",2024-09-01,186,225.0,-1.1691173164260984
+Credit card,"Advertising and marketing, including promotional offers",2024-10-01,209,208.0,0.0228640935415795
+Credit card,"Advertising and marketing, including promotional offers",2024-11-01,205,208.0,-0.17595411116780746
+Credit card,"Advertising and marketing, including promotional offers",2024-12-01,215,206.5,2.86658572777553
+Credit card,"Advertising and marketing, including promotional offers",2025-01-01,302,208.0,31.701065695399976
+Credit card,"Advertising and marketing, including promotional offers",2025-02-01,192,208.5,-2.225819506272764
+Credit card,"Advertising and marketing, including promotional offers",2025-03-01,231,207.0,1.4076328893424597
+Credit card,"Advertising and marketing, including promotional offers",2025-04-01,204,212.0,-0.41507123660098166
+Credit card,"Advertising and marketing, including promotional offers",2025-05-01,264,210.0,3.0352084176446783
+Credit card,"Advertising and marketing, including promotional offers",2025-06-01,256,223.0,0.8903278025091057
+Credit card,"Advertising and marketing, including promotional offers",2025-07-01,267,243.5,0.528351094923333
+Credit card,"Advertising and marketing, including promotional offers",2025-08-01,247,243.5,0.10730534809854925
+Credit card,"Advertising and marketing, including promotional offers",2025-09-01,272,251.5,0.9876471835193001
+Credit card,"Advertising and marketing, including promotional offers",2025-10-01,288,260.0,1.9879727647731227
+Credit card,"Advertising and marketing, including promotional offers",2025-11-01,243,265.5,-1.897005261027924
+Credit card,"Advertising and marketing, including promotional offers",2025-12-01,339,261.5,4.18184270875489
+Credit card,"Advertising and marketing, including promotional offers",2026-01-01,399,269.5,4.2608074805960525
+Credit card,"Advertising and marketing, including promotional offers",2026-02-01,300,280.0,0.385423291129483
+Credit card,"Advertising and marketing, including promotional offers",2026-03-01,357,294.0,1.2684453088664327
+Credit card,"Advertising and marketing, including promotional offers",2026-04-01,379,319.5,1.1632521793871715
+Credit card,"Advertising and marketing, including promotional offers",2026-05-01,346,348.0,-0.034151430859574436
+Credit card,"Advertising and marketing, including promotional offers",2026-06-01,341,351.5,-0.3541076487252125
+Credit card,"Advertising and marketing, including promotional offers",2026-07-01,418,351.5,2.3607176581680833
+Credit card,"Advertising and marketing, including promotional offers",2026-08-01,173,351.5,-6.336663187714328
+Credit card,Closing your account,2023-01-01,267,,
+Credit card,Closing your account,2023-02-01,235,,
+Credit card,Closing your account,2023-03-01,260,,
+Credit card,Closing your account,2023-04-01,231,,
+Credit card,Closing your account,2023-05-01,229,,
+Credit card,Closing your account,2023-06-01,267,,
+Credit card,Closing your account,2023-07-01,282,247.5,1.3297103543967161
+Credit card,Closing your account,2023-08-01,273,247.5,0.9828293923801815
+Credit card,Closing your account,2023-09-01,266,263.5,0.12044477847796342
+Credit card,Closing your account,2023-10-01,311,266.5,2.728621708791681
+Credit card,Closing your account,2023-11-01,255,270.0,-1.264670174018616
+Credit card,Closing your account,2023-12-01,307,270.0,3.119519762579253
+Credit card,Closing your account,2024-01-01,303,277.5,1.0117361392148927
+Credit card,Closing your account,2024-02-01,352,288.0,2.105727249097663
+Credit card,Closing your account,2024-03-01,328,305.0,0.6894794430205196
+Credit card,Closing your account,2024-04-01,337,309.0,1.5108593012275733
+Credit card,Closing your account,2024-05-01,367,317.5,1.963958387887733
+Credit card,Closing your account,2024-06-01,344,332.5,0.3447397215102598
+Credit card,Closing your account,2024-07-01,369,340.5,1.6019155537569136
+Credit card,Closing your account,2024-08-01,353,348.0,0.2248302531588651
+Credit card,Closing your account,2024-09-01,353,348.5,0.20234722784297857
+Credit card,Closing your account,2024-10-01,382,353.0,1.7008897412888055
+Credit card,Closing your account,2024-11-01,363,360.0,0.25293403480372323
+Credit card,Closing your account,2024-12-01,422,358.0,5.395926075812762
+Credit card,Closing your account,2025-01-01,542,366.0,9.131567205221597
+Credit card,Closing your account,2025-02-01,420,372.5,1.6429903115455524
+Credit card,Closing your account,2025-03-01,424,401.0,0.5258741514563284
+Credit card,Closing your account,2025-04-01,490,421.0,2.216183923994527
+Credit card,Closing your account,2025-05-01,542,423.0,2.5480762024671377
+Credit card,Closing your account,2025-06-01,543,457.0,1.6112834809718664
+Credit card,Closing your account,2025-07-01,567,516.0,1.2980765559738248
+Credit card,Closing your account,2025-08-01,485,516.0,-0.5361336806096013
+Credit card,Closing your account,2025-09-01,531,516.0,0.34887453076375613
+Credit card,Closing your account,2025-10-01,552,536.5,0.5651138795614717
+Credit card,Closing your account,2025-11-01,562,542.5,1.2526256961708195
+Credit card,Closing your account,2025-12-01,566,547.5,0.8050373580849685
+Credit card,Closing your account,2026-01-01,592,557.0,2.4849659559664032
+Credit card,Closing your account,2026-02-01,508,557.0,-1.8885741265344664
+Credit card,Closing your account,2026-03-01,500,557.0,-2.196912759438053
+Credit card,Closing your account,2026-04-01,490,557.0,-2.0541309493150854
+Credit card,Closing your account,2026-05-01,550,535.0,0.3065867088529978
+Credit card,Closing your account,2026-06-01,559,529.0,0.6131734177059956
+Credit card,Closing your account,2026-07-01,555,529.0,0.594466432081067
+Credit card,Closing your account,2026-08-01,244,529.0,-6.99017696184835
+Credit card,Credit monitoring or identity theft protection services,2023-01-01,6,,
+Credit card,Credit monitoring or identity theft protection services,2023-02-01,5,,
+Credit card,Credit monitoring or identity theft protection services,2023-03-01,6,,
+Credit card,Credit monitoring or identity theft protection services,2023-04-01,7,,
+Credit card,Credit monitoring or identity theft protection services,2023-05-01,7,,
+Credit card,Credit monitoring or identity theft protection services,2023-06-01,3,,
+Credit card,Credit monitoring or identity theft protection services,2023-07-01,10,6.0,2.697963037906381
+Credit card,Credit monitoring or identity theft protection services,2023-08-01,9,6.5,1.6862268986914881
+Credit card,Credit monitoring or identity theft protection services,2023-09-01,18,7.0,4.946265569495031
+Credit card,Credit monitoring or identity theft protection services,2023-10-01,11,8.0,1.3489815189531904
+Credit card,Credit monitoring or identity theft protection services,2023-11-01,9,9.5,-0.1686226898691488
+Credit card,Credit monitoring or identity theft protection services,2023-12-01,13,9.5,2.3607176581680833
+Credit card,Credit monitoring or identity theft protection services,2024-01-01,10,10.5,-0.22483025315886507
+Credit card,Credit monitoring or identity theft protection services,2024-02-01,18,10.5,3.372453797382976
+Credit card,Credit monitoring or identity theft protection services,2024-03-01,18,12.0,1.6187778227438285
+Credit card,Credit monitoring or identity theft protection services,2024-04-01,23,12.0,2.967759341697019
+Credit card,Credit monitoring or identity theft protection services,2024-05-01,12,15.5,-0.5901794145420208
+Credit card,Credit monitoring or identity theft protection services,2024-06-01,13,15.5,-0.5620756328971627
+Credit card,Credit monitoring or identity theft protection services,2024-07-01,14,15.5,-0.3372453797382976
+Credit card,Credit monitoring or identity theft protection services,2024-08-01,16,16.0,0.0
+Credit card,Credit monitoring or identity theft protection services,2024-09-01,12,15.0,-0.8093889113719143
+Credit card,Credit monitoring or identity theft protection services,2024-10-01,12,13.5,-0.6744907594765952
+Credit card,Credit monitoring or identity theft protection services,2024-11-01,15,12.5,1.6862268986914881
+Credit card,Credit monitoring or identity theft protection services,2024-12-01,16,13.5,1.1241512657943253
+Credit card,Credit monitoring or identity theft protection services,2025-01-01,28,14.5,6.070416835289357
+Credit card,Credit monitoring or identity theft protection services,2025-02-01,7,15.5,-2.86658572777553
+Credit card,Credit monitoring or identity theft protection services,2025-03-01,16,13.5,0.8431134493457441
+Credit card,Credit monitoring or identity theft protection services,2025-04-01,15,15.5,-0.1686226898691488
+Credit card,Credit monitoring or identity theft protection services,2025-05-01,15,15.5,-0.3372453797382976
+Credit card,Credit monitoring or identity theft protection services,2025-06-01,17,15.5,1.011736139214893
+Credit card,Credit monitoring or identity theft protection services,2025-07-01,13,15.5,-1.6862268986914881
+Credit card,Credit monitoring or identity theft protection services,2025-08-01,14,15.0,-0.44966050631773014
+Credit card,Credit monitoring or identity theft protection services,2025-09-01,21,15.0,4.046944556859572
+Credit card,Credit monitoring or identity theft protection services,2025-10-01,18,15.0,1.3489815189531904
+Credit card,Credit monitoring or identity theft protection services,2025-11-01,7,16.0,-3.0352084176446783
+Credit card,Credit monitoring or identity theft protection services,2025-12-01,16,15.5,0.13489815189531904
+Credit card,Credit monitoring or identity theft protection services,2026-01-01,25,15.0,2.697963037906381
+Credit card,Credit monitoring or identity theft protection services,2026-02-01,13,17.0,-0.770846582258966
+Credit card,Credit monitoring or identity theft protection services,2026-03-01,27,17.0,1.6862268986914881
+Credit card,Credit monitoring or identity theft protection services,2026-04-01,18,17.0,0.11241512657943253
+Credit card,Credit monitoring or identity theft protection services,2026-05-01,14,17.0,-0.3372453797382976
+Credit card,Credit monitoring or identity theft protection services,2026-06-01,15,17.0,-0.385423291129483
+Credit card,Credit monitoring or identity theft protection services,2026-07-01,15,16.5,-0.3372453797382976
+Credit card,Credit monitoring or identity theft protection services,2026-08-01,6,15.0,-4.046944556859571
+Credit card,Fees or interest,2023-01-01,410,,
+Credit card,Fees or interest,2023-02-01,400,,
+Credit card,Fees or interest,2023-03-01,404,,
+Credit card,Fees or interest,2023-04-01,299,,
+Credit card,Fees or interest,2023-05-01,355,,
+Credit card,Fees or interest,2023-06-01,377,,
+Credit card,Fees or interest,2023-07-01,437,388.5,1.7682595586278307
+Credit card,Fees or interest,2023-08-01,404,388.5,0.42671864375049906
+Credit card,Fees or interest,2023-09-01,363,390.5,-0.7570814647186274
+Credit card,Fees or interest,2023-10-01,428,370.0,1.5967536346792868
+Credit card,Fees or interest,2023-11-01,375,390.5,-0.3318922784726104
+Credit card,Fees or interest,2023-12-01,366,390.5,-0.7686057491710039
+Credit card,Fees or interest,2024-01-01,454,389.5,1.7401861594496157
+Credit card,Fees or interest,2024-02-01,445,389.5,1.4973694860380413
+Credit card,Fees or interest,2024-03-01,495,401.5,1.7044563786773421
+Credit card,Fees or interest,2024-04-01,540,436.5,1.8370998317323053
+Credit card,Fees or interest,2024-05-01,514,449.5,0.7250775664373399
+Credit card,Fees or interest,2024-06-01,529,474.5,1.0654998954050563
+Credit card,Fees or interest,2024-07-01,538,504.5,0.753181348082198
+Credit card,Fees or interest,2024-08-01,624,521.5,3.9505887340772006
+Credit card,Fees or interest,2024-09-01,535,533.5,0.07782585686268406
+Credit card,Fees or interest,2024-10-01,573,536.5,4.476165949253768
+Credit card,Fees or interest,2024-11-01,527,536.5,-0.42717748100184366
+Credit card,Fees or interest,2024-12-01,569,536.5,2.5789352568222754
+Credit card,Fees or interest,2025-01-01,926,553.5,13.223568837106932
+Credit card,Fees or interest,2025-02-01,645,571.0,1.2478079050317012
+Credit card,Fees or interest,2025-03-01,595,571.0,0.40469445568595713
+Credit card,Fees or interest,2025-04-01,494,584.0,-1.6862268986914881
+Credit card,Fees or interest,2025-05-01,629,582.0,0.5373061982271182
+Credit card,Fees or interest,2025-06-01,632,612.0,0.35499513656662907
+Credit card,Fees or interest,2025-07-01,664,630.5,0.9038176176986376
+Credit card,Fees or interest,2025-08-01,620,630.5,-0.2950897072710104
+Credit card,Fees or interest,2025-09-01,535,624.5,-3.2630769174678527
+Credit card,Fees or interest,2025-10-01,580,624.5,-1.277227182838659
+Credit card,Fees or interest,2025-11-01,694,624.5,1.9947705439839731
+Credit card,Fees or interest,2025-12-01,822,626.0,3.147623544224111
+Credit card,Fees or interest,2026-01-01,939,642.0,3.5144518520096275
+Credit card,Fees or interest,2026-02-01,828,657.0,1.1591750740753546
+Credit card,Fees or interest,2026-03-01,914,758.0,0.8485528909544262
+Credit card,Fees or interest,2026-04-01,779,825.0,-0.3056805412406244
+Credit card,Fees or interest,2026-05-01,791,825.0,-0.339743493662285
+Credit card,Fees or interest,2026-06-01,781,825.0,-0.7419398354242548
+Credit card,Fees or interest,2026-07-01,893,809.5,1.909151810721888
+Credit card,Fees or interest,2026-08-01,392,809.5,-9.54575905360944
+Credit card,Getting a credit card,2023-01-01,685,,
+Credit card,Getting a credit card,2023-02-01,633,,
+Credit card,Getting a credit card,2023-03-01,702,,
+Credit card,Getting a credit card,2023-04-01,535,,
+Credit card,Getting a credit card,2023-05-01,554,,
+Credit card,Getting a credit card,2023-06-01,557,,
+Credit card,Getting a credit card,2023-07-01,622,595.0,0.3606188218983777
+Credit card,Getting a credit card,2023-08-01,601,589.5,0.19637072744255302
+Credit card,Getting a credit card,2023-09-01,595,579.0,0.3174074162242801
+Credit card,Getting a credit card,2023-10-01,875,576.0,8.581818599297955
+Credit card,Getting a credit card,2023-11-01,781,598.0,3.797901814898982
+Credit card,Getting a credit card,2023-12-01,768,611.5,2.9734592636080888
+Credit card,Getting a credit card,2024-01-01,834,695.0,1.0417135063027414
+Credit card,Getting a credit card,2024-02-01,706,774.5,-0.5775327128018347
+Credit card,Getting a credit card,2024-03-01,798,774.5,0.2476645757453123
+Credit card,Getting a credit card,2024-04-01,752,789.5,-0.7664667721324946
+Credit card,Getting a credit card,2024-05-01,726,774.5,-1.422295731939777
+Credit card,Getting a credit card,2024-06-01,778,760.0,0.3372453797382976
+Credit card,Getting a credit card,2024-07-01,773,765.0,0.1498868354392434
+Credit card,Getting a credit card,2024-08-01,971,762.5,5.514953856896867
+Credit card,Getting a credit card,2024-09-01,905,775.5,3.797676232705178
+Credit card,Getting a credit card,2024-10-01,865,775.5,1.653888300634391
+Credit card,Getting a credit card,2024-11-01,766,821.5,-0.567185411378046
+Credit card,Getting a credit card,2024-12-01,809,821.5,-0.16213720179725846
+Credit card,Getting a credit card,2025-01-01,1061,837.0,2.289180759435717
+Credit card,Getting a credit card,2025-02-01,835,885.0,-0.41635232066456496
+Credit card,Getting a credit card,2025-03-01,903,850.0,0.7447502135887405
+Credit card,Getting a credit card,2025-04-01,900,850.0,0.717543361145314
+Credit card,Getting a credit card,2025-05-01,863,867.5,-0.06457890250307827
+Credit card,Getting a credit card,2025-06-01,830,881.5,-1.0216551209719016
+Credit card,Getting a credit card,2025-07-01,964,881.5,1.636631989906444
+Credit card,Getting a credit card,2025-08-01,915,881.5,0.6645717777195864
+Credit card,Getting a credit card,2025-09-01,1050,901.5,3.8523799147028615
+Credit card,Getting a credit card,2025-10-01,663,907.5,-3.2656037760797534
+Credit card,Getting a credit card,2025-11-01,858,889.0,-0.31207781408618585
+Credit card,Getting a credit card,2025-12-01,963,886.5,0.7701275089546199
+Credit card,Getting a credit card,2026-01-01,1113,939.0,2.2143658896024068
+Credit card,Getting a credit card,2026-02-01,918,939.0,-0.1475448536355052
+Credit card,Getting a credit card,2026-03-01,884,940.5,-0.3969659157336211
+Credit card,Getting a credit card,2026-04-01,904,901.0,0.0385423291129483
+Credit card,Getting a credit card,2026-05-01,950,911.0,0.6659529017617015
+Credit card,Getting a credit card,2026-06-01,801,934.0,-3.0409244410300733
+Credit card,Getting a credit card,2026-07-01,943,911.0,0.654051645553062
+Credit card,Getting a credit card,2026-08-01,439,911.0,-10.791852151625523
+Credit card,Improper use of your report,2023-01-01,66,,
+Credit card,Improper use of your report,2023-02-01,44,,
+Credit card,Improper use of your report,2023-03-01,70,,
+Credit card,Improper use of your report,2023-04-01,38,,
+Credit card,Improper use of your report,2023-05-01,34,,
+Credit card,Improper use of your report,2023-06-01,59,,
+Credit card,Improper use of your report,2023-07-01,43,51.5,-0.40951224682507564
+Credit card,Improper use of your report,2023-08-01,50,43.5,0.5845586582130492
+Credit card,Improper use of your report,2023-09-01,71,46.5,1.5738117721120555
+Credit card,Improper use of your report,2023-10-01,94,46.5,3.0512677214417403
+Credit card,Improper use of your report,2023-11-01,75,54.5,0.9876471835193001
+Credit card,Improper use of your report,2023-12-01,76,65.0,0.5935518683394038
+Credit card,Improper use of your report,2024-01-01,63,73.0,-0.5620756328971627
+Credit card,Improper use of your report,2024-02-01,83,73.0,1.0376780915024542
+Credit card,Improper use of your report,2024-03-01,91,75.5,1.7424344619812042
+Credit card,Improper use of your report,2024-04-01,81,79.5,0.12646701740186161
+Credit card,Improper use of your report,2024-05-01,61,78.5,-2.950897072710104
+Credit card,Improper use of your report,2024-06-01,57,78.5,-1.7060648622055055
+Credit card,Improper use of your report,2024-07-01,67,72.0,-0.3065867088529978
+Credit card,Improper use of your report,2024-08-01,69,74.0,-0.3065867088529978
+Credit card,Improper use of your report,2024-09-01,58,68.0,-0.7494341771962169
+Credit card,Improper use of your report,2024-10-01,83,64.0,2.3300589872827837
+Credit card,Improper use of your report,2024-11-01,54,64.0,-1.2263468354119913
+Credit card,Improper use of your report,2024-12-01,52,62.5,-1.1803588290840417
+Credit card,Improper use of your report,2025-01-01,104,62.5,3.7321822024371603
+Credit card,Improper use of your report,2025-02-01,57,63.5,-0.41754189872360653
+Credit card,Improper use of your report,2025-03-01,52,57.5,-0.8243775949158386
+Credit card,Improper use of your report,2025-04-01,61,55.5,1.0599140506060782
+Credit card,Improper use of your report,2025-05-01,82,55.5,5.106858607465649
+Credit card,Improper use of your report,2025-06-01,46,59.0,-1.2526256961708195
+Credit card,Improper use of your report,2025-07-01,44,59.0,-1.011736139214893
+Credit card,Improper use of your report,2025-08-01,60,54.5,0.4946265569495032
+Credit card,Improper use of your report,2025-09-01,70,56.0,1.2590494176896445
+Credit card,Improper use of your report,2025-10-01,54,60.5,-0.3653491613831557
+Credit card,Improper use of your report,2025-11-01,55,57.0,-0.11241512657943253
+Credit card,Improper use of your report,2025-12-01,59,54.5,0.43360120252066836
+Credit card,Improper use of your report,2026-01-01,74,57.0,3.822114303700706
+Credit card,Improper use of your report,2026-02-01,60,59.5,0.06744907594765952
+Credit card,Improper use of your report,2026-03-01,63,59.5,0.47214353163361666
+Credit card,Improper use of your report,2026-04-01,47,59.5,-2.10778362336436
+Credit card,Improper use of your report,2026-05-01,31,59.5,-4.8057466612707405
+Credit card,Improper use of your report,2026-06-01,37,59.5,-1.897005261027924
+Credit card,Improper use of your report,2026-07-01,53,53.5,-0.025941952287561354
+Credit card,Improper use of your report,2026-08-01,16,50.0,-1.9941465932351512
+Credit card,Incorrect information on your report,2023-01-01,126,,
+Credit card,Incorrect information on your report,2023-02-01,130,,
+Credit card,Incorrect information on your report,2023-03-01,175,,
+Credit card,Incorrect information on your report,2023-04-01,116,,
+Credit card,Incorrect information on your report,2023-05-01,137,,
+Credit card,Incorrect information on your report,2023-06-01,154,,
+Credit card,Incorrect information on your report,2023-07-01,110,133.5,-1.268042627815999
+Credit card,Incorrect information on your report,2023-08-01,150,133.5,0.5857419753349379
+Credit card,Incorrect information on your report,2023-09-01,155,143.5,0.4082444070516234
+Credit card,Incorrect information on your report,2023-10-01,168,143.5,1.5022748733796893
+Credit card,Incorrect information on your report,2023-11-01,423,152.0,20.30966620201748
+Credit card,Incorrect information on your report,2023-12-01,299,154.5,10.829323860485335
+Credit card,Incorrect information on your report,2024-01-01,502,161.5,7.290923923866053
+Credit card,Incorrect information on your report,2024-02-01,429,233.5,1.627937573798449
+Credit card,Incorrect information on your report,2024-03-01,608,361.0,1.5942508860355888
+Credit card,Incorrect information on your report,2024-04-01,627,426.0,1.3356910606383805
+Credit card,Incorrect information on your report,2024-05-01,907,465.5,3.2193261655018026
+Credit card,Incorrect information on your report,2024-06-01,1103,555.0,3.733544810032062
+Credit card,Incorrect information on your report,2024-07-01,1536,617.5,4.07578791170561
+Credit card,Incorrect information on your report,2024-08-01,1962,767.0,3.256632151816288
+Credit card,Incorrect information on your report,2024-09-01,2000,1005.0,1.7319182082044187
+Credit card,Incorrect information on your report,2024-10-01,1513,1319.5,0.24741983309710178
+Credit card,Incorrect information on your report,2024-11-01,1049,1524.5,-0.7467295835416089
+Credit card,Incorrect information on your report,2024-12-01,1025,1524.5,-0.7844194047929204
+Credit card,Incorrect information on your report,2025-01-01,1242,1524.5,-0.41740118193239467
+Credit card,Incorrect information on your report,2025-02-01,367,1377.5,-2.0016825622646093
+Credit card,Incorrect information on your report,2025-03-01,523,1145.5,-1.720780728582707
+Credit card,Incorrect information on your report,2025-04-01,1170,1037.0,0.2634574772698595
+Credit card,Incorrect information on your report,2025-05-01,1382,1037.0,1.3769190060321026
+Credit card,Incorrect information on your report,2025-06-01,1331,1097.5,0.7342358617146153
+Credit card,Incorrect information on your report,2025-07-01,1498,1206.0,1.3086465233698725
+Credit card,Incorrect information on your report,2025-08-01,1396,1250.5,0.5178807678303146
+Credit card,Incorrect information on your report,2025-09-01,1443,1356.5,0.6446790132013865
+Credit card,Incorrect information on your report,2025-10-01,1870,1389.0,5.793393844790041
+Credit card,Incorrect information on your report,2025-11-01,920,1419.5,-5.80876093721654
+Credit card,Incorrect information on your report,2025-12-01,593,1419.5,-6.676246858771329
+Credit card,Incorrect information on your report,2026-01-01,1154,1419.5,-0.6770408190587374
+Credit card,Incorrect information on your report,2026-02-01,511,1275.0,-1.9705963297901292
+Credit card,Incorrect information on your report,2026-03-01,533,1037.0,-0.7998666888851858
+Credit card,Incorrect information on your report,2026-04-01,508,756.5,-0.7147588645199741
+Credit card,Incorrect information on your report,2026-05-01,424,563.0,-1.7524152442476026
+Credit card,Incorrect information on your report,2026-06-01,352,522.0,-2.697963037906381
+Credit card,Incorrect information on your report,2026-07-01,413,509.5,-1.1942818034769072
+Credit card,Incorrect information on your report,2026-08-01,197,466.0,-3.7028166183511044
+Credit card,"Other features, terms, or problems",2023-01-01,499,,
+Credit card,"Other features, terms, or problems",2023-02-01,427,,
+Credit card,"Other features, terms, or problems",2023-03-01,501,,
+Credit card,"Other features, terms, or problems",2023-04-01,381,,
+Credit card,"Other features, terms, or problems",2023-05-01,430,,
+Credit card,"Other features, terms, or problems",2023-06-01,393,,
+Credit card,"Other features, terms, or problems",2023-07-01,515,428.5,1.4058662818006142
+Credit card,"Other features, terms, or problems",2023-08-01,541,428.5,1.8284388058100474
+Credit card,"Other features, terms, or problems",2023-09-01,469,465.5,0.0387002894781653
+Credit card,"Other features, terms, or problems",2023-10-01,893,449.5,4.903879538161803
+Credit card,"Other features, terms, or problems",2023-11-01,722,492.0,2.795186931164268
+Credit card,"Other features, terms, or problems",2023-12-01,528,528.0,0.0
+Credit card,"Other features, terms, or problems",2024-01-01,544,534.5,0.15076852270653304
+Credit card,"Other features, terms, or problems",2024-02-01,533,542.5,-0.14562868670517398
+Credit card,"Other features, terms, or problems",2024-03-01,560,538.5,0.36253878321866995
+Credit card,"Other features, terms, or problems",2024-04-01,591,552.0,1.2234948660273122
+Credit card,"Other features, terms, or problems",2024-05-01,606,552.0,1.6940698144993553
+Credit card,"Other features, terms, or problems",2024-06-01,507,552.0,-1.4117248454161295
+Credit card,"Other features, terms, or problems",2024-07-01,517,552.0,-0.8140405717820977
+Credit card,"Other features, terms, or problems",2024-08-01,563,546.5,0.32258253714098034
+Credit card,"Other features, terms, or problems",2024-09-01,583,561.5,0.3919338196958594
+Credit card,"Other features, terms, or problems",2024-10-01,595,573.0,0.5819135964111801
+Credit card,"Other features, terms, or problems",2024-11-01,543,573.0,-0.7358081012471948
+Credit card,"Other features, terms, or problems",2024-12-01,627,553.0,1.512494430341456
+Credit card,"Other features, terms, or problems",2025-01-01,798,573.0,5.836939264701305
+Credit card,"Other features, terms, or problems",2025-02-01,635,589.0,0.9695804667476056
+Credit card,"Other features, terms, or problems",2025-03-01,613,611.0,0.05188390457512271
+Credit card,"Other features, terms, or problems",2025-04-01,669,620.0,1.6525023607176583
+Credit card,"Other features, terms, or problems",2025-05-01,669,631.0,0.915380316432522
+Credit card,"Other features, terms, or problems",2025-06-01,635,652.0,-0.5460163291001009
+Credit card,"Other features, terms, or problems",2025-07-01,758,652.0,4.205648264971711
+Credit card,"Other features, terms, or problems",2025-08-01,702,652.0,1.9837963514017505
+Credit card,"Other features, terms, or problems",2025-09-01,705,669.0,0.7248258907808187
+Credit card,"Other features, terms, or problems",2025-10-01,716,685.5,1.1428871202242308
+Credit card,"Other features, terms, or problems",2025-11-01,702,703.5,-0.04305260166871885
+Credit card,"Other features, terms, or problems",2025-12-01,814,703.5,10.647318417451967
+Credit card,"Other features, terms, or problems",2026-01-01,940,710.5,18.21125050586807
+Credit card,"Other features, terms, or problems",2026-02-01,878,710.5,13.291435554391729
+Credit card,"Other features, terms, or problems",2026-03-01,976,765.0,2.314106508122953
+Credit card,"Other features, terms, or problems",2026-04-01,932,846.0,0.5179125474552427
+Credit card,"Other features, terms, or problems",2026-05-01,946,905.0,0.5217758705384982
+Credit card,"Other features, terms, or problems",2026-06-01,917,936.0,-0.5126129772022123
+Credit card,"Other features, terms, or problems",2026-07-01,951,936.0,0.6977490615275123
+Credit card,"Other features, terms, or problems",2026-08-01,454,939.0,-19.24282460859698
+Credit card,Problem when making payments,2023-01-01,302,,
+Credit card,Problem when making payments,2023-02-01,328,,
+Credit card,Problem when making payments,2023-03-01,318,,
+Credit card,Problem when making payments,2023-04-01,285,,
+Credit card,Problem when making payments,2023-05-01,283,,
+Credit card,Problem when making payments,2023-06-01,294,,
+Credit card,Problem when making payments,2023-07-01,353,298.0,2.6497851265151953
+Credit card,Problem when making payments,2023-08-01,357,306.0,1.5999548248049469
+Credit card,Problem when making payments,2023-09-01,293,306.0,-0.3985627215088972
+Credit card,Problem when making payments,2023-10-01,293,293.5,-0.0354995136566629
+Credit card,Problem when making payments,2023-11-01,311,293.5,2.1461069619709847
+Credit card,Problem when making payments,2023-12-01,299,302.5,-0.24849659559664034
+Credit card,Problem when making payments,2024-01-01,349,305.0,2.4731327847475155
+Credit card,Problem when making payments,2024-02-01,379,305.0,4.159359683439003
+Credit card,Problem when making payments,2024-03-01,386,305.0,4.552812626467017
+Credit card,Problem when making payments,2024-04-01,340,330.0,0.19837963514017504
+Credit card,Problem when making payments,2024-05-01,304,344.5,-0.8034375223177089
+Credit card,Problem when making payments,2024-06-01,295,344.5,-0.8903278025091057
+Credit card,Problem when making payments,2024-07-01,349,344.5,0.08093889113719142
+Credit card,Problem when making payments,2024-08-01,356,344.5,0.20684383290615588
+Credit card,Problem when making payments,2024-09-01,342,344.5,-0.06485488071890338
+Credit card,Problem when making payments,2024-10-01,366,341.0,1.466284259731729
+Credit card,Problem when making payments,2024-11-01,298,345.5,-2.0669878112992435
+Credit card,Problem when making payments,2024-12-01,383,345.5,1.6318324826046657
+Credit card,Problem when making payments,2025-01-01,604,352.5,14.13620216736364
+Credit card,Problem when making payments,2025-02-01,345,361.0,-0.5264318122744157
+Credit card,Problem when making payments,2025-03-01,389,355.5,1.102216606949558
+Credit card,Problem when making payments,2025-04-01,371,374.5,-0.10730534809854925
+Credit card,Problem when making payments,2025-05-01,380,377.0,0.09197601265589934
+Credit card,Problem when making payments,2025-06-01,370,381.5,-0.8618493037756495
+Credit card,Problem when making payments,2025-07-01,353,375.5,-1.5974781145498307
+Credit card,Problem when making payments,2025-08-01,342,370.5,-1.423924936672812
+Credit card,Problem when making payments,2025-09-01,356,370.5,-0.724453037956343
+Credit card,Problem when making payments,2025-10-01,343,363.0,-1.4988683543924337
+Credit card,Problem when making payments,2025-11-01,345,354.5,-0.5339718512523045
+Credit card,Problem when making payments,2025-12-01,398,349.0,5.084622648362026
+Credit card,Problem when making payments,2026-01-01,471,349.0,12.659672716329942
+Credit card,Problem when making payments,2026-02-01,343,350.5,-0.632335087009308
+Credit card,Problem when making payments,2026-03-01,467,350.5,10.477089797203114
+Credit card,Problem when making payments,2026-04-01,438,371.5,1.5738117721120553
+Credit card,Problem when making payments,2026-05-01,402,418.0,-0.21160494414952005
+Credit card,Problem when making payments,2026-06-01,426,420.0,0.1173027407785383
+Credit card,Problem when making payments,2026-07-01,404,432.0,-0.5810997312413743
+Credit card,Problem when making payments,2026-08-01,175,415.0,-8.993210126354603
+Credit card,Problem with a company's investigation into an existing problem,2023-01-01,0,,
+Credit card,Problem with a company's investigation into an existing problem,2023-02-01,0,,
+Credit card,Problem with a company's investigation into an existing problem,2023-03-01,0,,
+Credit card,Problem with a company's investigation into an existing problem,2023-04-01,0,,
+Credit card,Problem with a company's investigation into an existing problem,2023-05-01,0,,
+Credit card,Problem with a company's investigation into an existing problem,2023-06-01,0,,
+Credit card,Problem with a company's investigation into an existing problem,2023-07-01,0,0.0,0.0
+Credit card,Problem with a company's investigation into an existing problem,2023-08-01,332,0.0,223.93093214622962
+Credit card,Problem with a company's investigation into an existing problem,2023-09-01,1272,0.0,857.9522460542291
+Credit card,Problem with a company's investigation into an existing problem,2023-10-01,1167,0.0,787.1307163091866
+Credit card,Problem with a company's investigation into an existing problem,2023-11-01,729,166.0,2.2875801059356813
+Credit card,Problem with a company's investigation into an existing problem,2023-12-01,581,530.5,0.0642069431735496
+Credit card,Problem with a company's investigation into an existing problem,2024-01-01,558,655.0,-0.15670803274067002
+Credit card,Problem with a company's investigation into an existing problem,2024-02-01,596,655.0,-0.1894997848053291
+Credit card,Problem with a company's investigation into an existing problem,2024-03-01,787,662.5,0.9029473070412484
+Credit card,Problem with a company's investigation into an existing problem,2024-04-01,1430,662.5,5.566361912884804
+Credit card,Problem with a company's investigation into an existing problem,2024-05-01,1517,662.5,6.197337139491942
+Credit card,Problem with a company's investigation into an existing problem,2024-06-01,413,691.5,-1.5397186599527195
+Credit card,Problem with a company's investigation into an existing problem,2024-07-01,323,691.5,-1.2065526449860453
+Credit card,Problem with a company's investigation into an existing problem,2024-08-01,699,691.5,0.015637343728205452
+Credit card,Problem with a company's investigation into an existing problem,2024-09-01,811,743.0,0.12230765771842259
+Credit card,Problem with a company's investigation into an existing problem,2024-10-01,993,755.0,0.41480310272720844
+Credit card,Problem with a company's investigation into an existing problem,2024-11-01,803,755.0,0.11163984984440198
+Credit card,Problem with a company's investigation into an existing problem,2024-12-01,981,751.0,1.0273700309908405
+Credit card,Problem with a company's investigation into an existing problem,2025-01-01,1589,807.0,3.740792722770904
+Credit card,Problem with a company's investigation into an existing problem,2025-02-01,1135,896.0,1.696876752788487
+Credit card,Problem with a company's investigation into an existing problem,2025-03-01,883,987.0,-0.43300641349114755
+Credit card,Problem with a company's investigation into an existing problem,2025-04-01,833,987.0,-0.8243775949158386
+Credit card,Problem with a company's investigation into an existing problem,2025-05-01,793,932.0,-0.8224053997126906
+Credit card,Problem with a company's investigation into an existing problem,2025-06-01,734,932.0,-1.1222619359358474
+Credit card,Problem with a company's investigation into an existing problem,2025-07-01,776,858.0,-0.5852724050484742
+Credit card,Problem with a company's investigation into an existing problem,2025-08-01,1092,813.0,3.5174377924106555
+Credit card,Problem with a company's investigation into an existing problem,2025-09-01,1419,813.0,7.640026172762929
+Credit card,Problem with a company's investigation into an existing problem,2025-10-01,245,813.0,-6.60535778246045
+Credit card,Problem with a company's investigation into an existing problem,2025-11-01,244,784.5,-2.0366606452351936
+Credit card,Problem with a company's investigation into an existing problem,2025-12-01,383,755.0,-0.5924688607444946
+Credit card,Problem with a company's investigation into an existing problem,2026-01-01,383,579.5,-0.39563413205119685
+Credit card,Problem with a company's investigation into an existing problem,2026-02-01,275,383.0,-0.5259566933102692
+Credit card,Problem with a company's investigation into an existing problem,2026-03-01,295,329.0,-0.33235776553919183
+Credit card,Problem with a company's investigation into an existing problem,2026-04-01,419,285.0,2.231648438762068
+Credit card,Problem with a company's investigation into an existing problem,2026-05-01,354,339.0,0.1873585442990542
+Credit card,Problem with a company's investigation into an existing problem,2026-06-01,223,368.5,-3.0196432462721416
+Credit card,Problem with a company's investigation into an existing problem,2026-07-01,242,324.5,-1.0304719936447981
+Credit card,Problem with a company's investigation into an existing problem,2026-08-01,71,285.0,-2.7493528100569784
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-01-01,166,,
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-02-01,185,,
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-03-01,225,,
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-04-01,323,,
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-05-01,440,,
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-06-01,734,,
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-07-01,1030,274.0,5.176802174256913
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-08-01,1130,381.5,2.860375827015476
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-09-01,0,587.0,-1.264939539337896
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-10-01,0,587.0,-1.120017187589141
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-11-01,0,587.0,-0.803095488464019
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2023-12-01,0,367.0,-0.6744907594765952
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-01-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-02-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-03-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-04-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-05-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-06-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-07-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-08-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-09-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-10-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-11-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2024-12-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-01-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-02-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-03-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-04-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-05-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-06-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-07-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-08-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-09-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-10-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-11-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2025-12-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2026-01-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2026-02-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2026-03-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2026-04-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2026-05-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2026-06-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2026-07-01,0,0.0,0.0
+Credit card,Problem with a credit reporting company's investigation into an existing problem,2026-08-01,0,0.0,0.0
+Credit card,Problem with a purchase shown on your statement,2023-01-01,1094,,
+Credit card,Problem with a purchase shown on your statement,2023-02-01,932,,
+Credit card,Problem with a purchase shown on your statement,2023-03-01,1104,,
+Credit card,Problem with a purchase shown on your statement,2023-04-01,910,,
+Credit card,Problem with a purchase shown on your statement,2023-05-01,1011,,
+Credit card,Problem with a purchase shown on your statement,2023-06-01,1040,,
+Credit card,Problem with a purchase shown on your statement,2023-07-01,1056,1025.5,0.2798907233202198
+Credit card,Problem with a purchase shown on your statement,2023-08-01,1129,1025.5,1.2809136441436257
+Credit card,Problem with a purchase shown on your statement,2023-09-01,1016,1048.0,-0.4641656839408827
+Credit card,Problem with a purchase shown on your statement,2023-10-01,1200,1028.0,5.156107139109972
+Credit card,Problem with a purchase shown on your statement,2023-11-01,1075,1048.0,0.5278623335034224
+Credit card,Problem with a purchase shown on your statement,2023-12-01,1116,1065.5,0.9083142227618148
+Credit card,Problem with a purchase shown on your statement,2024-01-01,1190,1095.5,1.7462842950832396
+Credit card,Problem with a purchase shown on your statement,2024-02-01,1214,1122.5,1.0733200781236254
+Credit card,Problem with a purchase shown on your statement,2024-03-01,1282,1153.0,1.6112834809718661
+Credit card,Problem with a purchase shown on your statement,2024-04-01,1234,1195.0,0.5368395840732084
+Credit card,Problem with a purchase shown on your statement,2024-05-01,1232,1202.0,0.36133433543389026
+Credit card,Problem with a purchase shown on your statement,2024-06-01,1091,1223.0,-4.046944556859572
+Credit card,Problem with a purchase shown on your statement,2024-07-01,1236,1223.0,0.3985627215088972
+Credit card,Problem with a purchase shown on your statement,2024-08-01,1209,1233.0,-1.4716162024943895
+Credit card,Problem with a purchase shown on your statement,2024-09-01,1125,1233.0,-5.395926075812762
+Credit card,Problem with a purchase shown on your statement,2024-10-01,1303,1220.5,3.837619838401318
+Credit card,Problem with a purchase shown on your statement,2024-11-01,1185,1220.5,-0.4886616726820231
+Credit card,Problem with a purchase shown on your statement,2024-12-01,1294,1197.0,1.1788397057518871
+Credit card,Problem with a purchase shown on your statement,2025-01-01,1479,1222.5,3.1744381615733333
+Credit card,Problem with a purchase shown on your statement,2025-02-01,1296,1251.5,0.5087260813001439
+Credit card,Problem with a purchase shown on your statement,2025-03-01,1349,1295.0,0.6173305256226465
+Credit card,Problem with a purchase shown on your statement,2025-04-01,1394,1299.5,2.3177955189286634
+Credit card,Problem with a purchase shown on your statement,2025-05-01,1545,1322.5,3.0014838796708485
+Credit card,Problem with a purchase shown on your statement,2025-06-01,1586,1371.5,1.8912191883363356
+Credit card,Problem with a purchase shown on your statement,2025-07-01,1802,1436.5,2.5155752304968937
+Credit card,Problem with a purchase shown on your statement,2025-08-01,1652,1469.5,1.0387726886453892
+Credit card,Problem with a purchase shown on your statement,2025-09-01,1743,1565.5,0.9280783705976408
+Credit card,Problem with a purchase shown on your statement,2025-10-01,1689,1619.0,0.4769126582157744
+Credit card,Problem with a purchase shown on your statement,2025-11-01,1823,1670.5,1.3103164435691819
+Credit card,Problem with a purchase shown on your statement,2025-12-01,2452,1716.0,6.619002652996988
+Credit card,Problem with a purchase shown on your statement,2026-01-01,2939,1772.5,11.743186133275348
+Credit card,Problem with a purchase shown on your statement,2026-02-01,2426,1783.0,3.85508940749734
+Credit card,Problem with a purchase shown on your statement,2026-03-01,2837,2124.5,1.3556408071285588
+Credit card,Problem with a purchase shown on your statement,2026-04-01,2885,2439.0,0.6699841397028096
+Credit card,Problem with a purchase shown on your statement,2026-05-01,2679,2644.5,0.1013940357383117
+Credit card,Problem with a purchase shown on your statement,2026-06-01,2604,2758.0,-0.6744907594765952
+Credit card,Problem with a purchase shown on your statement,2026-07-01,2662,2758.0,-0.460862013592549
+Credit card,Problem with a purchase shown on your statement,2026-08-01,1205,2670.5,-8.484688480797857
+Credit card,Problem with fraud alerts or security freezes,2023-01-01,2,,
+Credit card,Problem with fraud alerts or security freezes,2023-02-01,5,,
+Credit card,Problem with fraud alerts or security freezes,2023-03-01,4,,
+Credit card,Problem with fraud alerts or security freezes,2023-04-01,5,,
+Credit card,Problem with fraud alerts or security freezes,2023-05-01,1,,
+Credit card,Problem with fraud alerts or security freezes,2023-06-01,3,,
+Credit card,Problem with fraud alerts or security freezes,2023-07-01,2,3.5,-0.6744907594765952
+Credit card,Problem with fraud alerts or security freezes,2023-08-01,2,3.5,-0.6744907594765952
+Credit card,Problem with fraud alerts or security freezes,2023-09-01,4,2.5,1.011736139214893
+Credit card,Problem with fraud alerts or security freezes,2023-10-01,3,2.5,0.3372453797382976
+Credit card,Problem with fraud alerts or security freezes,2023-11-01,5,2.5,1.6862268986914881
+Credit card,Problem with fraud alerts or security freezes,2023-12-01,2,3.0,-0.6744907594765952
+Credit card,Problem with fraud alerts or security freezes,2024-01-01,4,2.5,1.011736139214893
+Credit card,Problem with fraud alerts or security freezes,2024-02-01,3,3.5,-0.3372453797382976
+Credit card,Problem with fraud alerts or security freezes,2024-03-01,5,3.5,1.011736139214893
+Credit card,Problem with fraud alerts or security freezes,2024-04-01,10,3.5,4.384189936597869
+Credit card,Problem with fraud alerts or security freezes,2024-05-01,8,4.5,2.3607176581680833
+Credit card,Problem with fraud alerts or security freezes,2024-06-01,6,4.5,0.5058680696074465
+Credit card,Problem with fraud alerts or security freezes,2024-07-01,4,5.5,-0.5058680696074465
+Credit card,Problem with fraud alerts or security freezes,2024-08-01,3,5.5,-0.8431134493457441
+Credit card,Problem with fraud alerts or security freezes,2024-09-01,7,5.5,0.5058680696074465
+Credit card,Problem with fraud alerts or security freezes,2024-10-01,3,6.5,-1.1803588290840417
+Credit card,Problem with fraud alerts or security freezes,2024-11-01,8,5.0,1.011736139214893
+Credit card,Problem with fraud alerts or security freezes,2024-12-01,2,5.0,-1.011736139214893
+Credit card,Problem with fraud alerts or security freezes,2025-01-01,9,3.5,3.7096991771212737
+Credit card,Problem with fraud alerts or security freezes,2025-02-01,4,5.0,-0.26979630379063807
+Credit card,Problem with fraud alerts or security freezes,2025-03-01,8,5.5,0.6744907594765952
+Credit card,Problem with fraud alerts or security freezes,2025-04-01,5,6.0,-0.26979630379063807
+Credit card,Problem with fraud alerts or security freezes,2025-05-01,1,6.5,-1.8548495885606369
+Credit card,Problem with fraud alerts or security freezes,2025-06-01,11,4.5,1.4613966455326228
+Credit card,Problem with fraud alerts or security freezes,2025-07-01,13,6.5,1.7536759746391475
+Credit card,Problem with fraud alerts or security freezes,2025-08-01,9,6.5,0.4817791139118537
+Credit card,Problem with fraud alerts or security freezes,2025-09-01,7,8.5,-0.3372453797382976
+Credit card,Problem with fraud alerts or security freezes,2025-10-01,8,8.0,0.0
+Credit card,Problem with fraud alerts or security freezes,2025-11-01,9,8.5,0.1686226898691488
+Credit card,Problem with fraud alerts or security freezes,2025-12-01,8,9.0,-0.44966050631773014
+Credit card,Problem with fraud alerts or security freezes,2026-01-01,11,8.5,1.6862268986914881
+Credit card,Problem with fraud alerts or security freezes,2026-02-01,9,8.5,0.3372453797382976
+Credit card,Problem with fraud alerts or security freezes,2026-03-01,9,8.5,0.3372453797382976
+Credit card,Problem with fraud alerts or security freezes,2026-04-01,9,9.0,0.0
+Credit card,Problem with fraud alerts or security freezes,2026-05-01,11,9.0,1.3489815189531904
+Credit card,Problem with fraud alerts or security freezes,2026-06-01,9,9.0,0.0
+Credit card,Problem with fraud alerts or security freezes,2026-07-01,9,9.0,0.0
+Credit card,Problem with fraud alerts or security freezes,2026-08-01,0,9.0,-6.070416835289357
+Credit card,Struggling to pay your bill,2023-01-01,45,,
+Credit card,Struggling to pay your bill,2023-02-01,55,,
+Credit card,Struggling to pay your bill,2023-03-01,57,,
+Credit card,Struggling to pay your bill,2023-04-01,63,,
+Credit card,Struggling to pay your bill,2023-05-01,45,,
+Credit card,Struggling to pay your bill,2023-06-01,56,,
+Credit card,Struggling to pay your bill,2023-07-01,47,55.5,-1.2740381012335686
+Credit card,Struggling to pay your bill,2023-08-01,72,55.5,2.473132784747516
+Credit card,Struggling to pay your bill,2023-09-01,55,56.5,-0.12646701740186161
+Credit card,Struggling to pay your bill,2023-10-01,61,55.5,0.4637123971401592
+Credit card,Struggling to pay your bill,2023-11-01,42,55.5,-1.300803607562005
+Credit card,Struggling to pay your bill,2023-12-01,63,55.5,0.7226686708677805
+Credit card,Struggling to pay your bill,2024-01-01,53,58.0,-0.42155672467287203
+Credit card,Struggling to pay your bill,2024-02-01,54,58.0,-0.5395926075812761
+Credit card,Struggling to pay your bill,2024-03-01,59,54.5,0.7588021044111696
+Credit card,Struggling to pay your bill,2024-04-01,53,56.5,-0.5901794145420208
+Credit card,Struggling to pay your bill,2024-05-01,76,53.5,5.058680696074464
+Credit card,Struggling to pay your bill,2024-06-01,54,56.5,-0.4817791139118537
+Credit card,Struggling to pay your bill,2024-07-01,70,54.0,10.791852151625523
+Credit card,Struggling to pay your bill,2024-08-01,99,56.5,9.555285759251765
+Credit card,Struggling to pay your bill,2024-09-01,67,64.5,0.1532933544264989
+Credit card,Struggling to pay your bill,2024-10-01,75,68.5,0.3985627215088972
+Credit card,Struggling to pay your bill,2024-11-01,87,72.5,2.173359113869029
+Credit card,Struggling to pay your bill,2024-12-01,85,72.5,0.8431134493457441
+Credit card,Struggling to pay your bill,2025-01-01,102,80.0,1.7457407892335404
+Credit card,Struggling to pay your bill,2025-02-01,99,86.0,0.7306983227663114
+Credit card,Struggling to pay your bill,2025-03-01,85,86.0,-0.05620756328971627
+Credit card,Struggling to pay your bill,2025-04-01,68,86.0,-2.0234722784297854
+Credit card,Struggling to pay your bill,2025-05-01,94,86.0,0.770846582258966
+Credit card,Struggling to pay your bill,2025-06-01,100,89.5,1.0117361392148927
+Credit card,Struggling to pay your bill,2025-07-01,110,96.5,2.023472278429786
+Credit card,Struggling to pay your bill,2025-08-01,118,96.5,1.9335401771662397
+Credit card,Struggling to pay your bill,2025-09-01,119,97.0,1.1871037366788075
+Credit card,Struggling to pay your bill,2025-10-01,94,105.0,-0.6182831961868789
+Credit card,Struggling to pay your bill,2025-11-01,128,105.0,1.41029886072379
+Credit card,Struggling to pay your bill,2025-12-01,116,114.0,0.1419980546266516
+Credit card,Struggling to pay your bill,2026-01-01,127,117.0,1.4988683543924337
+Credit card,Struggling to pay your bill,2026-02-01,98,118.5,-2.5140110125945823
+Credit card,Struggling to pay your bill,2026-03-01,138,117.5,1.3827060569270202
+Credit card,Struggling to pay your bill,2026-04-01,114,121.5,-0.43988527791951865
+Credit card,Struggling to pay your bill,2026-05-01,103,121.5,-1.7825827214738588
+Credit card,Struggling to pay your bill,2026-06-01,87,115.0,-1.5738117721120555
+Credit card,Struggling to pay your bill,2026-07-01,111,108.5,0.11629151025458538
+Credit card,Struggling to pay your bill,2026-08-01,66,107.0,-3.4567651423175505
+Credit card,Trouble using your card,2023-01-01,123,,
+Credit card,Trouble using your card,2023-02-01,120,,
+Credit card,Trouble using your card,2023-03-01,162,,
+Credit card,Trouble using your card,2023-04-01,136,,
+Credit card,Trouble using your card,2023-05-01,158,,
+Credit card,Trouble using your card,2023-06-01,178,,
+Credit card,Trouble using your card,2023-07-01,163,147.0,0.5534283154679756
+Credit card,Trouble using your card,2023-08-01,191,160.0,1.991353670835662
+Credit card,Trouble using your card,2023-09-01,156,162.5,-0.43841899365978687
+Credit card,Trouble using your card,2023-10-01,149,160.5,-0.705149430361895
+Credit card,Trouble using your card,2023-11-01,161,160.5,0.0421556724672872
+Credit card,Trouble using your card,2023-12-01,177,162.0,1.0649854096998872
+Credit card,Trouble using your card,2024-01-01,185,162.0,1.6329776282064936
+Credit card,Trouble using your card,2024-02-01,187,169.0,0.8372988738330147
+Credit card,Trouble using your card,2024-03-01,229,169.0,2.790996246110049
+Credit card,Trouble using your card,2024-04-01,165,181.0,-0.8301424732019633
+Credit card,Trouble using your card,2024-05-01,173,181.0,-0.49053873416479654
+Credit card,Trouble using your card,2024-06-01,171,181.0,-0.9635582278237074
+Credit card,Trouble using your card,2024-07-01,186,179.0,0.5901794145420208
+Credit card,Trouble using your card,2024-08-01,219,179.5,3.330298124915689
+Credit card,Trouble using your card,2024-09-01,200,179.5,1.2023530929800177
+Credit card,Trouble using your card,2024-10-01,201,179.5,1.2610044633692867
+Credit card,Trouble using your card,2024-11-01,190,193.0,-0.1445337341735561
+Credit card,Trouble using your card,2024-12-01,209,195.0,1.2590494176896445
+Credit card,Trouble using your card,2025-01-01,282,200.5,5.786420726036053
+Credit card,Trouble using your card,2025-02-01,173,205.0,-2.2719688740264257
+Credit card,Trouble using your card,2025-03-01,179,200.5,-1.5264790872365048
+Credit card,Trouble using your card,2025-04-01,221,195.5,1.1466342911102119
+Credit card,Trouble using your card,2025-05-01,251,199.5,1.6541082910973643
+Credit card,Trouble using your card,2025-06-01,267,215.0,0.974264430355082
+Credit card,Trouble using your card,2025-07-01,274,236.0,0.6657311392236525
+Credit card,Trouble using your card,2025-08-01,261,236.0,0.48876141991057626
+Credit card,Trouble using your card,2025-09-01,233,256.0,-1.0698818943421855
+Credit card,Trouble using your card,2025-10-01,289,256.0,1.535047935360527
+Credit card,Trouble using your card,2025-11-01,263,264.0,-0.05865137038926915
+Credit card,Trouble using your card,2025-12-01,327,265.0,6.433604167315216
+Credit card,Trouble using your card,2026-01-01,345,268.5,3.685610221425681
+Credit card,Trouble using your card,2026-02-01,229,276.0,-1.0931401963931027
+Credit card,Trouble using your card,2026-03-01,320,276.0,0.6595020759326709
+Credit card,Trouble using your card,2026-04-01,303,304.5,-0.032118607594123584
+Credit card,Trouble using your card,2026-05-01,317,311.5,0.15141629294372547
+Credit card,Trouble using your card,2026-06-01,299,318.5,-1.0960474841494672
+Credit card,Trouble using your card,2026-07-01,352,310.0,2.697963037906381
+Credit card,Trouble using your card,2026-08-01,158,310.0,-9.764056708613568
+Credit card,Unable to get your credit report or credit score,2023-01-01,1,,
+Credit card,Unable to get your credit report or credit score,2023-02-01,5,,
+Credit card,Unable to get your credit report or credit score,2023-03-01,0,,
+Credit card,Unable to get your credit report or credit score,2023-04-01,2,,
+Credit card,Unable to get your credit report or credit score,2023-05-01,1,,
+Credit card,Unable to get your credit report or credit score,2023-06-01,4,,
+Credit card,Unable to get your credit report or credit score,2023-07-01,4,1.5,1.6862268986914881
+Credit card,Unable to get your credit report or credit score,2023-08-01,1,3.0,-0.8993210126354603
+Credit card,Unable to get your credit report or credit score,2023-09-01,2,1.5,0.3372453797382976
+Credit card,Unable to get your credit report or credit score,2023-10-01,1,2.0,-0.6744907594765952
+Credit card,Unable to get your credit report or credit score,2023-11-01,2,1.5,0.3372453797382976
+Credit card,Unable to get your credit report or credit score,2023-12-01,3,2.0,0.6744907594765952
+Credit card,Unable to get your credit report or credit score,2024-01-01,1,2.0,-0.6744907594765952
+Credit card,Unable to get your credit report or credit score,2024-02-01,3,1.5,1.011736139214893
+Credit card,Unable to get your credit report or credit score,2024-03-01,1,2.0,-0.6744907594765952
+Credit card,Unable to get your credit report or credit score,2024-04-01,1,1.5,-0.3372453797382976
+Credit card,Unable to get your credit report or credit score,2024-05-01,4,1.5,1.6862268986914881
+Credit card,Unable to get your credit report or credit score,2024-06-01,3,2.0,0.6744907594765952
+Credit card,Unable to get your credit report or credit score,2024-07-01,2,2.0,0.0
+Credit card,Unable to get your credit report or credit score,2024-08-01,4,2.5,1.011736139214893
+Credit card,Unable to get your credit report or credit score,2024-09-01,1,2.5,-0.6744907594765952
+Credit card,Unable to get your credit report or credit score,2024-10-01,3,2.5,0.22483025315886507
+Credit card,Unable to get your credit report or credit score,2024-11-01,2,3.0,-0.6744907594765952
+Credit card,Unable to get your credit report or credit score,2024-12-01,8,2.5,3.7096991771212737
+Credit card,Unable to get your credit report or credit score,2025-01-01,5,2.5,1.6862268986914881
+Credit card,Unable to get your credit report or credit score,2025-02-01,3,3.5,-0.22483025315886507
+Credit card,Unable to get your credit report or credit score,2025-03-01,5,3.0,0.8993210126354603
+Credit card,Unable to get your credit report or credit score,2025-04-01,2,4.0,-1.3489815189531904
+Credit card,Unable to get your credit report or credit score,2025-05-01,5,4.0,0.44966050631773014
+Credit card,Unable to get your credit report or credit score,2025-06-01,6,5.0,0.6744907594765952
+Credit card,Unable to get your credit report or credit score,2025-07-01,2,5.0,-2.023472278429786
+Credit card,Unable to get your credit report or credit score,2025-08-01,6,4.0,0.8993210126354603
+Credit card,Unable to get your credit report or credit score,2025-09-01,0,5.0,-3.3724537973829762
+Credit card,Unable to get your credit report or credit score,2025-10-01,4,3.5,0.1686226898691488
+Credit card,Unable to get your credit report or credit score,2025-11-01,8,4.5,1.5738117721120555
+Credit card,Unable to get your credit report or credit score,2025-12-01,3,5.0,-0.6744907594765952
+Credit card,Unable to get your credit report or credit score,2026-01-01,4,3.5,0.1686226898691488
+Credit card,Unable to get your credit report or credit score,2026-02-01,5,4.0,0.44966050631773014
+Credit card,Unable to get your credit report or credit score,2026-03-01,5,4.0,0.6744907594765952
+Credit card,Unable to get your credit report or credit score,2026-04-01,4,4.5,-0.3372453797382976
+Credit card,Unable to get your credit report or credit score,2026-05-01,1,4.5,-2.3607176581680833
+Credit card,Unable to get your credit report or credit score,2026-06-01,2,4.0,-1.3489815189531904
+Credit card,Unable to get your credit report or credit score,2026-07-01,6,4.0,1.3489815189531904
+Credit card,Unable to get your credit report or credit score,2026-08-01,1,4.5,-2.3607176581680833
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-01-01,7,,
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-02-01,2,,
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-03-01,7,,
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-04-01,1,,
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-05-01,1,,
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-06-01,3,,
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-07-01,5,2.5,1.1241512657943253
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-08-01,4,2.5,0.6744907594765952
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-09-01,5,3.5,0.5058680696074465
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-10-01,2,3.5,-0.6744907594765952
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-11-01,2,3.5,-0.6744907594765952
+Wallet / transfer,Confusing or misleading advertising or marketing,2023-12-01,1,3.5,-1.1241512657943253
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-01-01,4,3.0,0.44966050631773014
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-02-01,5,3.0,1.3489815189531904
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-03-01,7,3.0,1.7986420252709205
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-04-01,2,3.0,-0.44966050631773014
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-05-01,1,3.0,-0.8993210126354603
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-06-01,4,3.0,0.3372453797382976
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-07-01,3,4.0,-0.44966050631773014
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-08-01,3,3.5,-0.22483025315886507
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-09-01,5,3.0,1.3489815189531904
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-10-01,3,3.0,0.0
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-11-01,5,3.0,1.3489815189531904
+Wallet / transfer,Confusing or misleading advertising or marketing,2024-12-01,7,3.5,2.3607176581680833
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-01-01,117,4.0,76.21745582085526
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-02-01,23,5.0,6.070416835289357
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-03-01,15,6.0,3.0352084176446783
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-04-01,13,11.0,0.1927116455647415
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-05-01,16,14.0,0.1686226898691488
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-06-01,12,15.5,-0.47214353163361666
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-07-01,14,15.5,-0.3372453797382976
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-08-01,13,14.5,-0.6744907594765952
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-09-01,10,13.5,-2.3607176581680833
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-10-01,18,13.0,3.3724537973829762
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-11-01,11,13.5,-0.8431134493457441
+Wallet / transfer,Confusing or misleading advertising or marketing,2025-12-01,28,12.5,6.969737847924817
+Wallet / transfer,Confusing or misleading advertising or marketing,2026-01-01,26,13.5,2.810378164485813
+Wallet / transfer,Confusing or misleading advertising or marketing,2026-02-01,14,15.5,-0.20234722784297857
+Wallet / transfer,Confusing or misleading advertising or marketing,2026-03-01,19,16.0,0.3679040506235974
+Wallet / transfer,Confusing or misleading advertising or marketing,2026-04-01,23,18.5,0.5058680696074463
+Wallet / transfer,Confusing or misleading advertising or marketing,2026-05-01,16,21.0,-0.5620756328971627
+Wallet / transfer,Confusing or misleading advertising or marketing,2026-06-01,23,21.0,0.26979630379063807
+Wallet / transfer,Confusing or misleading advertising or marketing,2026-07-01,18,21.0,-0.5781349366942244
+Wallet / transfer,Confusing or misleading advertising or marketing,2026-08-01,8,18.5,-2.0234722784297854
+Wallet / transfer,Confusing or missing disclosures,2023-01-01,18,,
+Wallet / transfer,Confusing or missing disclosures,2023-02-01,18,,
+Wallet / transfer,Confusing or missing disclosures,2023-03-01,12,,
+Wallet / transfer,Confusing or missing disclosures,2023-04-01,12,,
+Wallet / transfer,Confusing or missing disclosures,2023-05-01,8,,
+Wallet / transfer,Confusing or missing disclosures,2023-06-01,11,,
+Wallet / transfer,Confusing or missing disclosures,2023-07-01,16,12.0,1.0791852151625523
+Wallet / transfer,Confusing or missing disclosures,2023-08-01,9,12.0,-0.8093889113719143
+Wallet / transfer,Confusing or missing disclosures,2023-09-01,14,11.5,1.1241512657943253
+Wallet / transfer,Confusing or missing disclosures,2023-10-01,19,11.5,2.023472278429786
+Wallet / transfer,Confusing or missing disclosures,2023-11-01,14,12.5,0.2890674683471122
+Wallet / transfer,Confusing or missing disclosures,2023-12-01,14,14.0,0.0
+Wallet / transfer,Confusing or missing disclosures,2024-01-01,16,14.0,1.3489815189531904
+Wallet / transfer,Confusing or missing disclosures,2024-02-01,11,14.0,-2.023472278429786
+Wallet / transfer,Confusing or missing disclosures,2024-03-01,13,14.0,-0.6744907594765952
+Wallet / transfer,Confusing or missing disclosures,2024-04-01,15,14.0,0.44966050631773014
+Wallet / transfer,Confusing or missing disclosures,2024-05-01,10,14.0,-2.697963037906381
+Wallet / transfer,Confusing or missing disclosures,2024-06-01,7,13.5,-2.1920949682989344
+Wallet / transfer,Confusing or missing disclosures,2024-07-01,11,12.0,-0.26979630379063807
+Wallet / transfer,Confusing or missing disclosures,2024-08-01,21,11.0,4.496605063177301
+Wallet / transfer,Confusing or missing disclosures,2024-09-01,14,12.0,0.5395926075812761
+Wallet / transfer,Confusing or missing disclosures,2024-10-01,22,12.5,2.563064886011062
+Wallet / transfer,Confusing or missing disclosures,2024-11-01,9,12.5,-0.5901794145420208
+Wallet / transfer,Confusing or missing disclosures,2024-12-01,13,12.5,0.0749434177196217
+Wallet / transfer,Confusing or missing disclosures,2025-01-01,918,13.5,174.30768341330867
+Wallet / transfer,Confusing or missing disclosures,2025-02-01,91,17.5,11.016682404784389
+Wallet / transfer,Confusing or missing disclosures,2025-03-01,71,18.0,5.106858607465649
+Wallet / transfer,Confusing or missing disclosures,2025-04-01,38,46.5,-0.16149778748031154
+Wallet / transfer,Confusing or missing disclosures,2025-05-01,39,54.5,-0.26806684030480066
+Wallet / transfer,Confusing or missing disclosures,2025-06-01,44,55.0,-0.2799772963865112
+Wallet / transfer,Confusing or missing disclosures,2025-07-01,46,57.5,-0.4082444070516234
+Wallet / transfer,Confusing or missing disclosures,2025-08-01,65,45.0,2.0753561830049083
+Wallet / transfer,Confusing or missing disclosures,2025-09-01,38,45.0,-0.7263746640517179
+Wallet / transfer,Confusing or missing disclosures,2025-10-01,32,41.5,-1.830760632865044
+Wallet / transfer,Confusing or missing disclosures,2025-11-01,46,41.5,0.7588021044111696
+Wallet / transfer,Confusing or missing disclosures,2025-12-01,46,45.0,0.1686226898691488
+Wallet / transfer,Confusing or missing disclosures,2026-01-01,55,46.0,1.5176042088223392
+Wallet / transfer,Confusing or missing disclosures,2026-02-01,45,46.0,-0.07935185405607002
+Wallet / transfer,Confusing or missing disclosures,2026-03-01,36,45.5,-1.6019155537569136
+Wallet / transfer,Confusing or missing disclosures,2026-04-01,40,45.5,-0.7419398354242548
+Wallet / transfer,Confusing or missing disclosures,2026-05-01,51,45.5,1.2365663923737578
+Wallet / transfer,Confusing or missing disclosures,2026-06-01,37,45.5,-1.0423948101001925
+Wallet / transfer,Confusing or missing disclosures,2026-07-01,57,42.5,1.6300193354017716
+Wallet / transfer,Confusing or missing disclosures,2026-08-01,12,42.5,-3.428661360672692
+Wallet / transfer,Fraud or scam,2023-01-01,318,,
+Wallet / transfer,Fraud or scam,2023-02-01,295,,
+Wallet / transfer,Fraud or scam,2023-03-01,326,,
+Wallet / transfer,Fraud or scam,2023-04-01,260,,
+Wallet / transfer,Fraud or scam,2023-05-01,271,,
+Wallet / transfer,Fraud or scam,2023-06-01,316,,
+Wallet / transfer,Fraud or scam,2023-07-01,253,305.5,-2.1461069619709847
+Wallet / transfer,Fraud or scam,2023-08-01,291,283.0,0.2036198519174627
+Wallet / transfer,Fraud or scam,2023-09-01,274,281.0,-0.1927116455647415
+Wallet / transfer,Fraud or scam,2023-10-01,303,272.5,1.3272237525184616
+Wallet / transfer,Fraud or scam,2023-11-01,260,282.5,-0.948502630513962
+Wallet / transfer,Fraud or scam,2023-12-01,318,282.5,1.1136940447171688
+Wallet / transfer,Fraud or scam,2024-01-01,311,282.5,0.894092402096882
+Wallet / transfer,Fraud or scam,2024-02-01,341,297.0,1.6958624809697251
+Wallet / transfer,Fraud or scam,2024-03-01,281,307.0,-0.7971254430177944
+Wallet / transfer,Fraud or scam,2024-04-01,289,307.0,-0.6562612794907413
+Wallet / transfer,Fraud or scam,2024-05-01,295,300.0,-0.18229479985853925
+Wallet / transfer,Fraud or scam,2024-06-01,326,303.0,1.0698818943421855
+Wallet / transfer,Fraud or scam,2024-07-01,338,303.0,1.3115098100933795
+Wallet / transfer,Fraud or scam,2024-08-01,415,310.5,2.876909565930784
+Wallet / transfer,Fraud or scam,2024-09-01,297,310.5,-0.3716581735891443
+Wallet / transfer,Fraud or scam,2024-10-01,331,311.5,0.6744907594765952
+Wallet / transfer,Fraud or scam,2024-11-01,295,328.5,-1.102216606949558
+Wallet / transfer,Fraud or scam,2024-12-01,423,328.5,3.109237891245768
+Wallet / transfer,Fraud or scam,2025-01-01,1894,334.5,27.321255568928578
+Wallet / transfer,Fraud or scam,2025-02-01,660,373.0,3.0726801265044896
+Wallet / transfer,Fraud or scam,2025-03-01,543,377.0,1.3822897046063556
+Wallet / transfer,Fraud or scam,2025-04-01,518,483.0,0.1435086722290628
+Wallet / transfer,Fraud or scam,2025-05-01,512,530.5,-0.10530024515035452
+Wallet / transfer,Fraud or scam,2025-06-01,505,530.5,-0.27300816455005045
+Wallet / transfer,Fraud or scam,2025-07-01,630,530.5,3.0505377530873283
+Wallet / transfer,Fraud or scam,2025-08-01,606,530.5,2.3147296518401337
+Wallet / transfer,Fraud or scam,2025-09-01,544,530.5,0.41389205695154707
+Wallet / transfer,Fraud or scam,2025-10-01,603,531.0,2.1583704303251046
+Wallet / transfer,Fraud or scam,2025-11-01,580,573.5,0.09852112217073862
+Wallet / transfer,Fraud or scam,2025-12-01,687,591.5,2.430711982264711
+Wallet / transfer,Fraud or scam,2026-01-01,707,604.5,2.7654121138540404
+Wallet / transfer,Fraud or scam,2026-02-01,592,604.5,-0.19837963514017506
+Wallet / transfer,Fraud or scam,2026-03-01,846,597.5,4.721435316336167
+Wallet / transfer,Fraud or scam,2026-04-01,858,645.0,2.4985483785828655
+Wallet / transfer,Fraud or scam,2026-05-01,732,697.0,0.2126772665016291
+Wallet / transfer,Fraud or scam,2026-06-01,690,719.5,-0.2502827346485479
+Wallet / transfer,Fraud or scam,2026-07-01,780,719.5,0.5231627044658207
+Wallet / transfer,Fraud or scam,2026-08-01,269,756.0,-4.211243588014127
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-01-01,149,,
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-02-01,113,,
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-03-01,84,,
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-04-01,147,,
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-05-01,170,,
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-06-01,123,,
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-07-01,99,135.0,-1.3489815189531904
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-08-01,104,118.0,-0.39345294302801387
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-09-01,59,113.5,-1.670897563248838
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-10-01,75,113.5,-1.081995593327038
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-11-01,77,101.5,-0.6885426502990243
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2023-12-01,67,88.0,-0.9768486861385173
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-01-01,80,76.0,0.20753561830049083
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-02-01,69,76.0,-0.7263746640517179
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-03-01,49,72.0,-3.102657493592338
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-04-01,60,72.0,-1.6187778227438285
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-05-01,65,68.0,-0.23805556216821006
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-06-01,40,66.0,-3.897057721420328
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-07-01,56,62.5,-0.43841899365978687
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-08-01,69,58.0,0.9274247942803184
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-09-01,79,58.0,1.7705382436260624
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-10-01,60,62.5,-0.25941952287561354
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-11-01,63,62.5,0.05188390457512271
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2024-12-01,68,61.5,0.6744907594765952
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-01-01,162,65.5,14.464079619886986
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-02-01,122,68.5,5.155036518856835
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-03-01,117,73.5,2.4450290031026576
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-04-01,129,92.5,0.8345394142676517
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-05-01,103,119.5,-0.4280422127447624
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-06-01,124,119.5,0.2334775705880522
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-07-01,162,123.0,4.384189936597869
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-08-01,169,123.0,5.171095822653896
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-09-01,136,126.5,0.3883431645471306
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-10-01,161,132.5,1.0117361392148927
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-11-01,164,148.5,0.6149768689345426
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2025-12-01,224,161.5,8.43113449345744
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2026-01-01,213,163.0,8.43113449345744
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2026-02-01,137,166.5,-1.10541541136442
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2026-03-01,179,162.5,0.4280422127447624
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2026-04-01,204,171.5,0.9742644303550819
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2026-05-01,206,191.5,0.3991884086698217
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2026-06-01,250,205.0,2.2483025315886507
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2026-07-01,262,205.0,2.2615278405979957
+Wallet / transfer,"Managing, opening, or closing your mobile wallet account",2026-08-01,90,205.0,-2.1849700659100972
+Wallet / transfer,Money was not available when promised,2023-01-01,60,,
+Wallet / transfer,Money was not available when promised,2023-02-01,32,,
+Wallet / transfer,Money was not available when promised,2023-03-01,42,,
+Wallet / transfer,Money was not available when promised,2023-04-01,40,,
+Wallet / transfer,Money was not available when promised,2023-05-01,29,,
+Wallet / transfer,Money was not available when promised,2023-06-01,42,,
+Wallet / transfer,Money was not available when promised,2023-07-01,27,41.0,-1.8885741265344667
+Wallet / transfer,Money was not available when promised,2023-08-01,31,36.0,-0.5620756328971627
+Wallet / transfer,Money was not available when promised,2023-09-01,21,35.5,-1.5046332326785585
+Wallet / transfer,Money was not available when promised,2023-10-01,36,30.0,0.6744907594765952
+Wallet / transfer,Money was not available when promised,2023-11-01,44,30.0,2.098415696149407
+Wallet / transfer,Money was not available when promised,2023-12-01,46,33.5,1.1241512657943253
+Wallet / transfer,Money was not available when promised,2024-01-01,50,33.5,1.3093055919251553
+Wallet / transfer,Money was not available when promised,2024-02-01,42,40.0,0.17986420252709207
+Wallet / transfer,Money was not available when promised,2024-03-01,77,43.0,4.5865371644408475
+Wallet / transfer,Money was not available when promised,2024-04-01,49,45.0,0.6744907594765952
+Wallet / transfer,Money was not available when promised,2024-05-01,47,47.5,-0.11241512657943253
+Wallet / transfer,Money was not available when promised,2024-06-01,46,48.0,-0.6744907594765952
+Wallet / transfer,Money was not available when promised,2024-07-01,46,48.0,-0.6744907594765952
+Wallet / transfer,Money was not available when promised,2024-08-01,40,46.5,-2.9227932910652457
+Wallet / transfer,Money was not available when promised,2024-09-01,60,46.5,6.070416835289357
+Wallet / transfer,Money was not available when promised,2024-10-01,40,46.5,-2.9227932910652457
+Wallet / transfer,Money was not available when promised,2024-11-01,44,46.0,-0.385423291129483
+Wallet / transfer,Money was not available when promised,2024-12-01,51,45.0,1.3489815189531904
+Wallet / transfer,Money was not available when promised,2025-01-01,170,45.0,16.86226898691488
+Wallet / transfer,Money was not available when promised,2025-02-01,65,47.5,1.5738117721120557
+Wallet / transfer,Money was not available when promised,2025-03-01,56,55.5,0.032118607594123584
+Wallet / transfer,Money was not available when promised,2025-04-01,57,53.5,0.22483025315886507
+Wallet / transfer,Money was not available when promised,2025-05-01,51,56.5,-0.5299570253030391
+Wallet / transfer,Money was not available when promised,2025-06-01,78,56.5,2.6366456961357816
+Wallet / transfer,Money was not available when promised,2025-07-01,73,61.0,1.0791852151625525
+Wallet / transfer,Money was not available when promised,2025-08-01,77,61.0,1.4389136202167365
+Wallet / transfer,Money was not available when promised,2025-09-01,66,65.0,0.06423721518824717
+Wallet / transfer,Money was not available when promised,2025-10-01,94,69.5,2.0656279508970727
+Wallet / transfer,Money was not available when promised,2025-11-01,81,75.0,0.6744907594765952
+Wallet / transfer,Money was not available when promised,2025-12-01,78,77.5,0.0843113449345744
+Wallet / transfer,Money was not available when promised,2026-01-01,108,77.5,5.142992041009038
+Wallet / transfer,Money was not available when promised,2026-02-01,73,79.5,-0.5480237420747336
+Wallet / transfer,Money was not available when promised,2026-03-01,96,79.5,1.112909753136382
+Wallet / transfer,Money was not available when promised,2026-04-01,100,87.5,0.9367927214952712
+Wallet / transfer,Money was not available when promised,2026-05-01,89,88.5,0.030658670885299784
+Wallet / transfer,Money was not available when promised,2026-06-01,71,92.5,-1.3183228480678908
+Wallet / transfer,Money was not available when promised,2026-07-01,101,92.5,0.4985366483087878
+Wallet / transfer,Money was not available when promised,2026-08-01,31,92.5,-5.185147713476326
+Wallet / transfer,Other service problem,2023-01-01,14,,
+Wallet / transfer,Other service problem,2023-02-01,15,,
+Wallet / transfer,Other service problem,2023-03-01,11,,
+Wallet / transfer,Other service problem,2023-04-01,9,,
+Wallet / transfer,Other service problem,2023-05-01,8,,
+Wallet / transfer,Other service problem,2023-06-01,14,,
+Wallet / transfer,Other service problem,2023-07-01,15,12.5,0.8431134493457441
+Wallet / transfer,Other service problem,2023-08-01,3,12.5,-2.563064886011062
+Wallet / transfer,Other service problem,2023-09-01,3,10.0,-1.5738117721120555
+Wallet / transfer,Other service problem,2023-10-01,18,8.5,1.1650294936413919
+Wallet / transfer,Other service problem,2023-11-01,11,11.0,0.0
+Wallet / transfer,Other service problem,2023-12-01,15,12.5,0.42155672467287203
+Wallet / transfer,Other service problem,2024-01-01,9,13.0,-0.770846582258966
+Wallet / transfer,Other service problem,2024-02-01,12,10.0,0.22483025315886507
+Wallet / transfer,Other service problem,2024-03-01,14,11.5,0.5620756328971627
+Wallet / transfer,Other service problem,2024-04-01,20,13.0,2.3607176581680833
+Wallet / transfer,Other service problem,2024-05-01,14,13.0,0.3372453797382976
+Wallet / transfer,Other service problem,2024-06-01,10,14.0,-1.7986420252709205
+Wallet / transfer,Other service problem,2024-07-01,11,13.0,-0.6744907594765952
+Wallet / transfer,Other service problem,2024-08-01,10,13.0,-1.3489815189531904
+Wallet / transfer,Other service problem,2024-09-01,20,12.5,2.529340348037232
+Wallet / transfer,Other service problem,2024-10-01,16,12.5,0.9442870632672333
+Wallet / transfer,Other service problem,2024-11-01,22,12.5,2.563064886011062
+Wallet / transfer,Other service problem,2024-12-01,22,13.5,1.6380489873003026
+Wallet / transfer,Other service problem,2025-01-01,1025,18.0,169.80304869823286
+Wallet / transfer,Other service problem,2025-02-01,111,21.0,20.234722784297855
+Wallet / transfer,Other service problem,2025-03-01,29,22.0,1.1803588290840417
+Wallet / transfer,Other service problem,2025-04-01,21,25.5,-0.4669551411761044
+Wallet / transfer,Other service problem,2025-05-01,17,25.5,-1.433292863887765
+Wallet / transfer,Other service problem,2025-06-01,32,25.5,0.6744907594765952
+Wallet / transfer,Other service problem,2025-07-01,29,30.5,-0.08797705558390373
+Wallet / transfer,Other service problem,2025-08-01,31,29.0,0.24526936708239827
+Wallet / transfer,Other service problem,2025-09-01,27,29.0,-0.5395926075812761
+Wallet / transfer,Other service problem,2025-10-01,59,28.0,5.974061012506986
+Wallet / transfer,Other service problem,2025-11-01,31,30.0,0.26979630379063807
+Wallet / transfer,Other service problem,2025-12-01,32,31.0,0.44966050631773014
+Wallet / transfer,Other service problem,2026-01-01,39,31.0,3.597284050541841
+Wallet / transfer,Other service problem,2026-02-01,33,31.5,0.40469445568595713
+Wallet / transfer,Other service problem,2026-03-01,26,32.5,-1.2526256961708195
+Wallet / transfer,Other service problem,2026-04-01,30,32.5,-0.42155672467287203
+Wallet / transfer,Other service problem,2026-05-01,33,31.5,0.6744907594765952
+Wallet / transfer,Other service problem,2026-06-01,38,32.5,2.4731327847475155
+Wallet / transfer,Other service problem,2026-07-01,28,33.0,-0.8431134493457441
+Wallet / transfer,Other service problem,2026-08-01,27,31.5,-1.2140833670578715
+Wallet / transfer,Other transaction problem,2023-01-01,92,,
+Wallet / transfer,Other transaction problem,2023-02-01,77,,
+Wallet / transfer,Other transaction problem,2023-03-01,95,,
+Wallet / transfer,Other transaction problem,2023-04-01,75,,
+Wallet / transfer,Other transaction problem,2023-05-01,86,,
+Wallet / transfer,Other transaction problem,2023-06-01,84,,
+Wallet / transfer,Other transaction problem,2023-07-01,81,85.0,-0.35972840505418413
+Wallet / transfer,Other transaction problem,2023-08-01,88,82.5,0.8243775949158386
+Wallet / transfer,Other transaction problem,2023-09-01,112,85.0,5.20321443024802
+Wallet / transfer,Other transaction problem,2023-10-01,91,85.0,1.1562698733884489
+Wallet / transfer,Other transaction problem,2023-11-01,108,87.0,4.046944556859571
+Wallet / transfer,Other transaction problem,2023-12-01,90,89.5,0.04817791139118537
+Wallet / transfer,Other transaction problem,2024-01-01,119,90.5,3.2038311075138273
+Wallet / transfer,Other transaction problem,2024-02-01,119,99.5,1.2526256961708195
+Wallet / transfer,Other transaction problem,2024-03-01,117,110.0,0.5246039240373518
+Wallet / transfer,Other transaction problem,2024-04-01,132,112.5,2.023472278429786
+Wallet / transfer,Other transaction problem,2024-05-01,105,118.0,-1.5942508860355888
+Wallet / transfer,Other transaction problem,2024-06-01,104,118.0,-1.3489815189531904
+Wallet / transfer,Other transaction problem,2024-07-01,114,118.0,-0.385423291129483
+Wallet / transfer,Other transaction problem,2024-08-01,136,115.5,1.9752943670386003
+Wallet / transfer,Other transaction problem,2024-09-01,107,115.5,-0.5211974050500963
+Wallet / transfer,Other transaction problem,2024-10-01,135,110.5,2.754170601196097
+Wallet / transfer,Other transaction problem,2024-11-01,113,110.5,0.28103781644858133
+Wallet / transfer,Other transaction problem,2024-12-01,134,113.5,1.7283825711587752
+Wallet / transfer,Other transaction problem,2025-01-01,42086,124.0,2572.998295377899
+Wallet / transfer,Other transaction problem,2025-02-01,3508,134.5,197.8603980081995
+Wallet / transfer,Other transaction problem,2025-03-01,992,134.5,23.607176581680832
+Wallet / transfer,Other transaction problem,2025-04-01,521,563.5,-0.06514967563126203
+Wallet / transfer,Other transaction problem,2025-05-01,611,756.5,-0.15503697551950174
+Wallet / transfer,Other transaction problem,2025-06-01,382,801.5,-0.596938551899645
+Wallet / transfer,Other transaction problem,2025-07-01,329,801.5,-0.9105625252934035
+Wallet / transfer,Other transaction problem,2025-08-01,285,566.0,-0.9003890898476165
+Wallet / transfer,Other transaction problem,2025-09-01,250,451.5,-0.9638999151385386
+Wallet / transfer,Other transaction problem,2025-10-01,1662,355.5,10.013888377911043
+Wallet / transfer,Other transaction problem,2025-11-01,217,355.5,-1.061556479403505
+Wallet / transfer,Other transaction problem,2025-12-01,256,307.0,-0.5211974050500963
+Wallet / transfer,Other transaction problem,2026-01-01,289,270.5,0.3372453797382976
+Wallet / transfer,Other transaction problem,2026-02-01,236,270.5,-1.1933298052278223
+Wallet / transfer,Other transaction problem,2026-03-01,339,253.0,2.188913408112724
+Wallet / transfer,Other transaction problem,2026-04-01,282,272.5,0.13929700467451425
+Wallet / transfer,Other transaction problem,2026-05-01,248,269.0,-0.5345021112833396
+Wallet / transfer,Other transaction problem,2026-06-01,262,269.0,-0.2303139178700569
+Wallet / transfer,Other transaction problem,2026-07-01,288,272.0,0.5264318122744157
+Wallet / transfer,Other transaction problem,2026-08-01,132,272.0,-4.721435316336167
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-01-01,0,,
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-02-01,2,,
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-03-01,2,,
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-04-01,1,,
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-05-01,1,,
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-06-01,2,,
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-07-01,3,1.5,1.011736139214893
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-08-01,2,2.0,0.0
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-09-01,4,2.0,1.3489815189531904
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-10-01,1,2.0,-0.6744907594765952
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-11-01,3,2.0,0.6744907594765952
+Wallet / transfer,"Overdraft, savings, or rewards features",2023-12-01,2,2.5,-0.3372453797382976
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-01-01,2,2.5,-0.3372453797382976
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-02-01,3,2.0,0.6744907594765952
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-03-01,1,2.5,-1.011736139214893
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-04-01,0,2.0,-1.3489815189531904
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-05-01,1,2.0,-0.6744907594765952
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-06-01,1,1.5,-0.3372453797382976
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-07-01,4,1.0,2.023472278429786
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-08-01,1,1.0,0.0
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-09-01,1,1.0,0.0
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-10-01,1,1.0,0.0
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-11-01,3,1.0,1.3489815189531904
+Wallet / transfer,"Overdraft, savings, or rewards features",2024-12-01,1,1.0,0.0
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-01-01,15,1.0,9.442870632672333
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-02-01,2,1.0,0.6744907594765952
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-03-01,3,1.5,1.011736139214893
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-04-01,6,2.5,2.3607176581680833
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-05-01,2,3.0,-0.44966050631773014
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-06-01,1,2.5,-1.011736139214893
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-07-01,5,2.5,1.6862268986914881
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-08-01,2,2.5,-0.3372453797382976
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-09-01,4,2.5,1.011736139214893
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-10-01,6,3.0,1.3489815189531904
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-11-01,2,3.0,-0.44966050631773014
+Wallet / transfer,"Overdraft, savings, or rewards features",2025-12-01,16,3.0,5.845586582130491
+Wallet / transfer,"Overdraft, savings, or rewards features",2026-01-01,15,4.5,3.5410764872521248
+Wallet / transfer,"Overdraft, savings, or rewards features",2026-02-01,7,5.0,0.44966050631773014
+Wallet / transfer,"Overdraft, savings, or rewards features",2026-03-01,9,6.5,0.4817791139118537
+Wallet / transfer,"Overdraft, savings, or rewards features",2026-04-01,8,8.0,0.0
+Wallet / transfer,"Overdraft, savings, or rewards features",2026-05-01,9,8.5,0.0843113449345744
+Wallet / transfer,"Overdraft, savings, or rewards features",2026-06-01,10,9.0,0.44966050631773014
+Wallet / transfer,"Overdraft, savings, or rewards features",2026-07-01,13,9.0,2.697963037906381
+Wallet / transfer,"Overdraft, savings, or rewards features",2026-08-01,3,9.0,-4.046944556859572
+Wallet / transfer,Problem adding money,2023-01-01,8,,
+Wallet / transfer,Problem adding money,2023-02-01,8,,
+Wallet / transfer,Problem adding money,2023-03-01,4,,
+Wallet / transfer,Problem adding money,2023-04-01,6,,
+Wallet / transfer,Problem adding money,2023-05-01,5,,
+Wallet / transfer,Problem adding money,2023-06-01,8,,
+Wallet / transfer,Problem adding money,2023-07-01,8,7.0,0.6744907594765952
+Wallet / transfer,Problem adding money,2023-08-01,5,7.0,-1.3489815189531904
+Wallet / transfer,Problem adding money,2023-09-01,2,5.5,-2.3607176581680833
+Wallet / transfer,Problem adding money,2023-10-01,5,5.5,-0.22483025315886507
+Wallet / transfer,Problem adding money,2023-11-01,3,5.0,-0.8993210126354603
+Wallet / transfer,Problem adding money,2023-12-01,9,5.0,1.0791852151625523
+Wallet / transfer,Problem adding money,2024-01-01,5,5.0,0.0
+Wallet / transfer,Problem adding money,2024-02-01,0,5.0,-3.3724537973829762
+Wallet / transfer,Problem adding money,2024-03-01,4,4.0,0.0
+Wallet / transfer,Problem adding money,2024-04-01,6,4.5,1.011736139214893
+Wallet / transfer,Problem adding money,2024-05-01,11,4.5,2.9227932910652457
+Wallet / transfer,Problem adding money,2024-06-01,6,5.5,0.13489815189531904
+Wallet / transfer,Problem adding money,2024-07-01,5,5.5,-0.3372453797382976
+Wallet / transfer,Problem adding money,2024-08-01,14,5.5,5.73317145555106
+Wallet / transfer,Problem adding money,2024-09-01,3,6.0,-1.3489815189531904
+Wallet / transfer,Problem adding money,2024-10-01,11,6.0,1.6862268986914881
+Wallet / transfer,Problem adding money,2024-11-01,5,8.5,-0.7869058860560277
+Wallet / transfer,Problem adding money,2024-12-01,10,5.5,2.0234722784297854
+Wallet / transfer,Problem adding money,2025-01-01,34,7.5,5.958001708709924
+Wallet / transfer,Problem adding money,2025-02-01,20,10.5,1.4239249366728122
+Wallet / transfer,Problem adding money,2025-03-01,19,10.5,0.8820263777770861
+Wallet / transfer,Problem adding money,2025-04-01,9,15.0,-0.8093889113719143
+Wallet / transfer,Problem adding money,2025-05-01,7,14.5,-0.9197601265589935
+Wallet / transfer,Problem adding money,2025-06-01,21,14.5,0.7971254430177944
+Wallet / transfer,Problem adding money,2025-07-01,11,19.5,-0.9555285759251765
+Wallet / transfer,Problem adding money,2025-08-01,20,15.0,0.6131734177059956
+Wallet / transfer,Problem adding money,2025-09-01,14,15.0,-0.12263468354119914
+Wallet / transfer,Problem adding money,2025-10-01,19,12.5,0.974264430355082
+Wallet / transfer,Problem adding money,2025-11-01,11,16.5,-0.9274247942803184
+Wallet / transfer,Problem adding money,2025-12-01,10,16.5,-1.0960474841494672
+Wallet / transfer,Problem adding money,2026-01-01,21,12.5,2.86658572777553
+Wallet / transfer,Problem adding money,2026-02-01,21,16.5,0.7588021044111696
+Wallet / transfer,Problem adding money,2026-03-01,13,16.5,-0.5246039240373518
+Wallet / transfer,Problem adding money,2026-04-01,15,16.0,-0.13489815189531904
+Wallet / transfer,Problem adding money,2026-05-01,13,14.0,-0.1927116455647415
+Wallet / transfer,Problem adding money,2026-06-01,21,14.0,1.8885741265344667
+Wallet / transfer,Problem adding money,2026-07-01,13,18.0,-1.1241512657943253
+Wallet / transfer,Problem adding money,2026-08-01,6,14.0,-5.395926075812762
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-01-01,0,,
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-02-01,0,,
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-03-01,0,,
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-04-01,0,,
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-05-01,0,,
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-06-01,0,,
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-07-01,0,0.0,0.0
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-08-01,16,0.0,10.791852151625523
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-09-01,104,0.0,70.1470389855659
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-10-01,119,0.0,80.26440037771484
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-11-01,106,8.0,8.262511803588291
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2023-12-01,95,60.0,0.44966050631773014
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-01-01,93,99.5,-0.3372453797382976
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-02-01,114,99.5,1.5046332326785585
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-03-01,125,105.0,1.4199805462665163
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-04-01,96,110.0,-0.7869058860560277
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-05-01,103,101.0,0.1927116455647415
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-06-01,98,99.5,-0.1839520253117987
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-07-01,108,100.5,0.843113449345744
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-08-01,135,105.5,2.487184675569945
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-09-01,117,105.5,0.9125463216448052
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-10-01,108,105.5,0.19837963514017504
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-11-01,123,108.0,1.445337341735561
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2024-12-01,146,112.5,3.012725392328792
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-01-01,274,120.0,8.655964746616304
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-02-01,193,129.0,2.977062662517386
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-03-01,170,134.5,1.0883828164281424
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-04-01,193,158.0,0.6744907594765952
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-05-01,214,181.5,0.9328063694889083
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-06-01,237,193.0,1.3489815189531904
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-07-01,292,203.5,2.713292373349031
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-08-01,309,203.5,3.2344897783991273
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-09-01,273,225.5,0.7281434335258699
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-10-01,284,255.0,0.5015444108928528
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-11-01,276,278.5,-0.07664667721324946
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2025-12-01,323,280.0,3.0529581744730097
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2026-01-01,450,288.0,8.093889113719142
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2026-02-01,320,296.5,0.720478765804545
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2026-03-01,319,302.0,0.48792948557881355
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2026-04-01,330,319.5,0.36318733202585896
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2026-05-01,315,321.5,-0.7971254430177944
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2026-06-01,326,321.5,0.6744907594765952
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2026-07-01,400,323.0,9.442870632672333
+Wallet / transfer,Trouble accessing funds in your mobile or digital wallet,2026-08-01,148,323.0,-21.46106961970985
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-01-01,104,,
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-02-01,95,,
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-03-01,136,,
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-04-01,124,,
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-05-01,116,,
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-06-01,110,,
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-07-01,132,113.0,1.281532443005531
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-08-01,123,120.0,0.1839520253117987
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-09-01,134,123.5,0.8852691218130312
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-10-01,130,123.5,0.5480237420747336
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-11-01,103,126.5,-2.4385435150307675
+Wallet / transfer,Unauthorized transactions or other transaction problem,2023-12-01,125,126.5,-0.15565171372536812
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-01-01,117,127.5,-1.5738117721120555
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-02-01,123,124.0,-0.10376780915024542
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-03-01,164,124.0,4.150712366009817
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-04-01,111,124.0,-1.3489815189531904
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-05-01,128,120.0,0.770846582258966
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-06-01,129,124.0,0.6131734177059956
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-07-01,143,125.5,1.9672647151400693
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-08-01,163,128.5,2.3269931201942535
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-09-01,120,136.0,-0.654051645553062
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-10-01,155,128.5,1.5542613153156326
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-11-01,135,136.0,-0.05620756328971627
+Wallet / transfer,Unauthorized transactions or other transaction problem,2024-12-01,172,139.0,1.7121688509790496
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-01-01,1313,149.0,56.07908885933977
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-02-01,466,159.0,11.19290071131431
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-03-01,359,163.5,3.6628595410465103
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-04-01,339,265.5,0.41141137611228
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-05-01,342,349.0,-0.032118607594123584
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-06-01,319,350.5,-0.33458990430728736
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-07-01,402,350.5,1.6156406564206816
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-08-01,389,350.5,1.2078090344115775
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-09-01,387,350.5,1.1450657079486384
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-10-01,456,364.5,2.4686361796843386
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-11-01,405,388.0,0.38221143037007066
+Wallet / transfer,Unauthorized transactions or other transaction problem,2025-12-01,581,395.5,13.902003986989824
+Wallet / transfer,Unauthorized transactions or other transaction problem,2026-01-01,597,403.5,8.420255610240075
+Wallet / transfer,Unauthorized transactions or other transaction problem,2026-02-01,502,430.5,1.1347315130018014
+Wallet / transfer,Unauthorized transactions or other transaction problem,2026-03-01,605,479.0,1.0239257312536265
+Wallet / transfer,Unauthorized transactions or other transaction problem,2026-04-01,644,541.5,1.1619378629638826
+Wallet / transfer,Unauthorized transactions or other transaction problem,2026-05-01,590,589.0,0.018999739703566065
+Wallet / transfer,Unauthorized transactions or other transaction problem,2026-06-01,524,593.5,-3.90642564863528
+Wallet / transfer,Unauthorized transactions or other transaction problem,2026-07-01,649,593.5,1.2075560371274527
+Wallet / transfer,Unauthorized transactions or other transaction problem,2026-08-01,271,597.5,-4.494310876920578
+Wallet / transfer,Unexpected or other fees,2023-01-01,15,,
+Wallet / transfer,Unexpected or other fees,2023-02-01,18,,
+Wallet / transfer,Unexpected or other fees,2023-03-01,11,,
+Wallet / transfer,Unexpected or other fees,2023-04-01,7,,
+Wallet / transfer,Unexpected or other fees,2023-05-01,7,,
+Wallet / transfer,Unexpected or other fees,2023-06-01,13,,
+Wallet / transfer,Unexpected or other fees,2023-07-01,20,12.0,1.3489815189531904
+Wallet / transfer,Unexpected or other fees,2023-08-01,15,12.0,0.40469445568595713
+Wallet / transfer,Unexpected or other fees,2023-09-01,9,12.0,-0.5058680696074465
+Wallet / transfer,Unexpected or other fees,2023-10-01,14,11.0,0.5058680696074465
+Wallet / transfer,Unexpected or other fees,2023-11-01,13,13.5,-0.11241512657943253
+Wallet / transfer,Unexpected or other fees,2023-12-01,13,13.5,-0.3372453797382976
+Wallet / transfer,Unexpected or other fees,2024-01-01,12,13.5,-1.011736139214893
+Wallet / transfer,Unexpected or other fees,2024-02-01,11,13.0,-1.3489815189531904
+Wallet / transfer,Unexpected or other fees,2024-03-01,17,12.5,3.0352084176446783
+Wallet / transfer,Unexpected or other fees,2024-04-01,12,13.0,-0.6744907594765952
+Wallet / transfer,Unexpected or other fees,2024-05-01,10,12.5,-1.6862268986914881
+Wallet / transfer,Unexpected or other fees,2024-06-01,13,12.0,0.6744907594765952
+Wallet / transfer,Unexpected or other fees,2024-07-01,10,12.0,-1.3489815189531904
+Wallet / transfer,Unexpected or other fees,2024-08-01,11,11.5,-0.22483025315886507
+Wallet / transfer,Unexpected or other fees,2024-09-01,11,11.5,-0.22483025315886507
+Wallet / transfer,Unexpected or other fees,2024-10-01,6,11.0,-3.3724537973829762
+Wallet / transfer,Unexpected or other fees,2024-11-01,7,10.5,-2.3607176581680833
+Wallet / transfer,Unexpected or other fees,2024-12-01,18,10.5,3.372453797382976
+Wallet / transfer,Unexpected or other fees,2025-01-01,108,10.5,32.88142452448402
+Wallet / transfer,Unexpected or other fees,2025-02-01,36,11.0,3.7471708859810846
+Wallet / transfer,Unexpected or other fees,2025-03-01,18,14.5,0.2950897072710104
+Wallet / transfer,Unexpected or other fees,2025-04-01,19,18.0,0.05865137038926915
+Wallet / transfer,Unexpected or other fees,2025-05-01,18,18.5,-0.05620756328971627
+Wallet / transfer,Unexpected or other fees,2025-06-01,19,18.5,0.3372453797382976
+Wallet / transfer,Unexpected or other fees,2025-07-01,20,19.0,0.6744907594765952
+Wallet / transfer,Unexpected or other fees,2025-08-01,24,19.0,3.3724537973829762
+Wallet / transfer,Unexpected or other fees,2025-09-01,17,19.0,-1.3489815189531904
+Wallet / transfer,Unexpected or other fees,2025-10-01,36,19.0,11.46634291110212
+Wallet / transfer,Unexpected or other fees,2025-11-01,33,19.5,4.552812626467017
+Wallet / transfer,Unexpected or other fees,2025-12-01,35,22.0,2.1920949682989344
+Wallet / transfer,Unexpected or other fees,2026-01-01,32,28.5,0.3372453797382976
+Wallet / transfer,Unexpected or other fees,2026-02-01,24,32.5,-1.911057151850353
+Wallet / transfer,Unexpected or other fees,2026-03-01,31,32.5,-0.3372453797382976
+Wallet / transfer,Unexpected or other fees,2026-04-01,28,32.5,-1.5176042088223392
+Wallet / transfer,Unexpected or other fees,2026-05-01,23,31.5,-2.2932685822204237
+Wallet / transfer,Unexpected or other fees,2026-06-01,21,29.5,-1.433292863887765
+Wallet / transfer,Unexpected or other fees,2026-07-01,28,26.0,0.3372453797382976
+Wallet / transfer,Unexpected or other fees,2026-08-01,12,26.0,-3.7771482530689333
+Wallet / transfer,Wrong amount charged or received,2023-01-01,5,,
+Wallet / transfer,Wrong amount charged or received,2023-02-01,8,,
+Wallet / transfer,Wrong amount charged or received,2023-03-01,3,,
+Wallet / transfer,Wrong amount charged or received,2023-04-01,5,,
+Wallet / transfer,Wrong amount charged or received,2023-05-01,4,,
+Wallet / transfer,Wrong amount charged or received,2023-06-01,7,,
+Wallet / transfer,Wrong amount charged or received,2023-07-01,5,5.0,0.0
+Wallet / transfer,Wrong amount charged or received,2023-08-01,6,5.0,0.44966050631773014
+Wallet / transfer,Wrong amount charged or received,2023-09-01,3,5.0,-1.3489815189531904
+Wallet / transfer,Wrong amount charged or received,2023-10-01,9,5.0,2.697963037906381
+Wallet / transfer,Wrong amount charged or received,2023-11-01,4,5.5,-0.6744907594765952
+Wallet / transfer,Wrong amount charged or received,2023-12-01,6,5.5,0.22483025315886507
+Wallet / transfer,Wrong amount charged or received,2024-01-01,8,5.5,1.6862268986914881
+Wallet / transfer,Wrong amount charged or received,2024-02-01,4,6.0,-0.6744907594765952
+Wallet / transfer,Wrong amount charged or received,2024-03-01,8,5.0,1.3489815189531904
+Wallet / transfer,Wrong amount charged or received,2024-04-01,3,7.0,-1.7986420252709205
+Wallet / transfer,Wrong amount charged or received,2024-05-01,5,5.0,0.0
+Wallet / transfer,Wrong amount charged or received,2024-06-01,7,5.5,0.5058680696074465
+Wallet / transfer,Wrong amount charged or received,2024-07-01,7,6.0,0.3372453797382976
+Wallet / transfer,Wrong amount charged or received,2024-08-01,7,6.0,0.44966050631773014
+Wallet / transfer,Wrong amount charged or received,2024-09-01,7,7.0,0.0
+Wallet / transfer,Wrong amount charged or received,2024-10-01,6,7.0,-0.6744907594765952
+Wallet / transfer,Wrong amount charged or received,2024-11-01,7,7.0,0.0
+Wallet / transfer,Wrong amount charged or received,2024-12-01,11,7.0,2.697963037906381
+Wallet / transfer,Wrong amount charged or received,2025-01-01,122,7.0,77.56643733980845
+Wallet / transfer,Wrong amount charged or received,2025-02-01,17,7.0,6.7449075947659525
+Wallet / transfer,Wrong amount charged or received,2025-03-01,10,9.0,0.26979630379063807
+Wallet / transfer,Wrong amount charged or received,2025-04-01,10,10.5,-0.0843113449345744
+Wallet / transfer,Wrong amount charged or received,2025-05-01,15,10.5,1.5176042088223392
+Wallet / transfer,Wrong amount charged or received,2025-06-01,7,13.0,-1.3489815189531904
+Wallet / transfer,Wrong amount charged or received,2025-07-01,7,12.5,-1.0599140506060782
+Wallet / transfer,Wrong amount charged or received,2025-08-01,34,10.0,5.395926075812762
+Wallet / transfer,Wrong amount charged or received,2025-09-01,8,10.0,-0.44966050631773014
+Wallet / transfer,Wrong amount charged or received,2025-10-01,13,9.0,1.3489815189531904
+Wallet / transfer,Wrong amount charged or received,2025-11-01,8,10.5,-0.4817791139118537
+Wallet / transfer,Wrong amount charged or received,2025-12-01,8,8.0,0.0
+Wallet / transfer,Wrong amount charged or received,2026-01-01,20,8.0,8.093889113719143
+Wallet / transfer,Wrong amount charged or received,2026-02-01,11,10.5,0.13489815189531904
+Wallet / transfer,Wrong amount charged or received,2026-03-01,16,9.5,2.9227932910652457
+Wallet / transfer,Wrong amount charged or received,2026-04-01,14,12.0,0.3372453797382976
+Wallet / transfer,Wrong amount charged or received,2026-05-01,16,12.5,0.5901794145420208
+Wallet / transfer,Wrong amount charged or received,2026-06-01,7,15.0,-2.1583704303251046
+Wallet / transfer,Wrong amount charged or received,2026-07-01,18,15.0,0.8093889113719143
+Wallet / transfer,Wrong amount charged or received,2026-08-01,5,15.0,-3.3724537973829762

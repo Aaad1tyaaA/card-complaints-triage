@@ -1,0 +1,5 @@
+segment,sub_product,complaints,timely_rate,relief_rate,monetary_relief_rate,explanation_only_rate,narrative_rate
+Credit card,General-purpose credit card or charge card,249937,0.9953,0.3355,0.131,0.6635,0.4536
+Wallet / transfer,Domestic (US) money transfer,71439,0.9959,0.0347,0.0225,0.9644,0.7717
+Wallet / transfer,Mobile or digital wallet,40822,0.9822,0.1336,0.0669,0.8651,0.5562
+Credit card,Store credit card,30910,0.9907,0.3725,0.2166,0.6256,0.5364

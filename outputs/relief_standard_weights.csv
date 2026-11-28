@@ -1,0 +1,30 @@
+issue,standard_count,common_support,weight,segment
+"Advertising and marketing, including promotional offers",10638,True,0.04079222347911114,Credit card
+Closing your account,17552,True,0.06730448453707076,Credit card
+Credit monitoring or identity theft protection services,597,False,0.0,Credit card
+Fees or interest,24918,True,0.09554997411660947,Credit card
+Getting a credit card,35096,True,0.13457829246314013,Credit card
+Improper use of your report,2659,True,0.010196138581590198,Credit card
+Incorrect information on your report,33152,True,0.12712387598980002,Credit card
+"Other features, terms, or problems",28278,True,0.10843415073719731,Credit card
+Problem when making payments,15490,True,0.05939758805146002,Credit card
+Problem with a company's investigation into an existing problem,26354,True,0.1010564257913607,Credit card
+Problem with a credit reporting company's investigation into an existing problem,4233,False,0.0,Credit card
+Problem with a purchase shown on your statement,66648,True,0.25556684625266024,Credit card
+Problem with fraud alerts or security freezes,258,False,0.0,Credit card
+Struggling to pay your bill,3545,False,0.0,Credit card
+Trouble using your card,9474,False,0.0,Credit card
+Unable to get your credit report or credit score,132,False,0.0,Credit card
+Confusing or misleading advertising or marketing,520,False,0.0,Wallet / transfer
+Confusing or missing disclosures,2130,True,0.01938231386608914,Wallet / transfer
+Fraud or scam,21059,True,0.19163011629388318,Wallet / transfer
+"Managing, opening, or closing your mobile wallet account",5325,True,0.04845578466522285,Wallet / transfer
+Money was not available when promised,2645,True,0.024068647969861866,Wallet / transfer
+Other service problem,2009,True,0.018281252843649336,Wallet / transfer
+Other transaction problem,55634,True,0.5062514786976541,Wallet / transfer
+"Overdraft, savings, or rewards features",178,False,0.0,Wallet / transfer
+Problem adding money,467,False,0.0,Wallet / transfer
+Trouble accessing funds in your mobile or digital wallet,7432,True,0.06762880594026971,Wallet / transfer
+Unauthorized transactions or other transaction problem,13151,True,0.11966986368682549,Wallet / transfer
+Unexpected or other fees,873,False,0.0,Wallet / transfer
+Wrong amount charged or received,509,True,0.004631736036544307,Wallet / transfer

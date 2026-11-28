@@ -1,0 +1,67 @@
+table Spikes
+
+	measure 'Excess Complaints' = SUM('Spikes'[Excess Count])
+		formatString: #,0
+
+	column Month
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column Segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = User
+
+	column Issue
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Issue
+
+		annotation SummarizationSetBy = User
+
+	column 'Excess Count'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Excess Count
+
+		annotation SummarizationSetBy = User
+
+	column Baseline
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Baseline
+
+		annotation SummarizationSetBy = User
+
+	column 'Robust Z-score'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Robust Z-score
+
+		annotation SummarizationSetBy = User
+
+	partition Spikes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Spikes.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Month", type date}, {"Year", Int64.Type}, {"Segment", type text}, {"Issue", type text}, {"Excess Count", type number}, {"Baseline", type number}, {"Robust Z-score", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,32 @@
+Month,Year,Segment,Issue,Excess Count,Baseline,Robust Z-score
+2025-01-01,2025,Wallet / transfer,Other transaction problem,41962.0,124.0,2572.998295377899
+2025-02-01,2025,Wallet / transfer,Other transaction problem,3373.5,134.5,197.8603980081995
+2025-01-01,2025,Wallet / transfer,Fraud or scam,1559.5,334.5,27.321255568928578
+2025-10-01,2025,Wallet / transfer,Other transaction problem,1306.5,355.5,10.013888377911043
+2026-01-01,2026,Credit card,Problem with a purchase shown on your statement,1166.5,1772.5,11.743186133275348
+2025-01-01,2025,Wallet / transfer,Unauthorized transactions or other transaction problem,1164.0,149.0,56.07908885933977
+2024-07-01,2024,Credit card,Incorrect information on your report,918.5,617.5,4.07578791170561
+2025-03-01,2025,Wallet / transfer,Other transaction problem,857.5,134.5,23.607176581680832
+2024-05-01,2024,Credit card,Problem with a company's investigation into an existing problem,854.5,662.5,6.197337139491942
+2025-01-01,2025,Credit card,Problem with a company's investigation into an existing problem,782.0,807.0,3.740792722770904
+2024-04-01,2024,Credit card,Problem with a company's investigation into an existing problem,767.5,662.5,5.566361912884804
+2023-07-01,2023,Credit card,Problem with a credit reporting company's investigation into an existing problem,756.0,274.0,5.176802174256913
+2025-12-01,2025,Credit card,Problem with a purchase shown on your statement,736.0,1716.0,6.619002652996988
+2026-02-01,2026,Credit card,Problem with a purchase shown on your statement,643.0,1783.0,3.85508940749734
+2025-09-01,2025,Credit card,Problem with a company's investigation into an existing problem,606.0,813.0,7.640026172762929
+2024-06-01,2024,Credit card,Incorrect information on your report,548.0,555.0,3.733544810032062
+2025-10-01,2025,Credit card,Incorrect information on your report,481.0,1389.0,5.793393844790041
+2023-10-01,2023,Credit card,"Other features, terms, or problems",443.5,449.5,4.903879538161803
+2025-01-01,2025,Credit card,Fees or interest,372.5,553.5,13.223568837106932
+2024-01-01,2024,Credit card,Incorrect information on your report,340.5,161.5,7.290923923866053
+2024-04-01,2024,Credit card,"Advertising and marketing, including promotional offers",308.0,184.0,21.867700412504348
+2025-02-01,2025,Wallet / transfer,Unauthorized transactions or other transaction problem,307.0,159.0,11.19290071131431
+2023-10-01,2023,Credit card,Getting a credit card,299.0,576.0,8.581818599297955
+2026-01-01,2026,Credit card,Fees or interest,297.0,642.0,3.5144518520096275
+2025-08-01,2025,Credit card,Problem with a company's investigation into an existing problem,279.0,813.0,3.5174377924106555
+2023-11-01,2023,Credit card,Incorrect information on your report,271.0,152.0,20.30966620201748
+2025-01-01,2025,Credit card,Problem when making payments,251.5,352.5,14.13620216736364
+2026-03-01,2026,Wallet / transfer,Fraud or scam,248.5,597.5,4.721435316336167
+2026-01-01,2026,Credit card,"Other features, terms, or problems",229.5,710.5,18.21125050586807
+2025-01-01,2025,Credit card,"Other features, terms, or problems",225.0,573.0,5.836939264701305
+2024-08-01,2024,Credit card,Getting a credit card,208.5,762.5,5.514953856896867

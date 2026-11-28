@@ -1,0 +1,57 @@
+table Causes
+
+	measure 'Rules-tagged Complaints' = CALCULATE(SUM('Causes'[Volume]), 'Causes'[Scope] = "All templates")
+		formatString: #,0
+
+	measure 'Relief with Templates' = CALCULATE(DIVIDE(SUM('Causes'[Relief]), SUM('Causes'[Resolved])), 'Causes'[Scope] = "All templates")
+		formatString: 0.0%
+
+	measure 'Relief Excluding Flags' = CALCULATE(DIVIDE(SUM('Causes'[Relief]), SUM('Causes'[Resolved])), 'Causes'[Scope] = "Exclude flagged")
+		formatString: 0.0%
+
+	column 'Root Cause'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Root Cause
+
+		annotation SummarizationSetBy = User
+
+	column Scope
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Scope
+
+		annotation SummarizationSetBy = User
+
+	column Volume
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Volume
+
+		annotation SummarizationSetBy = User
+
+	column Resolved
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Resolved
+
+		annotation SummarizationSetBy = User
+
+	column Relief
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Relief
+
+		annotation SummarizationSetBy = User
+
+	partition Causes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Causes.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Root Cause", type text}, {"Scope", type text}, {"Volume", Int64.Type}, {"Resolved", Int64.Type}, {"Relief", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

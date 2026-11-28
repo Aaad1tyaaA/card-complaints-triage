@@ -1,0 +1,35 @@
+table 'Operations metric'
+
+	column 'Operations metric'
+		dataType: string
+		sourceColumn: [Value1]
+		summarizeBy: none
+		sortByColumn: 'Operations metric Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Operations metric Fields'
+
+	column 'Operations metric Fields'
+		dataType: string
+		isHidden
+		sourceColumn: [Value2]
+		summarizeBy: none
+		sortByColumn: 'Operations metric Order'
+
+		extendedProperty ParameterMetadata = {"version":3,"kind":2}
+
+	column 'Operations metric Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+	partition 'Operations metric' = calculated
+		mode: import
+		source =
+				{
+				("Complaint Count", NAMEOF('Operations'[Complaint Count]), 0),
+				("Relief Rate", NAMEOF('Operations'[Relief Rate]), 1),
+				("Timely Response Rate", NAMEOF('Operations'[Timely Response Rate]), 2)
+				}

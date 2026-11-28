@@ -1,0 +1,42 @@
+{
+  "name": "PortfolioAnalytics",
+  "dataColors": [
+    "#4C715D",
+    "#73839A",
+    "#9A805D",
+    "#85768F",
+    "#738989",
+    "#977A76"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#282D34",
+  "tableAccent": "#4C715D",
+  "firstLevelElements": "#282D34",
+  "secondLevelElements": "#505A65",
+  "thirdLevelElements": "#DDE1E7",
+  "good": "#17664C",
+  "neutral": "#526577",
+  "bad": "#993D3E",
+  "textClasses": {
+    "callout": {
+      "fontSize": 32,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#282D34"
+    },
+    "title": {
+      "fontSize": 17,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#282D34"
+    },
+    "header": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#282D34"
+    },
+    "label": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI",
+      "color": "#282D34"
+    }
+  }
+}

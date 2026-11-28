@@ -1,0 +1,35 @@
+// Measures are already defined in the semantic model.
+
+// Operations
+Complaint Count = SUM('Operations'[Volume])
+Narrative Count = SUM('Operations'[Narratives Count])
+Issue Spike Excess = SUM('Operations'[Excess Volume])
+Relief Rate = DIVIDE(SUM('Operations'[Relief]), SUM('Operations'[Resolved]))
+Timely Response Rate = DIVIDE(SUM('Operations'[Timely]), SUM('Operations'[Known Timely]))
+Narrative Share = DIVIDE([Narrative Count], [Complaint Count])
+Complete-month Complaint Count = IF(MAX('Operations'[Month]) < DATE(2026, 8, 1), [Complaint Count])
+
+// Spikes
+Excess Complaints = SUM('Spikes'[Excess Count])
+
+// Causes
+Rules-tagged Complaints = CALCULATE(SUM('Causes'[Volume]), 'Causes'[Scope] = "All templates")
+Relief with Templates = CALCULATE(DIVIDE(SUM('Causes'[Relief]), SUM('Causes'[Resolved])), 'Causes'[Scope] = "All templates")
+Relief Excluding Flags = CALCULATE(DIVIDE(SUM('Causes'[Relief]), SUM('Causes'[Resolved])), 'Causes'[Scope] = "Exclude flagged")
+
+// Companies
+Raw Company Relief = SELECTEDVALUE('Companies'[Raw Rate])
+Adjusted Company Relief = SELECTEDVALUE('Companies'[Adjusted Rate])
+Standard Reference Coverage = SELECTEDVALUE('Companies'[Reference Coverage])
+Standardization Effect = IF(HASONEVALUE('Companies'[Company]), [Adjusted Company Relief] - [Raw Company Relief])
+Standardization Effect Color = SWITCH(TRUE(), [Standardization Effect] < 0, "#AA3D37", [Standardization Effect] > 0, "#126952", "#43576B")
+
+// Priorities
+RICE All = CALCULATE(MAX('Priorities'[Score]), 'Priorities'[Scope] = "All templates")
+RICE Excluding Flags = CALCULATE(MAX('Priorities'[Score]), 'Priorities'[Scope] = "Exclude flagged")
+All Complaints Reached = CALCULATE(MAX('Priorities'[Reach Count]), 'Priorities'[Scope] = "All templates")
+Observed Relief Gap = CALCULATE(MAX('Priorities'[Gap]), 'Priorities'[Scope] = "All templates")
+Scoring Confidence = MAX('Priorities'[Confidence Factor])
+Estimated Effort Months = MAX('Priorities'[Effort Months])
+Modeled RICE = VAR __scope = SELECTEDVALUE('Priorities'[Scope], "All templates") VAR __fix = SELECTEDVALUE('Priorities'[Fix]) VAR __reach = CALCULATE(MAX('Priorities'[Reach Count]), 'Priorities'[Scope] = __scope) VAR __impact = CALCULATE(MAX('Priorities'[Impact Share]), 'Priorities'[Scope] = __scope) VAR __confidence = CALCULATE(MAX('Priorities'[Confidence Factor]), 'Priorities'[Scope] = __scope) VAR __baseEffort = CALCULATE(MAX('Priorities'[Effort Months]), 'Priorities'[Scope] = __scope) VAR __scam = __fix = "Create a scam intake and recovery queue" VAR __effort = __baseEffort * IF(__scam, SELECTEDVALUE('Queue effort'[Queue effort], 1), 1) RETURN IF(NOT ISBLANK(__fix), DIVIDE(__reach * __impact * __confidence, __effort))
+Modeled Rank = IF(HASONEVALUE('Priorities'[Fix]), RANKX(ALLSELECTED('Priorities'[Fix]), ROUND([Modeled RICE], 8), , DESC, Dense))

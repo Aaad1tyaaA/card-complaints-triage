@@ -1,0 +1,113 @@
+table Operations
+
+	measure 'Complaint Count' = SUM('Operations'[Volume])
+		formatString: #,0
+
+	measure 'Narrative Count' = SUM('Operations'[Narratives Count])
+		formatString: #,0
+
+	measure 'Issue Spike Excess' = SUM('Operations'[Excess Volume])
+		formatString: #,0
+
+	measure 'Relief Rate' = DIVIDE(SUM('Operations'[Relief]), SUM('Operations'[Resolved]))
+		formatString: 0.0%
+
+	measure 'Timely Response Rate' = DIVIDE(SUM('Operations'[Timely]), SUM('Operations'[Known Timely]))
+		formatString: 0.0%
+
+	measure 'Narrative Share' = DIVIDE([Narrative Count], [Complaint Count])
+		formatString: 0.0%
+
+	measure 'Complete-month Complaint Count' = IF(MAX('Operations'[Month]) < DATE(2026, 8, 1), [Complaint Count])
+		formatString: #,0
+
+	column Month
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = User
+
+	column Issue
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Issue
+
+		annotation SummarizationSetBy = User
+
+	column Volume
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Volume
+
+		annotation SummarizationSetBy = User
+
+	column Resolved
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Resolved
+
+		annotation SummarizationSetBy = User
+
+	column Relief
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Relief
+
+		annotation SummarizationSetBy = User
+
+	column Timely
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Timely
+
+		annotation SummarizationSetBy = User
+
+	column 'Known Timely'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Known Timely
+
+		annotation SummarizationSetBy = User
+
+	column 'Narratives Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Narratives Count
+
+		annotation SummarizationSetBy = User
+
+	column Flags
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Flags
+
+		annotation SummarizationSetBy = User
+
+	column 'Excess Volume'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Excess Volume
+
+		annotation SummarizationSetBy = User
+
+	partition Operations = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Operations.csv"), [Delimiter = ",", Columns = 11, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Month", type date}, {"Segment", type text}, {"Issue", type text}, {"Volume", Int64.Type}, {"Resolved", Int64.Type}, {"Relief", Int64.Type}, {"Timely", Int64.Type}, {"Known Timely", Int64.Type}, {"Narratives Count", Int64.Type}, {"Flags", Int64.Type}, {"Excess Volume", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,63 @@
+table Companies
+
+	measure 'Raw Company Relief' = SELECTEDVALUE('Companies'[Raw Rate])
+		formatString: 0.0%
+
+	measure 'Adjusted Company Relief' = SELECTEDVALUE('Companies'[Adjusted Rate])
+		formatString: 0.0%
+
+	measure 'Standard Reference Coverage' = SELECTEDVALUE('Companies'[Reference Coverage])
+		formatString: 0.0%
+
+	measure 'Standardization Effect' = IF(HASONEVALUE('Companies'[Company]), [Adjusted Company Relief] - [Raw Company Relief])
+		formatString: +0.0%;-0.0%;0.0%
+
+	measure 'Standardization Effect Color' = SWITCH(TRUE(), [Standardization Effect] < 0, "#AA3D37", [Standardization Effect] > 0, "#126952", "#43576B")
+		formatString: General Number
+
+	column Segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = User
+
+	column Company
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Company
+
+		annotation SummarizationSetBy = User
+
+	column 'Raw Rate'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Raw Rate
+
+		annotation SummarizationSetBy = User
+
+	column 'Adjusted Rate'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Adjusted Rate
+
+		annotation SummarizationSetBy = User
+
+	column 'Reference Coverage'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Reference Coverage
+
+		annotation SummarizationSetBy = User
+
+	partition Companies = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Companies.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Segment", type text}, {"Company", type text}, {"Raw Rate", type number}, {"Adjusted Rate", type number}, {"Reference Coverage", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

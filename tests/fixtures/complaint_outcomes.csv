@@ -1,0 +1,451 @@
+complaint_id,segment,company,issue,relief,resolved,root_cause,is_template
+6425121,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,True,True,account_closed_frozen,False
+6437805,Wallet / transfer,"BANK OF AMERICA, NATIONAL ASSOCIATION",Fraud or scam,True,True,billing_fees_interest,False
+6452554,Credit card,TD BANK US HOLDING COMPANY,Fees or interest,False,True,credit_reporting,False
+6459570,Credit card,GOLDMAN SACHS BANK USA,Problem with a purchase shown on your statement,True,True,transfer_problem,False
+6474757,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,True,True,scam_authorized,False
+6487362,Credit card,AMERICAN EXPRESS COMPANY,Problem when making payments,False,True,transfer_problem,False
+6538697,Wallet / transfer,"OPTUM BANK, INC.",Other transaction problem,False,True,billing_fees_interest,False
+6542027,Wallet / transfer,TRUIST FINANCIAL CORPORATION,Other transaction problem,False,True,account_closed_frozen,False
+6572329,Wallet / transfer,ALLY FINANCIAL INC.,Fraud or scam,False,True,fraud_unauthorized,False
+6600652,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,False,True,credit_reporting,False
+6621898,Wallet / transfer,"Paypal Holdings, Inc",Unauthorized transactions or other transaction problem,False,True,fraud_unauthorized,False
+6638134,Credit card,GOLDMAN SACHS BANK USA,Problem when making payments,False,True,payment_posting,False
+6643301,Wallet / transfer,"Early Warning Services, LLC",Fraud or scam,False,True,merchant_dispute,False
+6644116,Credit card,BARCLAYS BANK DELAWARE,Problem with a purchase shown on your statement,False,True,scam_authorized,False
+6650510,Credit card,WELLS FARGO & COMPANY,Problem with a purchase shown on your statement,False,True,,False
+6650916,Credit card,SYNCHRONY FINANCIAL,Getting a credit card,True,True,fraud_unauthorized,False
+6665228,Wallet / transfer,UNITED SERVICES AUTOMOBILE ASSOCIATION,Fraud or scam,False,True,payment_posting,False
+6689966,Credit card,"CITIBANK, N.A.",Getting a credit card,True,True,credit_reporting,False
+6716072,Credit card,"Bread Financial Holdings, Inc.",Fees or interest,True,True,transfer_problem,False
+6720559,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Fees or interest,False,True,account_closed_frozen,False
+6725316,Credit card,"UPGRADE, INC.",Problem with a purchase shown on your statement,False,True,,False
+6741349,Credit card,"CITIBANK, N.A.",Problem with a purchase shown on your statement,False,True,scam_authorized,False
+6774781,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Fees or interest,False,True,transfer_problem,False
+6804495,Wallet / transfer,"Block, Inc.",Fraud or scam,False,True,service_access_other,False
+6804761,Credit card,FIFTH THIRD FINANCIAL CORPORATION,"Other features, terms, or problems",False,True,merchant_dispute,False
+6824276,Credit card,AMERICAN EXPRESS COMPANY,"Other features, terms, or problems",False,True,rewards_benefits,False
+6884642,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Getting a credit card,False,True,account_closed_frozen,False
+6915210,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Problem when making payments,False,True,transfer_problem,False
+6917312,Credit card,AMERICAN EXPRESS COMPANY,Problem with a purchase shown on your statement,False,True,billing_fees_interest,False
+6928042,Credit card,"CITIBANK, N.A.",Getting a credit card,True,True,account_closed_frozen,False
+6973429,Credit card,"CITIBANK, N.A.",Problem with a purchase shown on your statement,True,True,fraud_unauthorized,False
+6980304,Credit card,"CITIBANK, N.A.",Problem with a purchase shown on your statement,True,True,scam_authorized,False
+7024565,Wallet / transfer,"BANK OF AMERICA, NATIONAL ASSOCIATION",Other transaction problem,False,True,account_closed_frozen,False
+7039645,Credit card,U.S. BANCORP,Problem with a purchase shown on your statement,False,True,merchant_dispute,False
+7064793,Credit card,"Bread Financial Holdings, Inc.",Trouble using your card,False,True,account_closed_frozen,False
+7094550,Credit card,SYNCHRONY FINANCIAL,"Other features, terms, or problems",False,True,scam_authorized,False
+7109393,Credit card,"EQUIFAX, INC.",Problem with a credit reporting company's investigation into an existing problem,False,True,service_access_other,False
+7126714,Wallet / transfer,WELLS FARGO & COMPANY,Wrong amount charged or received,False,True,transfer_problem,False
+7127853,Credit card,GOLDMAN SACHS BANK USA,Problem when making payments,False,True,payment_posting,False
+7141495,Credit card,WELLS FARGO & COMPANY,Getting a credit card,False,True,credit_reporting,False
+7169608,Credit card,FIRST NATIONAL BANK OF OMAHA,Getting a credit card,False,True,service_access_other,False
+7172028,Credit card,JPMORGAN CHASE & CO.,Incorrect information on your report,False,True,,False
+7180096,Wallet / transfer,WELLS FARGO & COMPANY,Other service problem,False,True,transfer_problem,False
+7192226,Wallet / transfer,WELLS FARGO & COMPANY,Fraud or scam,False,True,merchant_dispute,False
+7249848,Wallet / transfer,"Paypal Holdings, Inc","Managing, opening, or closing your mobile wallet account",False,True,rewards_benefits,False
+7256764,Credit card,Atlanticus Services Corporation,Getting a credit card,True,True,account_closed_frozen,False
+7257331,Credit card,JPMORGAN CHASE & CO.,"Other features, terms, or problems",False,True,fraud_unauthorized,False
+7264272,Credit card,"Paypal Holdings, Inc",Getting a credit card,True,True,service_access_other,False
+7272434,Credit card,"CITIBANK, N.A.",Problem when making payments,False,True,merchant_dispute,False
+7310791,Wallet / transfer,"Paypal Holdings, Inc",Unauthorized transactions or other transaction problem,False,True,billing_fees_interest,False
+7321530,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Trouble using your card,True,True,payment_posting,False
+7329371,Wallet / transfer,"Paypal Holdings, Inc","Managing, opening, or closing your mobile wallet account",True,True,account_closed_frozen,False
+7345671,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Incorrect information on your report,False,True,account_closed_frozen,False
+7356241,Wallet / transfer,"Paypal Holdings, Inc",Unexpected or other fees,False,True,merchant_dispute,False
+7391959,Wallet / transfer,"Block, Inc.",Fraud or scam,False,True,scam_authorized,False
+7434191,Credit card,"Bread Financial Holdings, Inc.","Advertising and marketing, including promotional offers",False,True,rewards_benefits,False
+7465596,Wallet / transfer,"Early Warning Services, LLC",Fraud or scam,False,True,payment_posting,False
+7484238,Credit card,JPMORGAN CHASE & CO.,Improper use of your report,True,True,service_access_other,False
+7531802,Wallet / transfer,"Paypal Holdings, Inc",Other transaction problem,False,True,payment_posting,False
+7533070,Credit card,JPMORGAN CHASE & CO.,Fees or interest,False,True,transfer_problem,False
+7537373,Credit card,Experian Information Solutions Inc.,Problem with a company's investigation into an existing problem,False,True,service_access_other,False
+7546069,Credit card,"CITIBANK, N.A.",Closing your account,False,True,account_closed_frozen,False
+7562556,Credit card,SYNCHRONY FINANCIAL,Closing your account,True,True,merchant_dispute,False
+7595991,Wallet / transfer,"Paypal Holdings, Inc",Trouble accessing funds in your mobile or digital wallet,False,True,scam_authorized,False
+7613827,Credit card,"CITIBANK, N.A.",Problem with a purchase shown on your statement,True,True,,False
+7621705,Credit card,JPMORGAN CHASE & CO.,Problem with a purchase shown on your statement,False,True,fraud_unauthorized,False
+7625422,Credit card,SYNCHRONY FINANCIAL,Problem with a purchase shown on your statement,False,True,scam_authorized,False
+7650804,Wallet / transfer,GOLDMAN SACHS BANK USA,"Managing, opening, or closing your mobile wallet account",False,True,account_closed_frozen,False
+7682947,Credit card,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Problem with a company's investigation into an existing problem,True,True,service_access_other,False
+7735384,Wallet / transfer,Mr. Cooper Group Inc.,Other service problem,False,True,rewards_benefits,False
+7749389,Credit card,JPMORGAN CHASE & CO.,Getting a credit card,False,True,,False
+7762852,Credit card,DISCOVER BANK,"Other features, terms, or problems",True,True,,False
+7768295,Credit card,"Avant Holding Company, Inc.",Problem with a purchase shown on your statement,False,True,billing_fees_interest,False
+7813415,Credit card,GOLDMAN SACHS BANK USA,Problem with a purchase shown on your statement,True,True,scam_authorized,False
+7816519,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION","Other features, terms, or problems",False,True,rewards_benefits,False
+7831234,Wallet / transfer,Plastiq Inc.,Other transaction problem,False,True,payment_posting,False
+7861196,Wallet / transfer,JPMORGAN CHASE & CO.,Other transaction problem,False,True,transfer_problem,False
+7866941,Credit card,"Block, Inc.","Other features, terms, or problems",False,True,fraud_unauthorized,False
+7868629,Credit card,JPMORGAN CHASE & CO.,"Other features, terms, or problems",False,True,rewards_benefits,False
+7898412,Wallet / transfer,"Paypal Holdings, Inc",Other transaction problem,False,True,account_closed_frozen,False
+7936539,Wallet / transfer,"Block, Inc.",Trouble accessing funds in your mobile or digital wallet,False,True,account_closed_frozen,False
+7946744,Wallet / transfer,AMERIS BANCORP,Other service problem,False,True,billing_fees_interest,False
+7956284,Credit card,DISCOVER BANK,Problem with a purchase shown on your statement,False,True,,False
+7961204,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,False,True,billing_fees_interest,False
+7983467,Wallet / transfer,MoneyLion Inc.,Other service problem,False,True,service_access_other,False
+7989236,Credit card,NAVY FEDERAL CREDIT UNION,Getting a credit card,False,True,,False
+8005225,Wallet / transfer,Chime Financial Inc,Fraud or scam,False,True,,False
+8015964,Credit card,"CITIBANK, N.A.",Problem with a purchase shown on your statement,True,True,billing_fees_interest,False
+8058262,Credit card,AMERICAN EXPRESS COMPANY,Problem when making payments,False,True,transfer_problem,False
+8058499,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Problem when making payments,True,True,payment_posting,False
+8065078,Credit card,CAPITAL ONE FINANCIAL CORPORATION,"Other features, terms, or problems",False,True,rewards_benefits,False
+8135456,Wallet / transfer,"Paypal Holdings, Inc",Unexpected or other fees,False,True,payment_posting,False
+8137920,Credit card,JPMORGAN CHASE & CO.,Getting a credit card,True,True,credit_reporting,False
+8137955,Credit card,PNC Bank N.A.,Closing your account,False,True,service_access_other,False
+8142050,Credit card,AMERICAN EXPRESS COMPANY,Fees or interest,False,True,payment_posting,False
+8209319,Wallet / transfer,JPMORGAN CHASE & CO.,Fraud or scam,False,True,billing_fees_interest,False
+8245613,Wallet / transfer,FIRSTBANK,Fraud or scam,False,True,,False
+8281433,Wallet / transfer,MONEYGRAM PAYMENT SYSTEMS WORLDWIDE INC,Money was not available when promised,False,True,rewards_benefits,False
+8346007,Credit card,"EQUIFAX, INC.",Problem with a company's investigation into an existing problem,False,True,,False
+8346911,Wallet / transfer,"GVA Holdings, LLC",Fraud or scam,False,True,billing_fees_interest,False
+8349860,Credit card,Experian Information Solutions Inc.,Problem with a company's investigation into an existing problem,False,True,,False
+8369675,Credit card,DISCOVER BANK,Closing your account,False,True,payment_posting,False
+8370678,Credit card,Chime Financial Inc,Getting a credit card,False,True,,False
+8381530,Credit card,JPMORGAN CHASE & CO.,Problem with a purchase shown on your statement,False,True,,False
+8435408,Credit card,SYNCHRONY FINANCIAL,Problem with a purchase shown on your statement,True,True,,False
+8441815,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Getting a credit card,True,True,,False
+8473778,Credit card,"Paypal Holdings, Inc",Problem with a purchase shown on your statement,False,True,scam_authorized,False
+8480147,Wallet / transfer,WELLS FARGO & COMPANY,Unexpected or other fees,False,True,payment_posting,False
+8489503,Credit card,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Problem with a company's investigation into an existing problem,True,True,,False
+8491627,Wallet / transfer,"Paypal Holdings, Inc","Managing, opening, or closing your mobile wallet account",False,True,billing_fees_interest,False
+8557162,Credit card,"CITIBANK, N.A.",Problem with a purchase shown on your statement,False,True,,False
+8568723,Wallet / transfer,"Block, Inc.","Managing, opening, or closing your mobile wallet account",False,True,merchant_dispute,False
+8623275,Credit card,BMO BANK NATIONAL ASSOCIATION,Problem when making payments,True,True,transfer_problem,False
+8629477,Credit card,"UPGRADE, INC.",Problem with a purchase shown on your statement,False,True,fraud_unauthorized,False
+8676853,Wallet / transfer,"Block, Inc.",Fraud or scam,False,True,credit_reporting,False
+8697481,Wallet / transfer,U.S. BANCORP,Fraud or scam,False,True,credit_reporting,False
+8718367,Credit card,WELLS FARGO & COMPANY,Getting a credit card,False,True,scam_authorized,False
+8761148,Credit card,"ACIMA CREDIT, LLC","Advertising and marketing, including promotional offers",True,True,payment_posting,False
+8833852,Credit card,GOLDMAN SACHS BANK USA,Problem with a purchase shown on your statement,False,True,,False
+8902743,Credit card,SYNCHRONY FINANCIAL,Fees or interest,True,True,scam_authorized,False
+8920876,Credit card,AMERICAN EXPRESS COMPANY,"Advertising and marketing, including promotional offers",True,True,rewards_benefits,False
+9024745,Credit card,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Getting a credit card,True,True,fraud_unauthorized,False
+9041140,Credit card,Chime Financial Inc,Problem with a purchase shown on your statement,False,True,scam_authorized,False
+9042652,Credit card,SYNCHRONY FINANCIAL,Problem when making payments,False,True,payment_posting,False
+9068819,Wallet / transfer,Zip Co US Inc.,Confusing or missing disclosures,True,True,billing_fees_interest,False
+9112192,Credit card,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Problem with a company's investigation into an existing problem,True,True,billing_fees_interest,False
+9115061,Wallet / transfer,"Remitly, Inc.",Trouble accessing funds in your mobile or digital wallet,False,True,merchant_dispute,False
+9116808,Wallet / transfer,"Paypal Holdings, Inc","Managing, opening, or closing your mobile wallet account",False,True,account_closed_frozen,False
+9117241,Credit card,"Bread Financial Holdings, Inc.","Other features, terms, or problems",False,True,account_closed_frozen,False
+9260688,Credit card,"CITIBANK, N.A.",Problem with a purchase shown on your statement,True,True,service_access_other,False
+9273312,Credit card,"CITIBANK, N.A.",Problem with a purchase shown on your statement,True,True,merchant_dispute,False
+9275775,Credit card,"CITIBANK, N.A.",Closing your account,True,True,service_access_other,False
+9321598,Credit card,SYNCHRONY FINANCIAL,Trouble using your card,False,True,,False
+9330950,Wallet / transfer,Winklevoss Exchange LLC,Money was not available when promised,False,True,billing_fees_interest,False
+9341082,Credit card,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,True,True,,False
+9353357,Credit card,Atlanticus Services Corporation,Closing your account,False,True,billing_fees_interest,False
+9358653,Credit card,JPMORGAN CHASE & CO.,Problem with a purchase shown on your statement,False,True,fraud_unauthorized,False
+9460001,Wallet / transfer,PNC Bank N.A.,Other transaction problem,False,True,payment_posting,False
+9502381,Wallet / transfer,"Block, Inc.",Trouble accessing funds in your mobile or digital wallet,False,True,,False
+9502412,Credit card,"CLGF Holdco 1, LLC",Fees or interest,False,True,rewards_benefits,False
+9506832,Credit card,"Prosper Marketplace, Inc.",Improper use of your report,True,True,,False
+9585762,Credit card,BARCLAYS BANK DELAWARE,Getting a credit card,False,True,credit_reporting,False
+9605416,Wallet / transfer,"CITIZENS FINANCIAL GROUP, INC.",Money was not available when promised,True,True,merchant_dispute,False
+9622397,Credit card,Experian Information Solutions Inc.,Problem with a company's investigation into an existing problem,False,True,,False
+9645754,Credit card,SYNCHRONY FINANCIAL,Problem when making payments,False,True,fraud_unauthorized,False
+9653195,Credit card,"Bread Financial Holdings, Inc.",Problem with a purchase shown on your statement,False,True,,False
+9691783,Credit card,"CITIBANK, N.A.","Other features, terms, or problems",False,True,transfer_problem,False
+9715035,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Problem with a purchase shown on your statement,True,True,,False
+9747002,Credit card,"Avant Holding Company, Inc.",Closing your account,False,True,service_access_other,False
+9753197,Credit card,REGIONS FINANCIAL CORPORATION,Problem with a purchase shown on your statement,False,True,service_access_other,False
+9773332,Credit card,JPMORGAN CHASE & CO.,"Advertising and marketing, including promotional offers",False,True,billing_fees_interest,False
+9774039,Wallet / transfer,"Paypal Holdings, Inc",Trouble accessing funds in your mobile or digital wallet,False,True,billing_fees_interest,False
+9822705,Wallet / transfer,"BANK OF AMERICA, NATIONAL ASSOCIATION",Fraud or scam,False,True,,False
+9845848,Credit card,WELLS FARGO & COMPANY,"Other features, terms, or problems",False,True,scam_authorized,False
+9851323,Credit card,"CITIBANK, N.A.","Other features, terms, or problems",False,True,transfer_problem,False
+10193879,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Getting a credit card,False,True,,False
+10246271,Credit card,"CITIBANK, N.A.",Fees or interest,True,True,billing_fees_interest,False
+10319868,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Problem with a purchase shown on your statement,True,True,scam_authorized,False
+10385019,Credit card,JPMORGAN CHASE & CO.,Fees or interest,False,True,,False
+10476559,Credit card,SYNCHRONY FINANCIAL,Problem with a purchase shown on your statement,False,True,,False
+10537164,Credit card,Experian Information Solutions Inc.,Incorrect information on your report,False,True,,False
+10549399,Credit card,TD BANK US HOLDING COMPANY,"Other features, terms, or problems",False,True,transfer_problem,False
+10634850,Wallet / transfer,"Block, Inc.",Trouble accessing funds in your mobile or digital wallet,False,True,payment_posting,False
+10683775,Credit card,DISCOVER BANK,Problem when making payments,False,True,payment_posting,False
+10688300,Credit card,AMERICAN EXPRESS COMPANY,Getting a credit card,False,True,service_access_other,False
+10769647,Credit card,"EQUIFAX, INC.",Incorrect information on your report,False,True,,False
+10810285,Credit card,BOEING EMPLOYEES' CREDIT UNION,Problem with a purchase shown on your statement,False,True,billing_fees_interest,False
+10854136,Wallet / transfer,"Early Warning Services, LLC",Confusing or missing disclosures,False,True,account_closed_frozen,False
+10859791,Credit card,GOLDMAN SACHS BANK USA,Trouble using your card,True,True,credit_reporting,False
+10968603,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Getting a credit card,True,True,rewards_benefits,False
+11085590,Wallet / transfer,GOLDMAN SACHS BANK USA,"Overdraft, savings, or rewards features",False,True,rewards_benefits,False
+11096974,Credit card,JPMORGAN CHASE & CO.,Problem with a purchase shown on your statement,False,True,service_access_other,False
+11121609,Credit card,SYNCHRONY FINANCIAL,Closing your account,False,True,credit_reporting,False
+11205473,Credit card,WELLS FARGO & COMPANY,Closing your account,False,True,account_closed_frozen,False
+11213087,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,False,True,scam_authorized,False
+11332264,Wallet / transfer,"Early Warning Services, LLC",Unauthorized transactions or other transaction problem,False,True,fraud_unauthorized,False
+11357959,Credit card,"EQUIFAX, INC.",Incorrect information on your report,True,True,,False
+11465641,Credit card,Synovus Bank,Problem when making payments,False,True,transfer_problem,False
+11473375,Credit card,Self Financial Inc.,Struggling to pay your bill,False,True,service_access_other,False
+11495999,Credit card,SYNCHRONY FINANCIAL,Fees or interest,False,True,merchant_dispute,False
+11518441,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,service_access_other,True
+11518914,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,scam_authorized,True
+11520002,Wallet / transfer,"Early Warning Services, LLC",Wrong amount charged or received,False,True,,False
+11527744,Wallet / transfer,JPMORGAN CHASE & CO.,Other transaction problem,False,True,merchant_dispute,False
+11535636,Wallet / transfer,"Early Warning Services, LLC",Confusing or missing disclosures,False,True,transfer_problem,False
+11547074,Wallet / transfer,"Early Warning Services, LLC",Confusing or missing disclosures,False,True,transfer_problem,False
+11551674,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,scam_authorized,True
+11557922,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,credit_reporting,True
+11558512,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,transfer_problem,False
+11562347,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+11562738,Credit card,GOLDMAN SACHS BANK USA,Problem with a purchase shown on your statement,False,True,merchant_dispute,False
+11569267,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,transfer_problem,False
+11570174,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Fees or interest,False,True,billing_fees_interest,False
+11572855,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,transfer_problem,False
+11573037,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,rewards_benefits,False
+11578648,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,scam_authorized,True
+11582495,Wallet / transfer,JPMORGAN CHASE & CO.,Fraud or scam,False,True,transfer_problem,False
+11584041,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,scam_authorized,True
+11584457,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,scam_authorized,True
+11585798,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,merchant_dispute,False
+11598136,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,fraud_unauthorized,False
+11607984,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+11611683,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+11616304,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+11618462,Wallet / transfer,"Bread Financial Holdings, Inc.",Other transaction problem,False,True,billing_fees_interest,False
+11626683,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,scam_authorized,True
+11630653,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+11634007,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+11636301,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,service_access_other,False
+11645365,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,,False
+11647160,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,scam_authorized,False
+11649277,Wallet / transfer,"Early Warning Services, LLC",Confusing or missing disclosures,False,True,transfer_problem,False
+11654408,Wallet / transfer,"Early Warning Services, LLC",Confusing or missing disclosures,False,True,fraud_unauthorized,False
+11662358,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,False
+11668090,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,fraud_unauthorized,False
+11673722,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+11674084,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,,False
+11677519,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+11680299,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,,False
+11715522,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,scam_authorized,False
+11718201,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+11739533,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,scam_authorized,True
+11740473,Wallet / transfer,WELLS FARGO & COMPANY,Confusing or missing disclosures,False,True,,False
+11753394,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,transfer_problem,False
+11759592,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Problem with a purchase shown on your statement,True,True,merchant_dispute,False
+11787229,Credit card,AMERICAN EXPRESS COMPANY,Struggling to pay your bill,False,True,,False
+11796438,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,scam_authorized,True
+11798329,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,,False
+11861912,Credit card,Experian Information Solutions Inc.,Incorrect information on your report,False,True,credit_reporting,False
+11880797,Wallet / transfer,"Block, Inc.","Managing, opening, or closing your mobile wallet account",False,True,account_closed_frozen,False
+11936639,Wallet / transfer,"ACI Worldwide, Corp.",Unexpected or other fees,False,True,payment_posting,False
+11975067,Wallet / transfer,"Paypal Holdings, Inc","Managing, opening, or closing your mobile wallet account",False,True,credit_reporting,False
+11983035,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+12027344,Credit card,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Problem with a company's investigation into an existing problem,True,True,,False
+12040869,Wallet / transfer,"Early Warning Services, LLC",Unauthorized transactions or other transaction problem,False,True,transfer_problem,False
+12043169,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,merchant_dispute,False
+12050087,Credit card,AMERICAN EXPRESS COMPANY,Incorrect information on your report,False,True,credit_reporting,False
+12085453,Credit card,TD BANK US HOLDING COMPANY,"Other features, terms, or problems",False,True,transfer_problem,False
+12085780,Credit card,"CITIBANK, N.A.",Problem with a purchase shown on your statement,False,True,,False
+12151456,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closing your account,False,True,transfer_problem,False
+12159680,Wallet / transfer,"Block, Inc.",Confusing or missing disclosures,False,True,credit_reporting,False
+12177505,Credit card,SYNCHRONY FINANCIAL,Problem when making payments,False,True,credit_reporting,False
+12255514,Wallet / transfer,SYNCHRONY FINANCIAL,Other transaction problem,True,True,payment_posting,False
+12325244,Wallet / transfer,"Flexible Finance, Inc.",Confusing or missing disclosures,False,True,payment_posting,False
+12418907,Wallet / transfer,"Early Warning Services, LLC",Confusing or misleading advertising or marketing,False,True,transfer_problem,False
+12560727,Wallet / transfer,"Block, Inc.",Other transaction problem,False,True,service_access_other,True
+12651184,Credit card,"CITIBANK, N.A.",Problem when making payments,False,True,account_closed_frozen,False
+12663013,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Problem with a purchase shown on your statement,False,True,merchant_dispute,False
+12715331,Wallet / transfer,GOLDMAN SACHS BANK USA,Other transaction problem,False,True,billing_fees_interest,False
+12808920,Credit card,Chime Financial Inc,"Other features, terms, or problems",True,True,service_access_other,False
+12824925,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Problem with a purchase shown on your statement,True,True,merchant_dispute,False
+12884448,Wallet / transfer,"TradeStation Group, Inc.",Confusing or misleading advertising or marketing,False,True,rewards_benefits,False
+12916506,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,merchant_dispute,False
+13014556,Wallet / transfer,"Block, Inc.",Trouble accessing funds in your mobile or digital wallet,False,True,account_closed_frozen,False
+13182346,Credit card,"CITIBANK, N.A.",Problem when making payments,True,True,transfer_problem,False
+13207568,Credit card,JPMORGAN CHASE & CO.,Problem with a purchase shown on your statement,False,True,merchant_dispute,False
+13212151,Credit card,CAPITAL ONE FINANCIAL CORPORATION,"Other features, terms, or problems",False,True,billing_fees_interest,False
+13222938,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closing your account,True,True,payment_posting,False
+13307607,Wallet / transfer,"Block, Inc.",Confusing or missing disclosures,False,True,account_closed_frozen,False
+13315403,Credit card,WELLS FARGO & COMPANY,Problem with a purchase shown on your statement,False,True,scam_authorized,False
+13364403,Credit card,"EQUIFAX, INC.",Incorrect information on your report,False,True,,False
+13406080,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Problem with a purchase shown on your statement,True,True,service_access_other,False
+13427400,Credit card,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,True,True,,False
+13444958,Wallet / transfer,CAPITAL ONE FINANCIAL CORPORATION,Other transaction problem,False,True,payment_posting,False
+13738962,Credit card,"EQUIFAX, INC.",Incorrect information on your report,True,True,,False
+13845388,Credit card,Experian Information Solutions Inc.,Incorrect information on your report,False,True,,False
+13846903,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Incorrect information on your report,False,True,,False
+13893647,Wallet / transfer,"Paypal Holdings, Inc",Unauthorized transactions or other transaction problem,True,True,fraud_unauthorized,False
+13920481,Wallet / transfer,Klarna AB,Unauthorized transactions or other transaction problem,False,True,fraud_unauthorized,False
+13993162,Wallet / transfer,JPMORGAN CHASE & CO.,Fraud or scam,False,True,scam_authorized,False
+14033204,Credit card,"EQUIFAX, INC.",Incorrect information on your report,False,True,,False
+14078729,Credit card,"CITIBANK, N.A.","Advertising and marketing, including promotional offers",True,True,credit_reporting,False
+14088230,Credit card,JPMORGAN CHASE & CO.,Closing your account,False,True,scam_authorized,False
+14127027,Credit card,"EQUIFAX, INC.",Problem with a company's investigation into an existing problem,False,True,,False
+14154030,Credit card,"Bread Financial Holdings, Inc.",Getting a credit card,True,True,,False
+14269022,Wallet / transfer,"Block, Inc.",Fraud or scam,False,True,scam_authorized,False
+14329499,Credit card,"CLGF Holdco 1, LLC",Closing your account,False,True,account_closed_frozen,False
+14348306,Wallet / transfer,"Paypal Holdings, Inc",Unauthorized transactions or other transaction problem,False,True,fraud_unauthorized,False
+14408262,Credit card,"EQUIFAX, INC.",Incorrect information on your report,False,True,payment_posting,False
+14413939,Credit card,CAPITAL ONE FINANCIAL CORPORATION,"Other features, terms, or problems",False,True,rewards_benefits,False
+14425106,Credit card,AMERICAN EXPRESS COMPANY,Problem with a purchase shown on your statement,False,True,merchant_dispute,False
+14451369,Wallet / transfer,"Block, Inc.",Fraud or scam,False,True,fraud_unauthorized,False
+14499309,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,merchant_dispute,False
+14521661,Wallet / transfer,TRUIST FINANCIAL CORPORATION,Trouble accessing funds in your mobile or digital wallet,False,True,billing_fees_interest,False
+14555678,Wallet / transfer,"OPTUM BANK, INC.",Money was not available when promised,False,True,billing_fees_interest,False
+14782723,Wallet / transfer,"Credit Karma, LLC",Fraud or scam,False,True,credit_reporting,False
+14869772,Credit card,"Paypal Holdings, Inc",Trouble using your card,False,True,merchant_dispute,False
+15063713,Wallet / transfer,Chime Financial Inc,Unexpected or other fees,False,True,transfer_problem,False
+15087497,Credit card,JPMORGAN CHASE & CO.,"Advertising and marketing, including promotional offers",False,True,rewards_benefits,False
+15104660,Credit card,TRUIST FINANCIAL CORPORATION,Problem with a purchase shown on your statement,False,True,,False
+15144101,Credit card,SYNCHRONY FINANCIAL,"Other features, terms, or problems",False,True,account_closed_frozen,False
+15175252,Credit card,SYNCHRONY FINANCIAL,Problem with a purchase shown on your statement,False,True,fraud_unauthorized,False
+15186040,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,payment_posting,False
+15224649,Credit card,Experian Information Solutions Inc.,Incorrect information on your report,False,True,payment_posting,False
+15253485,Credit card,DISCOVER BANK,Closing your account,False,True,credit_reporting,False
+15270876,Wallet / transfer,"Block, Inc.",Fraud or scam,False,True,merchant_dispute,False
+15289828,Wallet / transfer,"Block, Inc.",Fraud or scam,False,True,merchant_dispute,False
+15296317,Credit card,"EQUIFAX, INC.",Incorrect information on your report,False,True,,False
+15310245,Credit card,AMERICAN EXPRESS COMPANY,Problem with a purchase shown on your statement,False,True,merchant_dispute,False
+15504824,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Problem with a purchase shown on your statement,False,True,merchant_dispute,False
+15602119,Credit card,"EQUIFAX, INC.","Other features, terms, or problems",True,True,fraud_unauthorized,False
+15674094,Wallet / transfer,"Paypal Holdings, Inc",Trouble accessing funds in your mobile or digital wallet,True,True,fraud_unauthorized,False
+15723870,Credit card,SYNCHRONY FINANCIAL,Problem with a company's investigation into an existing problem,False,True,,False
+15725064,Credit card,SYNCHRONY FINANCIAL,"Advertising and marketing, including promotional offers",False,True,payment_posting,False
+15791996,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,account_closed_frozen,False
+15816965,Credit card,"EQUIFAX, INC.",Incorrect information on your report,True,True,payment_posting,False
+15882819,Wallet / transfer,"Westlake Services, LLC",Other transaction problem,False,True,credit_reporting,False
+15929946,Credit card,WELLS FARGO & COMPANY,"Other features, terms, or problems",False,True,billing_fees_interest,False
+15994558,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closing your account,False,True,billing_fees_interest,False
+16036810,Credit card,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Problem with a company's investigation into an existing problem,True,True,,False
+16044437,Credit card,WELLS FARGO & COMPANY,Closing your account,False,True,,False
+16101757,Wallet / transfer,"Paypal Holdings, Inc",Trouble accessing funds in your mobile or digital wallet,False,True,account_closed_frozen,False
+16179485,Wallet / transfer,"Block, Inc.",Trouble accessing funds in your mobile or digital wallet,False,True,billing_fees_interest,False
+16267230,Credit card,JPMORGAN CHASE & CO.,Closing your account,False,True,account_closed_frozen,False
+16293123,Credit card,BARCLAYS BANK DELAWARE,"Other features, terms, or problems",False,True,transfer_problem,False
+16308712,Wallet / transfer,"Block, Inc.","Managing, opening, or closing your mobile wallet account",False,True,service_access_other,False
+16314811,Wallet / transfer,FinCo Services Inc DBA Current,Other transaction problem,False,True,scam_authorized,False
+16326686,Wallet / transfer,"BANK OF AMERICA, NATIONAL ASSOCIATION",Fraud or scam,False,True,,False
+16332318,Credit card,Experian Information Solutions Inc.,Incorrect information on your report,False,True,,False
+16374811,Credit card,SYNCHRONY FINANCIAL,Fees or interest,True,True,account_closed_frozen,False
+16376080,Wallet / transfer,Chime Financial Inc,Unauthorized transactions or other transaction problem,False,True,credit_reporting,False
+16425377,Credit card,"EQUIFAX, INC.",Incorrect information on your report,True,True,,False
+16453710,Credit card,Experian Information Solutions Inc.,Incorrect information on your report,False,True,,False
+16464196,Wallet / transfer,"Early Warning Services, LLC",Other transaction problem,False,True,scam_authorized,False
+16472089,Credit card,SYNCHRONY FINANCIAL,Fees or interest,True,True,billing_fees_interest,False
+16590487,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,False,True,billing_fees_interest,False
+16680650,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,transfer_problem,False
+16702187,Credit card,Self Financial Inc.,"Other features, terms, or problems",False,True,merchant_dispute,False
+16739052,Credit card,"SOFI TECHNOLOGIES, INC.","Other features, terms, or problems",False,True,fraud_unauthorized,False
+16814878,Wallet / transfer,Klarna AB,Trouble accessing funds in your mobile or digital wallet,False,True,credit_reporting,False
+16844567,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Problem with a purchase shown on your statement,True,True,scam_authorized,False
+16887748,Credit card,AMERICAN EXPRESS COMPANY,Fees or interest,False,True,billing_fees_interest,False
+16924849,Credit card,AMERICAN EXPRESS COMPANY,Problem with a purchase shown on your statement,False,True,fraud_unauthorized,False
+16994445,Credit card,DISCOVER BANK,Problem with a purchase shown on your statement,False,True,scam_authorized,False
+17011440,Wallet / transfer,ADP Inc.,Unauthorized transactions or other transaction problem,False,True,fraud_unauthorized,False
+17210122,Credit card,"Sunbit, Inc.",Problem with a purchase shown on your statement,False,True,credit_reporting,False
+17231824,Wallet / transfer,Chime Financial Inc,Unauthorized transactions or other transaction problem,False,True,merchant_dispute,False
+17244587,Credit card,JPMORGAN CHASE & CO.,Getting a credit card,True,True,,False
+17322955,Credit card,DISCOVER BANK,Problem with a purchase shown on your statement,False,True,merchant_dispute,False
+17340775,Wallet / transfer,"FIRST CITIZENS BANCSHARES, INC.",Fraud or scam,False,True,fraud_unauthorized,False
+17342039,Credit card,SYNCHRONY FINANCIAL,Problem with a purchase shown on your statement,False,True,merchant_dispute,False
+17348549,Credit card,FIRST NATIONAL BANK OF OMAHA,Fees or interest,True,True,,False
+17353751,Wallet / transfer,U.S. BANCORP,Money was not available when promised,True,True,merchant_dispute,False
+17764340,Wallet / transfer,"BANK OF AMERICA, NATIONAL ASSOCIATION",Unauthorized transactions or other transaction problem,True,True,transfer_problem,False
+17829675,Wallet / transfer,SYNCHRONY FINANCIAL,Unauthorized transactions or other transaction problem,False,True,credit_reporting,False
+17843613,Credit card,"CITIBANK, N.A.",Problem when making payments,False,True,billing_fees_interest,False
+17888104,Credit card,AMERICAN EXPRESS COMPANY,"Advertising and marketing, including promotional offers",False,True,rewards_benefits,False
+17905740,Wallet / transfer,"CHARLES SCHWAB CORPORATION, THE",Other transaction problem,False,True,rewards_benefits,False
+17937610,Credit card,"CITIBANK, N.A.",Closing your account,True,True,account_closed_frozen,False
+17941229,Credit card,"EQUIFAX, INC.",Getting a credit card,True,True,,False
+18001547,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,False,True,,False
+18003615,Credit card,SYNCHRONY FINANCIAL,Closing your account,False,True,account_closed_frozen,False
+18036494,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closing your account,False,True,fraud_unauthorized,False
+18198319,Credit card,"Bread Financial Holdings, Inc.",Problem with a purchase shown on your statement,True,True,,False
+18287714,Wallet / transfer,JPMORGAN CHASE & CO.,Fraud or scam,False,True,service_access_other,False
+18288529,Wallet / transfer,"CITIBANK, N.A.",Other transaction problem,False,True,account_closed_frozen,False
+18293869,Credit card,Experian Information Solutions Inc.,Incorrect information on your report,False,True,payment_posting,False
+18296592,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Problem when making payments,False,True,transfer_problem,False
+18321007,Wallet / transfer,"Paypal Holdings, Inc",Trouble accessing funds in your mobile or digital wallet,True,True,account_closed_frozen,False
+18326415,Wallet / transfer,Chime Financial Inc,Trouble accessing funds in your mobile or digital wallet,False,True,account_closed_frozen,False
+18378217,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,False,True,credit_reporting,False
+18393819,Credit card,"Bread Financial Holdings, Inc.","Other features, terms, or problems",False,True,rewards_benefits,False
+18406667,Wallet / transfer,"Paypal Holdings, Inc",Confusing or misleading advertising or marketing,False,True,rewards_benefits,False
+18444779,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Problem with a purchase shown on your statement,False,True,credit_reporting,False
+18450842,Wallet / transfer,"Branch Messenger, Inc.",Other transaction problem,False,True,rewards_benefits,False
+18538358,Credit card,AMERICAN EXPRESS COMPANY,"Other features, terms, or problems",False,True,rewards_benefits,False
+18702982,Wallet / transfer,"SOFI TECHNOLOGIES, INC.",Other transaction problem,False,True,payment_posting,False
+18721082,Wallet / transfer,Chime Financial Inc,Unauthorized transactions or other transaction problem,False,True,rewards_benefits,False
+18724394,Credit card,Chime Financial Inc,Incorrect information on your report,False,True,,False
+18773991,Credit card,"Affirm Holdings, Inc",Problem with a purchase shown on your statement,False,True,,False
+18841558,Wallet / transfer,Klarna AB,Problem adding money,True,True,credit_reporting,False
+18843208,Wallet / transfer,CAPITAL ONE FINANCIAL CORPORATION,Fraud or scam,True,True,rewards_benefits,False
+18858444,Credit card,Experian Information Solutions Inc.,Incorrect information on your report,False,True,,False
+18895628,Credit card,BMO BANK NATIONAL ASSOCIATION,Closing your account,False,True,credit_reporting,False
+19046769,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Problem with a purchase shown on your statement,False,True,,False
+19208975,Wallet / transfer,"Block, Inc.","Managing, opening, or closing your mobile wallet account",False,True,,False
+19247390,Credit card,DISCOVER BANK,Struggling to pay your bill,False,True,service_access_other,False
+19284940,Credit card,JPMORGAN CHASE & CO.,"Advertising and marketing, including promotional offers",False,True,scam_authorized,False
+19342192,Credit card,"CITIBANK, N.A.",Incorrect information on your report,True,True,,False
+19348909,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,credit_reporting,False
+19445088,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Trouble using your card,False,True,account_closed_frozen,False
+19496233,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Problem when making payments,False,True,,False
+19607296,Wallet / transfer,JPMORGAN CHASE & CO.,Other transaction problem,False,True,,False
+19662259,Wallet / transfer,ROBINHOOD MARKETS INC.,Other transaction problem,False,True,fraud_unauthorized,False
+19793507,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,credit_reporting,False
+19797020,Wallet / transfer,BMO BANK NATIONAL ASSOCIATION,Other transaction problem,False,True,credit_reporting,False
+19887421,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,False,True,merchant_dispute,False
+19918867,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Problem when making payments,False,True,payment_posting,False
+19939237,Wallet / transfer,"Paypal Holdings, Inc",Money was not available when promised,False,True,billing_fees_interest,False
+20050037,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,account_closed_frozen,False
+20179328,Credit card,FIRST NATIONAL BANK OF OMAHA,Getting a credit card,False,True,service_access_other,False
+20190661,Credit card,SYNCHRONY FINANCIAL,Problem with a purchase shown on your statement,True,True,,False
+20212024,Credit card,JPMORGAN CHASE & CO.,Closing your account,False,True,account_closed_frozen,False
+20235051,Credit card,"Bread Financial Holdings, Inc.",Fees or interest,False,True,payment_posting,False
+20276191,Credit card,SYNCHRONY FINANCIAL,Fees or interest,True,True,rewards_benefits,False
+20329097,Credit card,"CITIBANK, N.A.",Fees or interest,True,True,,False
+20485917,Wallet / transfer,"Paypal Holdings, Inc",Unauthorized transactions or other transaction problem,False,True,fraud_unauthorized,False
+20505269,Wallet / transfer,"BANK OF AMERICA, NATIONAL ASSOCIATION",Other transaction problem,False,True,payment_posting,False
+20515873,Credit card,AMERICAN EXPRESS COMPANY,"Other features, terms, or problems",False,True,rewards_benefits,False
+20682636,Credit card,WELLS FARGO & COMPANY,Incorrect information on your report,True,True,fraud_unauthorized,False
+20853418,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION","Other features, terms, or problems",True,True,payment_posting,False
+20866325,Credit card,SYNCHRONY FINANCIAL,Fees or interest,True,True,,False
+20963903,Credit card,JPMORGAN CHASE & CO.,Incorrect information on your report,False,True,,False
+21026783,Wallet / transfer,"Paypal Holdings, Inc",Trouble accessing funds in your mobile or digital wallet,True,True,rewards_benefits,False
+21062215,Credit card,ROBINHOOD MARKETS INC.,Problem when making payments,False,True,credit_reporting,False
+21089682,Wallet / transfer,"CITIBANK, N.A.",Money was not available when promised,True,True,payment_posting,False
+21116112,Credit card,"CITIBANK, N.A.",Problem when making payments,False,True,,False
+21166102,Wallet / transfer,"Paypal Holdings, Inc",Unauthorized transactions or other transaction problem,True,True,rewards_benefits,False
+21174859,Credit card,AMERICAN EXPRESS COMPANY,"Other features, terms, or problems",False,True,rewards_benefits,False
+21176161,Credit card,"BANK OF AMERICA, NATIONAL ASSOCIATION",Problem with a company's investigation into an existing problem,False,True,credit_reporting,False
+21409466,Wallet / transfer,TRUIST FINANCIAL CORPORATION,Fraud or scam,False,True,rewards_benefits,False
+21525167,Wallet / transfer,TransferWise Ltd,Other transaction problem,False,True,credit_reporting,False
+21644895,Credit card,"CITIBANK, N.A.","Other features, terms, or problems",True,True,rewards_benefits,False
+21836144,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,False,True,merchant_dispute,False
+22004666,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,,False
+22225797,Credit card,BARCLAYS BANK DELAWARE,"Other features, terms, or problems",False,True,,False
+22282787,Wallet / transfer,PNC Bank N.A.,Trouble accessing funds in your mobile or digital wallet,False,True,,False
+22289263,Wallet / transfer,"Block, Inc.","Overdraft, savings, or rewards features",False,True,rewards_benefits,False
+22359168,Credit card,AMERICAN EXPRESS COMPANY,Fees or interest,False,True,,False
+22373137,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Trouble using your card,False,True,scam_authorized,False
+22407597,Credit card,SYNCHRONY FINANCIAL,Problem when making payments,True,True,transfer_problem,False
+22416352,Wallet / transfer,CAPITAL ONE FINANCIAL CORPORATION,"Overdraft, savings, or rewards features",True,True,rewards_benefits,False
+22441058,Wallet / transfer,"Paypal Holdings, Inc",Trouble accessing funds in your mobile or digital wallet,True,True,merchant_dispute,False
+22453589,Credit card,"Bread Financial Holdings, Inc.","Advertising and marketing, including promotional offers",False,True,rewards_benefits,False
+22581625,Wallet / transfer,WELLS FARGO & COMPANY,Money was not available when promised,False,True,payment_posting,False
+22617006,Credit card,"Avant Holding Company, Inc.",Fees or interest,False,True,billing_fees_interest,False
+22637775,Wallet / transfer,"Block, Inc.",Trouble accessing funds in your mobile or digital wallet,False,True,,False
+22656980,Wallet / transfer,WELLS FARGO & COMPANY,Fraud or scam,False,True,fraud_unauthorized,False
+22660773,Credit card,GOLDMAN SACHS BANK USA,Incorrect information on your report,False,True,,False
+22785641,Wallet / transfer,"Paypal Holdings, Inc",Money was not available when promised,True,True,,False
+22793478,Wallet / transfer,WELLS FARGO & COMPANY,Other transaction problem,True,True,payment_posting,False
+22800915,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,transfer_problem,False
+22843955,Wallet / transfer,"Block, Inc.",Unauthorized transactions or other transaction problem,False,True,fraud_unauthorized,False
+22888966,Credit card,"CITIBANK, N.A.",Closing your account,False,True,,False
+22965211,Wallet / transfer,Experian Information Solutions Inc.,Other service problem,True,True,credit_reporting,False
+23384143,Credit card,"Bread Financial Holdings, Inc.",Incorrect information on your report,True,True,,False
+23469040,Wallet / transfer,"Block, Inc.",Fraud or scam,False,True,fraud_unauthorized,False
+23564676,Credit card,Winklevoss Exchange LLC,Problem with a purchase shown on your statement,False,True,fraud_unauthorized,False
+23577869,Credit card,Experian Information Solutions Inc.,Getting a credit card,False,True,,False
+23663036,Credit card,U.S. BANCORP,Trouble using your card,False,True,billing_fees_interest,False
+23717590,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Problem with a purchase shown on your statement,False,True,fraud_unauthorized,False
+23722945,Credit card,"CITIBANK, N.A.",Getting a credit card,False,True,credit_reporting,False
+23817706,Credit card,JPMORGAN CHASE & CO.,"Other features, terms, or problems",False,True,,False
+23887567,Wallet / transfer,"Block, Inc.","Overdraft, savings, or rewards features",False,True,rewards_benefits,False
+24199462,Wallet / transfer,"Paypal Holdings, Inc",Fraud or scam,False,True,rewards_benefits,False
+24202904,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Fees or interest,False,True,billing_fees_interest,False
+24223516,Credit card,"CITIBANK, N.A.",Closing your account,True,True,fraud_unauthorized,False
+24241432,Wallet / transfer,WELLS FARGO & COMPANY,Other transaction problem,False,True,transfer_problem,False
+25009889,Credit card,"CITIBANK, N.A.",Problem with a company's investigation into an existing problem,False,True,,False
+25328183,Credit card,CAPITAL ONE FINANCIAL CORPORATION,Getting a credit card,False,True,,False

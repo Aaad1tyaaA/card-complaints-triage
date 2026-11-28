@@ -1,0 +1,9 @@
+reference_source,scope,segment,cases,matches,observed_agreement,cohen_kappa
+Blinded assistant annotation,All cases,All,200,98,0.49,0.398088044376254
+Blinded assistant annotation,All cases,Credit card,100,53,0.53,0.4606380537066789
+Blinded assistant annotation,All cases,Wallet / transfer,100,45,0.45,0.2606533136174217
+Blinded assistant annotation,Excluding flagged,All,171,74,0.4327485380116959,0.35469187675070024
+Blinded assistant annotation,Excluding flagged,Credit card,100,53,0.53,0.4606380537066789
+Blinded assistant annotation,Excluding flagged,Wallet / transfer,71,21,0.29577464788732394,0.1579696394686908
+Blinded assistant annotation,Flagged only,All,29,24,0.8275862068965517,0.0
+Blinded assistant annotation,Flagged only,Wallet / transfer,29,24,0.8275862068965517,0.0

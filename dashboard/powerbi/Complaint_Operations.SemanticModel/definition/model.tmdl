@@ -1,0 +1,17 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+
+annotation PBI_QueryOrder = ["DataFolder", "Operations", "Spikes", "Causes", "Companies", "Priorities"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Operations
+ref table Spikes
+ref table Causes
+ref table Companies
+ref table Priorities
+ref table 'Operations metric'
+ref table 'Queue effort'

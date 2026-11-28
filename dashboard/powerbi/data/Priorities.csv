@@ -1,0 +1,13 @@
+Fix,Scope,Rank Number,Reach Count,Gap,Impact Share,Score,Confidence Factor,Effort Months
+Route unauthorized activity to a fraud specialist,All templates,1,23009,-0.044240012203402956,0.6931200834456082,3271.3846153846152,0.6153846153846154,3.0
+Guide customers through dispute evidence collection,All templates,2,27417,-0.031073925022337134,0.7062771273297589,2915.0107526881716,0.4516129032258064,3.0
+Create a scam intake and recovery queue,All templates,3,25745,0.027303331798311126,0.9105845795300058,2344.3,0.4,4.0
+Provide restriction status and review requests,All templates,4,7352,0.02275947260634162,0.8001904243743199,735.375,0.5,4.0
+Route payment posting issues to reconciliation,All templates,5,2386,-0.046454325189389856,0.6320201173512154,251.33333333333331,0.3333333333333333,2.0
+Track pending transfers and trigger trace requests,All templates,6,855,0.005498809283384656,0.8970760233918129,127.83333333333333,0.5,3.0
+Route unauthorized activity to a fraud specialist,Exclude flagged,1,22963,-0.03279307611721388,0.692505334668815,3261.9487179487182,0.6153846153846154,3.0
+Guide customers through dispute evidence collection,Exclude flagged,2,27373,-0.018908343922393933,0.7058049903189274,2908.387096774193,0.4516129032258064,3.0
+Create a scam intake and recovery queue,Exclude flagged,3,14528,0.033392454312631936,0.8415473568281938,1467.12,0.48,4.0
+Provide restriction status and review requests,Exclude flagged,4,7320,0.04288142930994468,0.7993169398907104,731.375,0.5,4.0
+Route payment posting issues to reconciliation,Exclude flagged,5,2386,-0.045152431013991745,0.6320201173512154,251.33333333333331,0.3333333333333333,2.0
+Track pending transfers and trigger trace requests,Exclude flagged,6,855,0.047866924397236416,0.8970760233918129,127.83333333333333,0.5,3.0

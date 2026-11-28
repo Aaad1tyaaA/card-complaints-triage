@@ -1,0 +1,90 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "d89c25c707cb",
+  "displayName": "Issue detail",
+  "displayOption": "FitToWidth",
+  "width": 1490,
+  "height": 900,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F7F3'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode",
+  "pageBinding": {
+    "name": "d89c25c707cb",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "Param_Filter52545bf5e431",
+        "boundFilter": "Filter52545bf5e431",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Operations"
+              }
+            },
+            "Property": "Issue"
+          }
+        }
+      }
+    ],
+    "acceptsFilterContext": "None"
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "Filter52545bf5e431",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Operations"
+              }
+            },
+            "Property": "Issue"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "requireSingleSelect": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

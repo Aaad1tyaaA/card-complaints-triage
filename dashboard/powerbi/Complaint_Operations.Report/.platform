@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Complaint Operations"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9a972733-f05c-5a6a-b4e4-b2b786f4b812"
+  }
+}

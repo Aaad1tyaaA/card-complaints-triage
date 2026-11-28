@@ -1,0 +1,3 @@
+segment,complaints,timely_rate,relief_rate,monetary_relief_rate,explanation_only_rate,narrative_rate
+Credit card,280847,0.9948,0.3396,0.1404,0.6594,0.4627
+Wallet / transfer,112261,0.9909,0.0706,0.0386,0.9284,0.6933
