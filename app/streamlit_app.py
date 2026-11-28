@@ -10,7 +10,10 @@ from portfolio_metrics import filter_complaints, filter_lending, pilot_estimate,
 
 DATA = Path(__file__).resolve().parent / "data"
 LENDING = (DATA / "scenarios.csv").is_file()
-PALETTE = ["#F29B62", "#75B8AA", "#AABCEB", "#D8AF65", "#BEA4CC"]
+# Chart colours per project, checked for colour-blind separation and contrast on each background.
+PALETTE = (["#0F7B5F", "#C06F1C", "#3B6FB6", "#B04A6F", "#7A8B3A"] if LENDING else
+           ["#8B7CF6", "#1E9DA8", "#A88418", "#D95887", "#4F86E0"])
+ACCENT_RGB = "15,123,95" if LENDING else "139,124,246"
 
 
 @st.cache_data
@@ -90,7 +93,7 @@ def lending():
         year = st.selectbox("Comparable score year", sorted(fico.year.unique()))
         grid = fico[fico.year.eq(year)].assign(rate=lambda x: x.issued / x.applications)
         chart(alt.Chart(grid).mark_rect().encode(x=alt.X("dti_band:O", title="DTI band starts at (%)"),
-              y=alt.Y("fico_band:O", title="FICO band"), color=alt.Color("rate:Q", title="Issuance", scale=alt.Scale(scheme="tealblues"), legend=alt.Legend(format=".0%")),
+              y=alt.Y("fico_band:O", title="FICO band"), color=alt.Color("rate:Q", title="Issuance", scale=alt.Scale(scheme="greens"), legend=alt.Legend(format=".0%")),
               tooltip=["fico_band", "dti_band", "applications", "issued", alt.Tooltip("rate", format=".2%")]))
         st.caption("The comparable rejected-file score window ends in October 2013. The highest displayed bands pool the remaining values.")
     with cohorts:
@@ -201,10 +204,10 @@ TITLE = "Lending Club · Credit Policy" if LENDING else "CFPB · Complaint Opera
 st.set_page_config(page_title=TITLE, layout="wide")
 st.markdown("""<style>
 .block-container {max-width:1480px;padding-top:2.5rem}
-[data-testid="stMetric"] {background:rgba(242,155,98,.055);border:1px solid rgba(242,155,98,.18);border-radius:14px;padding:18px}
+[data-testid="stMetric"] {background:rgba(ACCENT,.06);border:1px solid rgba(ACCENT,.22);border-radius:14px;padding:18px}
 h1 {letter-spacing:-.045em} h3 {letter-spacing:-.025em}
 [data-testid="stTabs"] {margin-top:1.4rem}
-</style>""", unsafe_allow_html=True)
+</style>""".replace("ACCENT", ACCENT_RGB), unsafe_allow_html=True)
 st.title(TITLE)
 st.caption("Historical loan application, funding and performance data" if LENDING else "Public card, digital wallet and domestic transfer complaints")
 if LENDING:
